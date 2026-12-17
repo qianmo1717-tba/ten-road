@@ -1,5 +1,15 @@
 # 十车道高速公路合流研究
 
+## 三个独立版本
+
+| 版本 | 用途 | 入口 |
+|---|---|---|
+| [V5](https://github.com/qianmo1717-tba/ten-road/tree/v5-baseline) | 原始模型与历史核验 | [模型说明](V5/baseline/README.md) |
+| [V5.1](https://github.com/qianmo1717-tba/ten-road/tree/v5.1-pairs) | 实际车道、候选筛查与配对复跑 | [对照报告](results/pairs/README.md) |
+| [V5.2](https://github.com/qianmo1717-tba/ten-road/tree/v5.2-trials) | 末端滞留与静止横移敏感性试验 | [试验报告](results/trials/README.md) |
+
+main 展示最新成果。各版本分支保留独立快照。使用 V5.1 接口时请区分事后风险筛查与在线观测。V5.2 中表现较好的 space 组将长滞留从 113 辆降至 94 辆，静止跨线从 104 辆降至 79 辆，分档配对区间均包含零，尚未通过横移验收。
+
 ## V5.1 配对对照
 
 [结论、字段字典与复跑步骤](results/pairs/README.md) · [分组结果](results/pairs/summary.csv) · [候选车对](results/pairs/candidates.csv)

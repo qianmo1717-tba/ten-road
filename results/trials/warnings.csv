@@ -1,0 +1,3 @@
+﻿arm,case,message
+joint,stress5400_N_51107,"Warning: Vehicle 'R0055' performs emergency stop at the end of lane 'A_0' because there is no connection to the next edge (decel=-4.790, offset=0.002), time=459.200."
+joint,high4000_N_51114,Warning: Vehicle 'R0031' could not finish continuous lane change (lane disappeared) time=281.400.
