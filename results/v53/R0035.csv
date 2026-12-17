@@ -1,0 +1,7 @@
+﻿arm,id,type,peakSlow_s,slow10,zero_s,first_s,firstLane,firstLogical,firstPos,clear_s,uncleared,dx,dy,static,slideSteps,slopeSteps,status,center_time,center_speed,center_pos,center_leaderGap,center_leaderSecureGap,center_followerGap,center_followerSecureGap
+reference,R0035,TH,97.0,1,96.0,399.0,A_0,0,269.999,401.2,0,0.0,2.44,1,15,16,reject,400.000,0.000,269.999,4.485,0.000,10.794,0.749
+help,R0035,TH,97.0,1,96.0,399.0,A_0,0,269.999,401.2,0,0.0,2.44,1,15,16,reject,400.000,0.000,269.999,4.485,0.000,10.794,0.749
+step,R0035,TH,0.0,0,0.0,287.4,A_0,0,36.397,289.4,0,37.429,2.49,0,0,0,screened,288.400,19.102,54.916,61.341,23.110,19.550,13.160
+both,R0035,TH,0.0,0,0.0,287.4,A_0,0,36.397,289.4,0,37.429,2.49,0,0,0,screened,288.400,19.102,54.916,61.341,23.110,19.550,13.160
+guard,R0035,TH,0.0,0,0.0,287.4,A_0,0,36.397,289.4,0,37.429,2.49,0,0,0,screened,288.400,19.102,54.916,61.341,23.110,19.550,13.160
+probe,R0035,TH,0.0,0,0.0,287.4,A_0,0,36.262,289.4,0,37.202,2.49,0,0,0,screened,288.400,18.967,54.673,61.732,21.593,19.458,14.053

@@ -79,11 +79,11 @@ def event(vid,typ,width,frames):
                 static=int(static) if b else '',slideSteps=sliding,slopeSteps=steep,
                 status='incomplete' if not b else 'reject' if static or sliding else 'review' if steep or peak>=50 else 'screened')
 
-def measure(task):
+def measure(task, validator=check, observe=None, output=None):
     arm,key=task
     d=Path(os.environ['V5_BASE'])/key if arm=='base' and os.getenv('V5_BASE') else WORK/arm/key
-    out=WORK/'metrics'/arm/key
-    flow,fingerprint=check(d,arm)
+    out=output if output is not None else WORK/'metrics'/arm/key
+    flow,fingerprint=validator(d,arm)
     trips={v.get('id'):v.attrib for v in ET.parse(d/'trips.xml').getroot()}
     demand={r['id']:r for r in read(d/'demand.csv')}
     assert set(demand)==set(trips)=={v.get('id') for v in flow.findall('vehicle')}
@@ -103,6 +103,7 @@ def measure(task):
                 assert vid==line.split(b'"')[1],line
             k=line.index(b' lane="')+7
             lane=line[k:k+3]
+            if observe is not None:observe(tick,vid,lane,line)
             hh=history[vid]
             if not hh or hh[-1][1]!=lane:hh.append((tick,lane))
             if vid.startswith(b'R') or (lane.startswith(b'D') and vid not in cross):

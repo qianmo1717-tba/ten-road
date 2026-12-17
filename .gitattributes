@@ -1,0 +1,4 @@
+# Preserve release bytes across platforms for SHA256 verification.
+results/v53/*.csv -text whitespace=cr-at-eol
+results/v53/*.svg -text whitespace=cr-at-eol
+results/v53/SHA256.txt -text whitespace=cr-at-eol

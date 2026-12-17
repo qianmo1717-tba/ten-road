@@ -26,7 +26,8 @@ class Checks(unittest.TestCase):
             for line in (d/'SHA256.txt').read_text().splitlines():
                 expected,file=line.split('  ')
                 self.assertEqual(digest((d/file).read_bytes()),expected)
-                with zipfile.ZipFile(d/file) as z:self.assertIsNone(z.testzip())
+                if file.endswith('.zip'):
+                    with zipfile.ZipFile(d/file) as z:self.assertIsNone(z.testzip())
 
     def test_pairing(self):
         folder=ROOT/'results/pairs'
