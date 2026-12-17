@@ -1,0 +1,137 @@
+﻿type,layer,parameter,meaning,value,unit,distribution,constraint,source,evidence,field_validated,limit
+M_CH,物理,length,车长,4.7,m,固定输入,>0,外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+M_CH,物理,width,车宽,2.0,m,固定输入,0–3.75 开区间,外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+M_CH,物理,maxSpeed,最高速度,33.33,m/s,固定输入,>0，另受限速约束,外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+M_CH,物理,accel,加速能力,5,m/s²,固定输入,>0,外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+M_CH,风格,decel,常规制动设置,4.5,m/s²,固定输入,正值，≤紧急能力,外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+M_CH,物理,emergencyDecel,紧急制动能力,8,m/s²,固定输入,≥常规制动,外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+M_CH,风格,minGap,最小停车间隙,2.5,m,固定输入,≥0,外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+M_CH,风格,tau,期望时距,1.3,s,固定输入,>0，不代替反应时间,外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+M_CH,风格,speedFactor,限速乘数,0.98,1,固定输入,>0，受最高速度截断,外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+M_CH,风格,speedDev,速度因子离散度,0,1,固定输入,≥0,外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+M_CH,风格,sigma,Krauss 扰动,未指定,1,不插补,"[0,1]，CH 未显式设置",外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+M_CH,跟驰,carFollowModel,跟驰规则,IDM,类别,固定输入,按原模型读取,外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+M_CH,更新,actionStepLength,决策更新间隔,0.2,s,固定输入,0.2 的正整数倍,外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+M_CH,换道,laneChangeModel,换道规则,LC2013,类别,固定输入,按原模型读取,外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+M_CH,换道,lcCooperative,协作系数,1,1,固定输入,当前值 1,外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+M_CH,换道,lcSpeedGain,速度收益系数,1,1,固定输入,当前值 1,外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+M_CH,换道,lcKeepRight,主动靠右倾向,0,1,固定输入,主线 0，匝道 0.6,外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+M_CA,物理,length,车长,4.7,m,固定输入,>0,外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+M_CA,物理,width,车宽,1.85,m,固定输入,0–3.75 开区间,外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+M_CA,物理,maxSpeed,最高速度,33.33,m/s,固定输入,>0，另受限速约束,外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+M_CA,物理,accel,加速能力,5,m/s²,固定输入,>0,外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+M_CA,AV策略,decel,常规制动设置,4.5,m/s²,固定输入,正值，≤紧急能力,外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+M_CA,物理,emergencyDecel,紧急制动能力,8,m/s²,固定输入,≥常规制动,外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+M_CA,AV策略,minGap,最小停车间隙,2.5,m,固定输入,≥0,外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+M_CA,AV策略,tau,期望时距,1.1,s,固定输入,>0，不代替反应时间,外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+M_CA,AV策略,speedFactor,限速乘数,0.98,1,固定输入,>0，受最高速度截断,外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+M_CA,AV策略,speedDev,速度因子离散度,0,1,固定输入,≥0,外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+M_CA,AV策略,sigma,Krauss 扰动,0.05,1,固定输入,"[0,1]，CH 未显式设置",外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+M_CA,AV策略,carFollowModel,跟驰规则,Krauss,类别,固定输入,按原模型读取,外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+M_CA,AV策略,actionStepLength,决策更新间隔,0.2,s,固定输入,0.2 的正整数倍,外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+M_CA,AV策略,laneChangeModel,换道规则,LC2013,类别,固定输入,按原模型读取,外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+M_CA,AV策略,lcCooperative,协作系数,1,1,固定输入,当前值 1,外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+M_CA,AV策略,lcSpeedGain,速度收益系数,1,1,固定输入,当前值 1,外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+M_CA,AV策略,lcKeepRight,主动靠右倾向,0,1,固定输入,主线 0，匝道 0.6,外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+M_TH,物理,length,车长,12,m,固定输入,>0,外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+M_TH,物理,width,车宽,2.5,m,固定输入,0–3.75 开区间,外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+M_TH,物理,maxSpeed,最高速度,25,m/s,固定输入,>0，另受限速约束,外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+M_TH,物理,accel,加速能力,1.3,m/s²,固定输入,>0,外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+M_TH,风格,decel,常规制动设置,3,m/s²,固定输入,正值，≤紧急能力,外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+M_TH,物理,emergencyDecel,紧急制动能力,6,m/s²,固定输入,≥常规制动,外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+M_TH,风格,minGap,最小停车间隙,2.5,m,固定输入,≥0,外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+M_TH,风格,tau,期望时距,1.6,s,固定输入,>0，不代替反应时间,外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+M_TH,风格,speedFactor,限速乘数,0.95,1,固定输入,>0，受最高速度截断,外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+M_TH,风格,speedDev,速度因子离散度,0,1,固定输入,≥0,外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+M_TH,风格,sigma,Krauss 扰动,0.35,1,固定输入,"[0,1]，CH 未显式设置",外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+M_TH,跟驰,carFollowModel,跟驰规则,Krauss,类别,固定输入,按原模型读取,外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+M_TH,更新,actionStepLength,决策更新间隔,0.6,s,固定输入,0.2 的正整数倍,外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+M_TH,换道,laneChangeModel,换道规则,LC2013,类别,固定输入,按原模型读取,外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+M_TH,换道,lcCooperative,协作系数,1,1,固定输入,当前值 1,外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+M_TH,换道,lcSpeedGain,速度收益系数,1,1,固定输入,当前值 1,外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+M_TH,换道,lcKeepRight,主动靠右倾向,0,1,固定输入,主线 0，匝道 0.6,外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+M_TA,物理,length,车长,8,m,固定输入,>0,外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+M_TA,物理,width,车宽,2.55,m,固定输入,0–3.75 开区间,外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+M_TA,物理,maxSpeed,最高速度,25,m/s,固定输入,>0，另受限速约束,外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+M_TA,物理,accel,加速能力,1.0,m/s²,固定输入,>0,外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+M_TA,AV策略,decel,常规制动设置,3,m/s²,固定输入,正值，≤紧急能力,外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+M_TA,物理,emergencyDecel,紧急制动能力,6,m/s²,固定输入,≥常规制动,外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+M_TA,AV策略,minGap,最小停车间隙,2.5,m,固定输入,≥0,外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+M_TA,AV策略,tau,期望时距,1.4,s,固定输入,>0，不代替反应时间,外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+M_TA,AV策略,speedFactor,限速乘数,0.95,1,固定输入,>0，受最高速度截断,外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+M_TA,AV策略,speedDev,速度因子离散度,0,1,固定输入,≥0,外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+M_TA,AV策略,sigma,Krauss 扰动,0.05,1,固定输入,"[0,1]，CH 未显式设置",外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+M_TA,AV策略,carFollowModel,跟驰规则,Krauss,类别,固定输入,按原模型读取,外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+M_TA,AV策略,actionStepLength,决策更新间隔,0.2,s,固定输入,0.2 的正整数倍,外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+M_TA,AV策略,laneChangeModel,换道规则,LC2013,类别,固定输入,按原模型读取,外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+M_TA,AV策略,lcCooperative,协作系数,1,1,固定输入,当前值 1,外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+M_TA,AV策略,lcSpeedGain,速度收益系数,1,1,固定输入,当前值 1,外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+M_TA,AV策略,lcKeepRight,主动靠右倾向,0,1,固定输入,主线 0，匝道 0.6,外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+R_CH,物理,length,车长,4.7,m,固定输入,>0,外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+R_CH,物理,width,车宽,2.0,m,固定输入,0–3.75 开区间,外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+R_CH,物理,maxSpeed,最高速度,33.33,m/s,固定输入,>0，另受限速约束,外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+R_CH,物理,accel,加速能力,5,m/s²,固定输入,>0,外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+R_CH,风格,decel,常规制动设置,4.5,m/s²,固定输入,正值，≤紧急能力,外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+R_CH,物理,emergencyDecel,紧急制动能力,8,m/s²,固定输入,≥常规制动,外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+R_CH,风格,minGap,最小停车间隙,2.5,m,固定输入,≥0,外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+R_CH,风格,tau,期望时距,1.3,s,固定输入,>0，不代替反应时间,外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+R_CH,风格,speedFactor,限速乘数,0.98,1,固定输入,>0，受最高速度截断,外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+R_CH,风格,speedDev,速度因子离散度,0,1,固定输入,≥0,外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+R_CH,风格,sigma,Krauss 扰动,未指定,1,不插补,"[0,1]，CH 未显式设置",外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+R_CH,跟驰,carFollowModel,跟驰规则,IDM,类别,固定输入,按原模型读取,外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+R_CH,更新,actionStepLength,决策更新间隔,0.2,s,固定输入,0.2 的正整数倍,外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+R_CH,换道,laneChangeModel,换道规则,LC2013,类别,固定输入,按原模型读取,外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+R_CH,换道,lcCooperative,协作系数,1,1,固定输入,当前值 1,外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+R_CH,换道,lcSpeedGain,速度收益系数,1,1,固定输入,当前值 1,外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+R_CH,换道,lcKeepRight,主动靠右倾向,0.6,1,固定输入,主线 0，匝道 0.6,外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+R_CA,物理,length,车长,4.7,m,固定输入,>0,外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+R_CA,物理,width,车宽,1.85,m,固定输入,0–3.75 开区间,外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+R_CA,物理,maxSpeed,最高速度,33.33,m/s,固定输入,>0，另受限速约束,外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+R_CA,物理,accel,加速能力,5,m/s²,固定输入,>0,外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+R_CA,AV策略,decel,常规制动设置,4.5,m/s²,固定输入,正值，≤紧急能力,外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+R_CA,物理,emergencyDecel,紧急制动能力,8,m/s²,固定输入,≥常规制动,外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+R_CA,AV策略,minGap,最小停车间隙,2.5,m,固定输入,≥0,外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+R_CA,AV策略,tau,期望时距,1.1,s,固定输入,>0，不代替反应时间,外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+R_CA,AV策略,speedFactor,限速乘数,0.98,1,固定输入,>0，受最高速度截断,外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+R_CA,AV策略,speedDev,速度因子离散度,0,1,固定输入,≥0,外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+R_CA,AV策略,sigma,Krauss 扰动,0.05,1,固定输入,"[0,1]，CH 未显式设置",外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+R_CA,AV策略,carFollowModel,跟驰规则,Krauss,类别,固定输入,按原模型读取,外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+R_CA,AV策略,actionStepLength,决策更新间隔,0.2,s,固定输入,0.2 的正整数倍,外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+R_CA,AV策略,laneChangeModel,换道规则,LC2013,类别,固定输入,按原模型读取,外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+R_CA,AV策略,lcCooperative,协作系数,1,1,固定输入,当前值 1,外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+R_CA,AV策略,lcSpeedGain,速度收益系数,1,1,固定输入,当前值 1,外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+R_CA,AV策略,lcKeepRight,主动靠右倾向,0.6,1,固定输入,主线 0，匝道 0.6,外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+R_TH,物理,length,车长,12,m,固定输入,>0,外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+R_TH,物理,width,车宽,2.5,m,固定输入,0–3.75 开区间,外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+R_TH,物理,maxSpeed,最高速度,25,m/s,固定输入,>0，另受限速约束,外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+R_TH,物理,accel,加速能力,1.3,m/s²,固定输入,>0,外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+R_TH,风格,decel,常规制动设置,3,m/s²,固定输入,正值，≤紧急能力,外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+R_TH,物理,emergencyDecel,紧急制动能力,6,m/s²,固定输入,≥常规制动,外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+R_TH,风格,minGap,最小停车间隙,2.5,m,固定输入,≥0,外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+R_TH,风格,tau,期望时距,1.6,s,固定输入,>0，不代替反应时间,外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+R_TH,风格,speedFactor,限速乘数,0.95,1,固定输入,>0，受最高速度截断,外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+R_TH,风格,speedDev,速度因子离散度,0,1,固定输入,≥0,外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+R_TH,风格,sigma,Krauss 扰动,0.35,1,固定输入,"[0,1]，CH 未显式设置",外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+R_TH,跟驰,carFollowModel,跟驰规则,Krauss,类别,固定输入,按原模型读取,外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+R_TH,更新,actionStepLength,决策更新间隔,0.2,s,固定输入,0.2 的正整数倍,外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+R_TH,换道,laneChangeModel,换道规则,LC2013,类别,固定输入,按原模型读取,外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+R_TH,换道,lcCooperative,协作系数,1,1,固定输入,当前值 1,外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+R_TH,换道,lcSpeedGain,速度收益系数,1,1,固定输入,当前值 1,外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+R_TH,换道,lcKeepRight,主动靠右倾向,0.6,1,固定输入,主线 0，匝道 0.6,外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+R_TA,物理,length,车长,8,m,固定输入,>0,外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+R_TA,物理,width,车宽,2.55,m,固定输入,0–3.75 开区间,外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+R_TA,物理,maxSpeed,最高速度,25,m/s,固定输入,>0，另受限速约束,外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+R_TA,物理,accel,加速能力,1.0,m/s²,固定输入,>0,外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+R_TA,AV策略,decel,常规制动设置,3,m/s²,固定输入,正值，≤紧急能力,外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+R_TA,物理,emergencyDecel,紧急制动能力,6,m/s²,固定输入,≥常规制动,外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+R_TA,AV策略,minGap,最小停车间隙,2.5,m,固定输入,≥0,外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+R_TA,AV策略,tau,期望时距,1.4,s,固定输入,>0，不代替反应时间,外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+R_TA,AV策略,speedFactor,限速乘数,0.95,1,固定输入,>0，受最高速度截断,外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+R_TA,AV策略,speedDev,速度因子离散度,0,1,固定输入,≥0,外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+R_TA,AV策略,sigma,Krauss 扰动,0.05,1,固定输入,"[0,1]，CH 未显式设置",外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+R_TA,AV策略,carFollowModel,跟驰规则,Krauss,类别,固定输入,按原模型读取,外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+R_TA,AV策略,actionStepLength,决策更新间隔,0.2,s,固定输入,0.2 的正整数倍,外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+R_TA,AV策略,laneChangeModel,换道规则,LC2013,类别,固定输入,按原模型读取,外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+R_TA,AV策略,lcCooperative,协作系数,1,1,固定输入,当前值 1,外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+R_TA,AV策略,lcSpeedGain,速度收益系数,1,1,固定输入,当前值 1,外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量
+R_TA,AV策略,lcKeepRight,主动靠右倾向,0.6,1,固定输入,主线 0，匝道 0.6,外部设定,"6cc4e7d · V5.3 step / study/v53.py, candidate.py, V5/baseline.zip",否,模型配置，非现场测量

@@ -6,3 +6,7 @@ work/
 *.gz
 *.log
 .env
+/private_stage3/
+/stage3/private/
+.~lock.*#
+~$*

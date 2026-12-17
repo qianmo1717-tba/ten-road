@@ -1,0 +1,1128 @@
+[
+  {
+    "example": "no_svo",
+    "s": {
+      "vehicle": "CH",
+      "speed": 20.0,
+      "front": 26.0,
+      "back": 40.0,
+      "lead_a": 0.0,
+      "adjacent": false,
+      "left_front": 38.0,
+      "left_back": 38.0,
+      "cut": false,
+      "lateral_ok": true,
+      "remaining": 125.0,
+      "cost": 2.0,
+      "benefit": 6.0
+    },
+    "u": {
+      "code": "U0",
+      "wait": 8.0,
+      "available": 4.5,
+      "delta_speed": 0.0
+    },
+    "theta": 0,
+    "lam": 3,
+    "style": 0,
+    "scale": 10,
+    "result": {
+      "action_id": "U0",
+      "modes": "KY",
+      "prob": {
+        "K": 0.6456563062257954,
+        "Y": 0.3543436937742045,
+        "L": 0.0,
+        "A": 0.0
+      },
+      "why": {
+        "K": [],
+        "Y": [],
+        "L": [
+          "closed"
+        ],
+        "A": [
+          "front"
+        ]
+      },
+      "cut": false,
+      "state": "choice",
+      "informative": true,
+      "opportunity": true,
+      "own": {
+        "K": 0.0,
+        "Y": 2.0,
+        "L": 1.5,
+        "A": -1.0
+      },
+      "other": {
+        "K": 8.0,
+        "Y": 2.0,
+        "L": 1.0,
+        "A": 10.0
+      },
+      "Ci": {
+        "K": 0.0,
+        "Y": 0.2,
+        "L": 0.15,
+        "A": -0.1
+      },
+      "Ce": {
+        "K": 0.8,
+        "Y": 0.2,
+        "L": 0.1,
+        "A": 1.0
+      },
+      "J": {
+        "K": 0.0,
+        "Y": 0.2
+      }
+    }
+  },
+  {
+    "example": "anchor",
+    "s": {
+      "vehicle": "CH",
+      "speed": 20.0,
+      "front": 26.0,
+      "back": 40.0,
+      "lead_a": 0.0,
+      "adjacent": false,
+      "left_front": 38.0,
+      "left_back": 38.0,
+      "cut": false,
+      "lateral_ok": true,
+      "remaining": 125.0,
+      "cost": 2.0,
+      "benefit": 6.0
+    },
+    "u": {
+      "code": "U0",
+      "wait": 8.0,
+      "available": 4.5,
+      "delta_speed": 0.0
+    },
+    "theta": 30,
+    "lam": 3,
+    "style": 0,
+    "scale": 10,
+    "result": {
+      "action_id": "U0",
+      "modes": "KY",
+      "prob": {
+        "K": 0.40603410153275654,
+        "Y": 0.5939658984672435,
+        "L": 0.0,
+        "A": 0.0
+      },
+      "why": {
+        "K": [],
+        "Y": [],
+        "L": [
+          "closed"
+        ],
+        "A": [
+          "front"
+        ]
+      },
+      "cut": false,
+      "state": "choice",
+      "informative": true,
+      "opportunity": true,
+      "own": {
+        "K": 0.0,
+        "Y": 2.0,
+        "L": 1.5,
+        "A": -1.0
+      },
+      "other": {
+        "K": 8.0,
+        "Y": 2.0,
+        "L": 1.0,
+        "A": 10.0
+      },
+      "Ci": {
+        "K": 0.0,
+        "Y": 0.2,
+        "L": 0.15,
+        "A": -0.1
+      },
+      "Ce": {
+        "K": 0.8,
+        "Y": 0.2,
+        "L": 0.1,
+        "A": 1.0
+      },
+      "J": {
+        "K": 0.39999999999999997,
+        "Y": 0.27320508075688776
+      }
+    }
+  },
+  {
+    "example": "preference",
+    "s": {
+      "vehicle": "CH",
+      "speed": 20.0,
+      "front": 26.0,
+      "back": 40.0,
+      "lead_a": 0.0,
+      "adjacent": false,
+      "left_front": 38.0,
+      "left_back": 38.0,
+      "cut": false,
+      "lateral_ok": true,
+      "remaining": 125.0,
+      "cost": 2.0,
+      "benefit": 6.0
+    },
+    "u": {
+      "code": "U0",
+      "wait": 8.0,
+      "available": 4.5,
+      "delta_speed": 0.0
+    },
+    "theta": 60,
+    "lam": 3,
+    "style": 0,
+    "scale": 10,
+    "result": {
+      "action_id": "U0",
+      "modes": "KY",
+      "prob": {
+        "K": 0.22117265791642818,
+        "Y": 0.7788273420835717,
+        "L": 0.0,
+        "A": 0.0
+      },
+      "why": {
+        "K": [],
+        "Y": [],
+        "L": [
+          "closed"
+        ],
+        "A": [
+          "front"
+        ]
+      },
+      "cut": false,
+      "state": "choice",
+      "informative": true,
+      "opportunity": true,
+      "own": {
+        "K": 0.0,
+        "Y": 2.0,
+        "L": 1.5,
+        "A": -1.0
+      },
+      "other": {
+        "K": 8.0,
+        "Y": 2.0,
+        "L": 1.0,
+        "A": 10.0
+      },
+      "Ci": {
+        "K": 0.0,
+        "Y": 0.2,
+        "L": 0.15,
+        "A": -0.1
+      },
+      "Ce": {
+        "K": 0.8,
+        "Y": 0.2,
+        "L": 0.1,
+        "A": 1.0
+      },
+      "J": {
+        "K": 0.6928203230275509,
+        "Y": 0.27320508075688776
+      }
+    }
+  },
+  {
+    "example": "style",
+    "s": {
+      "vehicle": "CH",
+      "speed": 20.0,
+      "front": 26.0,
+      "back": 40.0,
+      "lead_a": 0.0,
+      "adjacent": false,
+      "left_front": 38.0,
+      "left_back": 38.0,
+      "cut": false,
+      "lateral_ok": true,
+      "remaining": 125.0,
+      "cost": 2.0,
+      "benefit": 6.0
+    },
+    "u": {
+      "code": "U0",
+      "wait": 8.0,
+      "available": 4.5,
+      "delta_speed": 0.0
+    },
+    "theta": 30,
+    "lam": 3,
+    "style": 1.5,
+    "scale": 10,
+    "result": {
+      "action_id": "U0",
+      "modes": "KY",
+      "prob": {
+        "K": 0.5023316515915213,
+        "Y": 0.4976683484084788,
+        "L": 0.0,
+        "A": 0.0
+      },
+      "why": {
+        "K": [],
+        "Y": [],
+        "L": [
+          "closed"
+        ],
+        "A": [
+          "front"
+        ]
+      },
+      "cut": false,
+      "state": "choice",
+      "informative": true,
+      "opportunity": true,
+      "own": {
+        "K": 0.0,
+        "Y": 2.0,
+        "L": 1.5,
+        "A": -1.0
+      },
+      "other": {
+        "K": 8.0,
+        "Y": 2.0,
+        "L": 1.0,
+        "A": 10.0
+      },
+      "Ci": {
+        "K": 0.0,
+        "Y": 0.35,
+        "L": 0.375,
+        "A": 0.020000000000000018
+      },
+      "Ce": {
+        "K": 0.8,
+        "Y": 0.2,
+        "L": 0.1,
+        "A": 1.0
+      },
+      "J": {
+        "K": 0.39999999999999997,
+        "Y": 0.4031088913245535
+      }
+    }
+  },
+  {
+    "example": "blocked_rear",
+    "s": {
+      "vehicle": "CH",
+      "speed": 20.0,
+      "front": 26.0,
+      "back": 22,
+      "lead_a": 0.0,
+      "adjacent": false,
+      "left_front": 38.0,
+      "left_back": 38.0,
+      "cut": false,
+      "lateral_ok": true,
+      "remaining": 125.0,
+      "cost": 2.0,
+      "benefit": 6.0
+    },
+    "u": {
+      "code": "U0",
+      "wait": 8.0,
+      "available": 4.5,
+      "delta_speed": 0.0
+    },
+    "theta": 30,
+    "lam": 3,
+    "style": 0,
+    "scale": 10,
+    "result": {
+      "action_id": "U0",
+      "modes": "K",
+      "prob": {
+        "K": 1.0,
+        "Y": 0.0,
+        "L": 0.0,
+        "A": 0.0
+      },
+      "why": {
+        "K": [],
+        "Y": [
+          "rear"
+        ],
+        "L": [
+          "closed"
+        ],
+        "A": [
+          "front"
+        ]
+      },
+      "cut": false,
+      "state": "forced",
+      "informative": false,
+      "opportunity": false,
+      "own": {
+        "K": 0.0,
+        "Y": 2.0,
+        "L": 1.5,
+        "A": -1.0
+      },
+      "other": {
+        "K": 8.0,
+        "Y": 2.0,
+        "L": 1.0,
+        "A": 10.0
+      },
+      "Ci": {
+        "K": 0.0,
+        "Y": 0.2,
+        "L": 0.15,
+        "A": -0.1
+      },
+      "Ce": {
+        "K": 0.8,
+        "Y": 0.2,
+        "L": 0.1,
+        "A": 1.0
+      },
+      "J": {
+        "K": 0.39999999999999997
+      }
+    }
+  },
+  {
+    "example": "forced_brake",
+    "s": {
+      "vehicle": "CH",
+      "speed": 20.0,
+      "front": 24,
+      "back": 40.0,
+      "lead_a": -1,
+      "adjacent": false,
+      "left_front": 38.0,
+      "left_back": 38.0,
+      "cut": false,
+      "lateral_ok": true,
+      "remaining": 125.0,
+      "cost": 2.0,
+      "benefit": 6.0
+    },
+    "u": {
+      "code": "U0",
+      "wait": 8.0,
+      "available": 4.5,
+      "delta_speed": 0.0
+    },
+    "theta": 30,
+    "lam": 3,
+    "style": 0,
+    "scale": 10,
+    "result": {
+      "action_id": "U0",
+      "modes": "Y",
+      "prob": {
+        "K": 0.0,
+        "Y": 1.0,
+        "L": 0.0,
+        "A": 0.0
+      },
+      "why": {
+        "K": [
+          "front"
+        ],
+        "Y": [],
+        "L": [
+          "front",
+          "closed"
+        ],
+        "A": [
+          "front"
+        ]
+      },
+      "cut": false,
+      "state": "forced",
+      "informative": false,
+      "opportunity": false,
+      "own": {
+        "K": 0.0,
+        "Y": 2.0,
+        "L": 1.5,
+        "A": -1.0
+      },
+      "other": {
+        "K": 8.0,
+        "Y": 2.0,
+        "L": 1.0,
+        "A": 10.0
+      },
+      "Ci": {
+        "K": 0.0,
+        "Y": 0.2,
+        "L": 0.15,
+        "A": -0.1
+      },
+      "Ce": {
+        "K": 0.8,
+        "Y": 0.2,
+        "L": 0.1,
+        "A": 1.0
+      },
+      "J": {
+        "Y": 0.27320508075688776
+      }
+    }
+  },
+  {
+    "example": "open",
+    "s": {
+      "vehicle": "CH",
+      "speed": 20.0,
+      "front": 46,
+      "back": 40.0,
+      "lead_a": 0.0,
+      "adjacent": true,
+      "left_front": 38.0,
+      "left_back": 38.0,
+      "cut": false,
+      "lateral_ok": true,
+      "remaining": 125.0,
+      "cost": 2.0,
+      "benefit": 6.0
+    },
+    "u": {
+      "code": "U0",
+      "wait": 8.0,
+      "available": 4.5,
+      "delta_speed": 0.0
+    },
+    "theta": 30,
+    "lam": 3,
+    "style": 0,
+    "scale": 10,
+    "result": {
+      "action_id": "U0",
+      "modes": "KYLA",
+      "prob": {
+        "K": 0.18660884900904529,
+        "Y": 0.2729802552179324,
+        "L": 0.36115357303032986,
+        "A": 0.1792573227426924
+      },
+      "why": {
+        "K": [],
+        "Y": [],
+        "L": [],
+        "A": []
+      },
+      "cut": false,
+      "state": "choice",
+      "informative": true,
+      "opportunity": true,
+      "own": {
+        "K": 0.0,
+        "Y": 2.0,
+        "L": 1.5,
+        "A": -1.0
+      },
+      "other": {
+        "K": 8.0,
+        "Y": 2.0,
+        "L": 1.0,
+        "A": 10.0
+      },
+      "Ci": {
+        "K": 0.0,
+        "Y": 0.2,
+        "L": 0.15,
+        "A": -0.1
+      },
+      "Ce": {
+        "K": 0.8,
+        "Y": 0.2,
+        "L": 0.1,
+        "A": 1.0
+      },
+      "J": {
+        "K": 0.39999999999999997,
+        "Y": 0.27320508075688776,
+        "L": 0.1799038105676658,
+        "A": 0.41339745962155605
+      }
+    }
+  },
+  {
+    "example": "cut",
+    "s": {
+      "vehicle": "CH",
+      "speed": 20.0,
+      "front": 46,
+      "back": 40.0,
+      "lead_a": 0.0,
+      "adjacent": true,
+      "left_front": 38.0,
+      "left_back": 38.0,
+      "cut": true,
+      "lateral_ok": true,
+      "remaining": 125.0,
+      "cost": 2.0,
+      "benefit": 6.0
+    },
+    "u": {
+      "code": "U0",
+      "wait": 8.0,
+      "available": 4.5,
+      "delta_speed": 0.0
+    },
+    "theta": 30,
+    "lam": 3,
+    "style": 0,
+    "scale": 10,
+    "result": {
+      "action_id": "U0",
+      "modes": "KYA",
+      "prob": {
+        "K": 0.29210282961777406,
+        "Y": 0.42730184234229496,
+        "L": 0.0,
+        "A": 0.280595328039931
+      },
+      "why": {
+        "K": [],
+        "Y": [],
+        "L": [
+          "cut_conflict"
+        ],
+        "A": []
+      },
+      "cut": true,
+      "state": "choice",
+      "informative": true,
+      "opportunity": true,
+      "own": {
+        "K": 0.0,
+        "Y": 2.0,
+        "L": 1.5,
+        "A": -1.0
+      },
+      "other": {
+        "K": 8.0,
+        "Y": 2.0,
+        "L": 1.0,
+        "A": 10.0
+      },
+      "Ci": {
+        "K": 0.0,
+        "Y": 0.2,
+        "L": 0.15,
+        "A": -0.1
+      },
+      "Ce": {
+        "K": 0.8,
+        "Y": 0.2,
+        "L": 0.1,
+        "A": 1.0
+      },
+      "J": {
+        "K": 0.39999999999999997,
+        "Y": 0.27320508075688776,
+        "A": 0.41339745962155605
+      }
+    }
+  },
+  {
+    "example": "late",
+    "s": {
+      "vehicle": "CH",
+      "speed": 20.0,
+      "front": 26.0,
+      "back": 40.0,
+      "lead_a": 0.0,
+      "adjacent": false,
+      "left_front": 38.0,
+      "left_back": 38.0,
+      "cut": false,
+      "lateral_ok": true,
+      "remaining": 125.0,
+      "cost": 2.0,
+      "benefit": 6.0
+    },
+    "u": {
+      "code": "late",
+      "wait": 8,
+      "available": 2.5,
+      "delta_speed": 0
+    },
+    "theta": 30,
+    "lam": 3,
+    "style": 0,
+    "scale": 10,
+    "result": {
+      "action_id": "late",
+      "modes": "K",
+      "prob": {
+        "K": 1.0,
+        "Y": 0.0,
+        "L": 0.0,
+        "A": 0.0
+      },
+      "why": {
+        "K": [],
+        "Y": [
+          "too_late"
+        ],
+        "L": [
+          "closed",
+          "too_late"
+        ],
+        "A": [
+          "front"
+        ]
+      },
+      "cut": false,
+      "state": "forced",
+      "informative": false,
+      "opportunity": false,
+      "own": {
+        "K": 0.0,
+        "Y": 2.0,
+        "L": 1.5,
+        "A": -1.0
+      },
+      "other": {
+        "K": 8,
+        "Y": 2.0,
+        "L": 1.0,
+        "A": 10.0
+      },
+      "Ci": {
+        "K": 0.0,
+        "Y": 0.2,
+        "L": 0.15,
+        "A": -0.1
+      },
+      "Ce": {
+        "K": 0.8,
+        "Y": 0.2,
+        "L": 0.1,
+        "A": 1.0
+      },
+      "J": {
+        "K": 0.39999999999999997
+      }
+    }
+  },
+  {
+    "example": "fast",
+    "s": {
+      "vehicle": "CH",
+      "speed": 20.0,
+      "front": 26.0,
+      "back": 40.0,
+      "lead_a": 0.0,
+      "adjacent": false,
+      "left_front": 38.0,
+      "left_back": 38.0,
+      "cut": false,
+      "lateral_ok": true,
+      "remaining": 63,
+      "cost": 2.0,
+      "benefit": 6.0
+    },
+    "u": {
+      "code": "fast",
+      "wait": 8,
+      "available": 4.5,
+      "delta_speed": 3
+    },
+    "theta": 30,
+    "lam": 3,
+    "style": 0,
+    "scale": 10,
+    "result": {
+      "action_id": "fast",
+      "modes": "K",
+      "prob": {
+        "K": 1.0,
+        "Y": 0.0,
+        "L": 0.0,
+        "A": 0.0
+      },
+      "why": {
+        "K": [],
+        "Y": [
+          "too_late"
+        ],
+        "L": [
+          "closed",
+          "too_late"
+        ],
+        "A": [
+          "front"
+        ]
+      },
+      "cut": false,
+      "state": "forced",
+      "informative": false,
+      "opportunity": false,
+      "own": {
+        "K": 0.0,
+        "Y": 2.0,
+        "L": 1.5,
+        "A": -1.0
+      },
+      "other": {
+        "K": 8,
+        "Y": 2.0,
+        "L": 1.0,
+        "A": 10.0
+      },
+      "Ci": {
+        "K": 0.0,
+        "Y": 0.2,
+        "L": 0.15,
+        "A": -0.1
+      },
+      "Ce": {
+        "K": 0.8,
+        "Y": 0.2,
+        "L": 0.1,
+        "A": 1.0
+      },
+      "J": {
+        "K": 0.39999999999999997
+      }
+    }
+  },
+  {
+    "example": "speed_ref",
+    "s": {
+      "vehicle": "CH",
+      "speed": 20.0,
+      "front": 26.0,
+      "back": 40.0,
+      "lead_a": 0.0,
+      "adjacent": false,
+      "left_front": 38.0,
+      "left_back": 38.0,
+      "cut": false,
+      "lateral_ok": true,
+      "remaining": 63,
+      "cost": 2.0,
+      "benefit": 6.0
+    },
+    "u": {
+      "code": "U0",
+      "wait": 8.0,
+      "available": 4.5,
+      "delta_speed": 0.0
+    },
+    "theta": 30,
+    "lam": 3,
+    "style": 0,
+    "scale": 10,
+    "result": {
+      "action_id": "U0",
+      "modes": "KY",
+      "prob": {
+        "K": 0.40603410153275654,
+        "Y": 0.5939658984672435,
+        "L": 0.0,
+        "A": 0.0
+      },
+      "why": {
+        "K": [],
+        "Y": [],
+        "L": [
+          "closed"
+        ],
+        "A": [
+          "front"
+        ]
+      },
+      "cut": false,
+      "state": "choice",
+      "informative": true,
+      "opportunity": true,
+      "own": {
+        "K": 0.0,
+        "Y": 2.0,
+        "L": 1.5,
+        "A": -1.0
+      },
+      "other": {
+        "K": 8.0,
+        "Y": 2.0,
+        "L": 1.0,
+        "A": 10.0
+      },
+      "Ci": {
+        "K": 0.0,
+        "Y": 0.2,
+        "L": 0.15,
+        "A": -0.1
+      },
+      "Ce": {
+        "K": 0.8,
+        "Y": 0.2,
+        "L": 0.1,
+        "A": 1.0
+      },
+      "J": {
+        "K": 0.39999999999999997,
+        "Y": 0.27320508075688776
+      }
+    }
+  },
+  {
+    "example": "failed",
+    "s": {
+      "vehicle": "CH",
+      "speed": 20.0,
+      "front": 24,
+      "back": 22,
+      "lead_a": -1,
+      "adjacent": false,
+      "left_front": 38.0,
+      "left_back": 38.0,
+      "cut": false,
+      "lateral_ok": true,
+      "remaining": 125.0,
+      "cost": 2.0,
+      "benefit": 6.0
+    },
+    "u": {
+      "code": "U0",
+      "wait": 8.0,
+      "available": 4.5,
+      "delta_speed": 0.0
+    },
+    "theta": 30,
+    "lam": 3,
+    "style": 0,
+    "scale": 10,
+    "result": {
+      "action_id": "U0",
+      "modes": "",
+      "prob": {
+        "K": 0.0,
+        "Y": 0.0,
+        "L": 0.0,
+        "A": 0.0
+      },
+      "why": {
+        "K": [
+          "front"
+        ],
+        "Y": [
+          "rear"
+        ],
+        "L": [
+          "front",
+          "closed"
+        ],
+        "A": [
+          "front"
+        ]
+      },
+      "cut": false,
+      "state": "failure",
+      "informative": false,
+      "opportunity": false,
+      "own": {
+        "K": 0.0,
+        "Y": 2.0,
+        "L": 1.5,
+        "A": -1.0
+      },
+      "other": {
+        "K": 8.0,
+        "Y": 2.0,
+        "L": 1.0,
+        "A": 10.0
+      },
+      "Ci": {
+        "K": 0.0,
+        "Y": 0.2,
+        "L": 0.15,
+        "A": -0.1
+      },
+      "Ce": {
+        "K": 0.8,
+        "Y": 0.2,
+        "L": 0.1,
+        "A": 1.0
+      },
+      "J": {}
+    }
+  },
+  {
+    "example": "scale_equivalent",
+    "s": {
+      "vehicle": "CH",
+      "speed": 20.0,
+      "front": 26.0,
+      "back": 40.0,
+      "lead_a": 0.0,
+      "adjacent": false,
+      "left_front": 38.0,
+      "left_back": 38.0,
+      "cut": false,
+      "lateral_ok": true,
+      "remaining": 125.0,
+      "cost": 2.0,
+      "benefit": 6.0
+    },
+    "u": {
+      "code": "U0",
+      "wait": 8.0,
+      "available": 4.5,
+      "delta_speed": 0.0
+    },
+    "theta": 30,
+    "lam": 6,
+    "style": 0,
+    "scale": 20,
+    "result": {
+      "action_id": "U0",
+      "modes": "KY",
+      "prob": {
+        "K": 0.40603410153275654,
+        "Y": 0.5939658984672435,
+        "L": 0.0,
+        "A": 0.0
+      },
+      "why": {
+        "K": [],
+        "Y": [],
+        "L": [
+          "closed"
+        ],
+        "A": [
+          "front"
+        ]
+      },
+      "cut": false,
+      "state": "choice",
+      "informative": true,
+      "opportunity": true,
+      "own": {
+        "K": 0.0,
+        "Y": 2.0,
+        "L": 1.5,
+        "A": -1.0
+      },
+      "other": {
+        "K": 8.0,
+        "Y": 2.0,
+        "L": 1.0,
+        "A": 10.0
+      },
+      "Ci": {
+        "K": 0.0,
+        "Y": 0.1,
+        "L": 0.075,
+        "A": -0.05
+      },
+      "Ce": {
+        "K": 0.4,
+        "Y": 0.1,
+        "L": 0.05,
+        "A": 0.5
+      },
+      "J": {
+        "K": 0.19999999999999998,
+        "Y": 0.13660254037844388
+      }
+    }
+  },
+  {
+    "example": "less_random",
+    "s": {
+      "vehicle": "CH",
+      "speed": 20.0,
+      "front": 26.0,
+      "back": 40.0,
+      "lead_a": 0.0,
+      "adjacent": false,
+      "left_front": 38.0,
+      "left_back": 38.0,
+      "cut": false,
+      "lateral_ok": true,
+      "remaining": 125.0,
+      "cost": 2.0,
+      "benefit": 6.0
+    },
+    "u": {
+      "code": "U0",
+      "wait": 8.0,
+      "available": 4.5,
+      "delta_speed": 0.0
+    },
+    "theta": 30,
+    "lam": 6,
+    "style": 0,
+    "scale": 10,
+    "result": {
+      "action_id": "U0",
+      "modes": "KY",
+      "prob": {
+        "K": 0.3184792193966235,
+        "Y": 0.6815207806033766,
+        "L": 0.0,
+        "A": 0.0
+      },
+      "why": {
+        "K": [],
+        "Y": [],
+        "L": [
+          "closed"
+        ],
+        "A": [
+          "front"
+        ]
+      },
+      "cut": false,
+      "state": "choice",
+      "informative": true,
+      "opportunity": true,
+      "own": {
+        "K": 0.0,
+        "Y": 2.0,
+        "L": 1.5,
+        "A": -1.0
+      },
+      "other": {
+        "K": 8.0,
+        "Y": 2.0,
+        "L": 1.0,
+        "A": 10.0
+      },
+      "Ci": {
+        "K": 0.0,
+        "Y": 0.2,
+        "L": 0.15,
+        "A": -0.1
+      },
+      "Ce": {
+        "K": 0.8,
+        "Y": 0.2,
+        "L": 0.1,
+        "A": 1.0
+      },
+      "J": {
+        "K": 0.39999999999999997,
+        "Y": 0.27320508075688776
+      }
+    }
+  }
+]

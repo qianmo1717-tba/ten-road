@@ -1,6 +1,12 @@
 # 十车道高速公路合流研究
 
-## 当前进展 · V5.3
+## 第三阶段 · SVO 调研与驾驶员异质性建模
+
+[提交清单与运行说明](stage3/README.md) · [研究报告](stage3/Stage3.pdf) · [可编辑版](stage3/Stage3.docx) · [补充调查题本](stage3/3B/pilot.html) · [第四阶段接口](stage3/handoff.md)
+
+已按原始题本核对 1,226 份伦理选择问卷，完成合流题本设计与合成参数恢复。现有数据不能支持个人驾驶偏好识别。真人预测试、正式回收及实际行为验证分别待做。
+
+## 第二阶段 · V5.3
 
 [试验报告与复跑步骤](results/v53/README.md) · [分组结果](results/v53/summary.csv) · [配对区间](results/v53/intervals.csv) · [待复核车辆](results/v53/review.csv)
 

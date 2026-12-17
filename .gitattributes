@@ -2,3 +2,6 @@
 results/v53/*.csv -text whitespace=cr-at-eol
 results/v53/*.svg -text whitespace=cr-at-eol
 results/v53/SHA256.txt -text whitespace=cr-at-eol
+stage3/** -text whitespace=cr-at-eol
+stage3/*.pdf binary
+stage3/*.docx binary

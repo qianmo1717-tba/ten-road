@@ -1,0 +1,15 @@
+﻿example,theta,lam,style,scale,modes,status,K,Y,L,A,block_K,block_Y,block_L,block_A
+no_svo,0,3,0,10,KY,choice,0.645656,0.354344,0.0,0.0,,,closed,front
+anchor,30,3,0,10,KY,choice,0.406034,0.593966,0.0,0.0,,,closed,front
+preference,60,3,0,10,KY,choice,0.221173,0.778827,0.0,0.0,,,closed,front
+style,30,3,1.5,10,KY,choice,0.502332,0.497668,0.0,0.0,,,closed,front
+blocked_rear,30,3,0,10,K,forced,1.0,0.0,0.0,0.0,,rear,closed,front
+forced_brake,30,3,0,10,Y,forced,0.0,1.0,0.0,0.0,front,,front|closed,front
+open,30,3,0,10,KYLA,choice,0.186609,0.27298,0.361154,0.179257,,,,
+cut,30,3,0,10,KYA,choice,0.292103,0.427302,0.0,0.280595,,,cut_conflict,
+late,30,3,0,10,K,forced,1.0,0.0,0.0,0.0,,too_late,closed|too_late,front
+fast,30,3,0,10,K,forced,1.0,0.0,0.0,0.0,,too_late,closed|too_late,front
+speed_ref,30,3,0,10,KY,choice,0.406034,0.593966,0.0,0.0,,,closed,front
+failed,30,3,0,10,,failure,0.0,0.0,0.0,0.0,front,rear,front|closed,front
+scale_equivalent,30,6,0,20,KY,choice,0.406034,0.593966,0.0,0.0,,,closed,front
+less_random,30,6,0,10,KY,choice,0.318479,0.681521,0.0,0.0,,,closed,front

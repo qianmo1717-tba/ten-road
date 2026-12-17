@@ -1,0 +1,2 @@
+﻿code_rows,code_blank,code_duplicates,text_rows,text_blank,text_duplicates,both,left_only,right_only,conflict,unanswered,illegal,not_applicable,matched_cells,serial_range,serial_holes,primary,all_A,all_B,ge40,ge42,speed_lt300,duration_median,pattern_rows,extra_patterns,source_panel,other_sources,holdout,dev
+1226,0,0,1226,0,0,1226,0,0,0,0,0,0,61300,"[1, 1900]",674,1226,7,3,23,14,0,650,163,113,1225,1,245,981

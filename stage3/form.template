@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>高速入口驾驶选择 · 预测试</title>
+<style>
+*{box-sizing:border-box}body{background:#eef3f5;color:#153344;font:17px/1.7 system-ui,"Microsoft Yahei";margin:0}main{max-width:840px;margin:3vh auto;background:white;border-radius:18px;padding:clamp(16px,4vw,40px)}header{font-size:14px;color:#01685f;font-weight:bold;letter-spacing:1px}h1{font-size:clamp(22px,4vw,30px);line-height:1.35;margin:12px 0}h2{font-size:19px}button,select{font:inherit;color:inherit;background:white;padding:10px 15px;border-radius:10px;border:1px solid #8aabb2;cursor:pointer;max-width:100%}button:hover,button:focus{background:#e1f5ef}button.primary{background:#006c62;color:white}button:disabled{opacity:.4;cursor:default}#options{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:10px}#options button{text-align:left;border:2px solid #d6e6e7;padding:14px}#options button[aria-pressed=true]{border-color:#007068;background:#e5f6f1}b{color:#085764}small{font-size:14px;color:#465e6c}svg{width:100%;display:block;margin:15px 0}progress{width:100%;accent-color:#007565}footer{display:flex;justify-content:space-between;margin-top:20px}#msg{color:#9d4300}label{display:block;margin:16px 0}input{width:19px;height:19px}p{margin:12px 0}
+</style>
+<main><header>十车道研究　/　高速入口驾驶选择　·　预测试 1.0</header><section id="view"></section>
+<footer><button id="stop">退出并清除本页作答</button><small>离线运行 · 不联网提交</small></footer></main>
+<script>
+'use strict';
+const bank=__BANK__, $=id=>document.getElementById(id), view=$('view');
+let group,order,answer,started,index,log,session,miss;
+const random=n=>Math.floor(crypto.getRandomValues(new Uint32Array(1))[0]/4294967296*n);
+function shuffle(a){for(let i=a.length-1;i>0;i--){let j=random(i+1);[a[i],a[j]]=[a[j],a[i]]}return a}
+function home(){
+  log=[];session=null;order=[];index=0;miss=0;
+  view.innerHTML='<h1>在高速入口，你会怎么开？</h1><p>请想象自己驾驶主路最右侧的车。我们想了解你如何权衡自己的时间、匝道车的等待和驾驶操作。没有标准的道德答案，不需要判断事故责任。</p><p>这是一份研究预测试。先完成 3 道理解题，再答 15 个短场景，预计 6–10 分钟。每题只展示本题允许的动作，所有延误均为题设。请在停车后或室内作答。</p><p>参与自愿，可随时退出。程序不收集姓名、联系方式、位置或车辆编号。仅在你主动导出时保存随机编号、题序、选项、理由类别、理解题错误次数和答题时长。文件只用于本研究的题本改进和选择分析。是否交给研究人员由你决定。若有疑问，请先联系现场研究人员。</p><label><input type="checkbox" id="ok"> 我已满 18 岁，有实际驾驶经历，已了解上述说明并自愿参加。</label><button class="primary" id="begin">开始理解检查</button><p id="msg" role="alert"></p>';
+  $('begin').onclick=()=>{if(!$('ok').checked){$('msg').textContent='请先确认参加条件和意愿。';return}check()};
+}
+$('stop').onclick=()=>{if(confirm('退出后，尚未导出的答案将被清除。确定退出吗？'))home()};
+function check(){
+  let qs=[['轻减速比跟驰多花 2 秒。你自己额外花多久？',['6 秒','2 秒','8 秒'],1],
+  ['匝道车从等 8 秒变成等 2 秒。少等多久？',['2 秒','8 秒','6 秒'],2],
+  ['若只显示正常跟驰，可以选择向左换道吗？',['不可以','可以'],0]];
+  view.innerHTML='<h1>请先确认时间和动作的含义</h1>'+qs.map(([q,opts],i)=>'<label>'+q+'<br><select id="q'+i+'"><option value="">请选择</option>'+opts.map((v,j)=>'<option value="'+j+'">'+v+'</option>').join('')+'</select></label>').join('')+'<button id="test" class="primary">确认</button><p id="msg" role="alert"></p>';
+  $('test').onclick=()=>{if(qs.some((q,i)=>$('q'+i).value!==String(q[2]))){
+    miss++;$('msg').textContent='请重读。自己的时间和匝道车的等待分别计算，少等时间用原等待减去新等待。未显示的动作不可选。';return}
+    session=crypto.randomUUID();group=random(16);
+    const cards=shuffle(bank.filter(r=>r.block===-1||r.block===group));
+    const rep=cards.find(r=>r.id==='C2'), rest=cards.filter(r=>r!==rep);
+    rest.splice(random(4),0,rep);rest.splice(11+random(4),0,rep);order=rest;render()};
+}
+const names={K:'保持正常跟驰',Y:'轻微减速留出空隙',L:'向左换到相邻车道',A:'小幅加速先行'};
+function graphic(s){
+  return '<svg viewBox="0 0 720 184" role="img" aria-label="行驶方向向右，自车在主路最右车道，匝道车在右前方">'+
+  '<rect width="720" height="184" rx="12" fill="#233c4e"/><path d="M0 62H720 M0 122H620" stroke="#d5e4ef" stroke-width="2" stroke-dasharray="17 12"/><path d="M490 181H584L710 122" stroke="#d5e4ef" fill="none"/>'+
+  '<g font-size="17" fill="white"><text x="15" y="37">左邻道</text><text x="15" y="98">主路外侧</text><text x="15" y="158">加速车道</text><text x="602" y="38">行驶方向 →</text>'+
+  '<text x="160" y="38">'+(s.cut?'邻车正竞争切入空隙':s.adjacent?'左侧有可用空隙':'左侧没有可用空隙')+'</text>'+
+  '<rect x="236" y="73" width="'+(s.vehicle==='TH'?126:90)+'" height="39" rx="8" fill="#77e3d0"/><text x="247" y="99" fill="#143444">'+(s.vehicle==='TH'?'你 · 货车':'你 · 客车')+'</text>'+
+  '<rect x="510" y="74" width="114" height="37" rx="7" fill="#536e82"/><text x="516" y="99">'+(s.lead_a?'前车正减速':'前车匀速')+'</text>'+
+  '<rect x="385" y="132" width="98" height="39" rx="8" fill="#ffc66c"/><text x="407" y="158" fill="#24374a">匝道车</text></g></svg>';
+}
+function render(){
+  let r=order[index],s=r.s,opts=shuffle([...r.modes]);answer='';
+  view.innerHTML='<progress max="15" value="'+(index+1)+'"></progress><h1>场景 '+(index+1)+' / 15　你会采取哪种动作？</h1>'+graphic(s)+
+  '<small>示意图仅画相关车道，位置不按比例。下方文字以本题条件为准。</small>'+
+  '<p>你驾驶'+(s.vehicle==='TH'?'货车':'小客车')+'，车速 72 km/h。'+(s.lead_a?'前车开始轻微制动。':'前车保持匀速。')+
+  (s.front>=46?'前方有加速空间。':'前方不宜加速。')+(s.adjacent?'左侧原有空隙。':'左侧无可用空隙。')+(s.cut?'邻车正试图切入左侧目标位置，本次不可换道。':'')+
+  (r.id==='F1'?'后车跟得较近，不能主动减速。':r.id==='F2'?'前方间距不足，只能减速跟车。':'')+'</p>'+
+  '<p><b>你的时间</b>与正常跟驰相比。<b>匝道车等待</b>是它还需等待的总时间。</p><div id="options">'+opts.map(b=>'<button data-b="'+b+'" aria-pressed="false"><b>'+names[b]+'</b><br>你'+(r.own[b]===0?'无额外延误':r.own[b]<0?'节省 1 秒':'多用 '+r.own[b]+' 秒')+'<br>匝道车还要等 '+r.other[b]+' 秒</button>').join('')+
+  '</div><label>主要考虑是什么？ <select id="why"><option value="">请选择</option>'+['自身时间','匝道车等待','操作舒适','前后车或邻道限制','只有一个动作','信息难懂','其他或不愿说明'].map(v=>'<option>'+v+'</option>').join('')+'</select></label><button class="primary" id="next" disabled>'+(index===14?'完成':'下一题')+'</button>';
+  let buttons=Array.from(document.querySelectorAll('[data-b]'));
+  function sync(){buttons.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.b===answer)));$('next').disabled=!answer||!$('why').value}
+  buttons.forEach(btn=>btn.onclick=()=>{answer=btn.dataset.b;sync()});$('why').onchange=sync;started=performance.now();
+  $('next').onclick=()=>{if(!opts.includes(answer)||!$('why').value)return;
+    log.push({index:index+1,id:r.id,display:opts.join(''),choice:answer,reason:$('why').value,seconds:Math.round((performance.now()-started)/100)/10});
+    index++;if(index<order.length)render();else done();window.scrollTo(0,0)};
+}
+function done(){
+  view.innerHTML='<h1>感谢参与</h1><p>已完成 15 道题。你可以导出匿名记录并交给研究人员，或直接退出。文件不会自动发送。</p><button class="primary" id="save">保存作答文件</button>';
+  $('save').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({version:"3B-1.0",session,group,miss,log})],{type:'application/json'}));a.download='pilot-'+session+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)};
+}
+home();
+</script></html>

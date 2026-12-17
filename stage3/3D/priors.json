@@ -1,0 +1,29 @@
+{
+  "default": "no_svo",
+  "no_svo": {
+    "theta": 0,
+    "lambda": 3
+  },
+  "frozen_sensitivity": {
+    "theta_degrees": [
+      0,
+      30,
+      60
+    ],
+    "weights": [
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333
+    ],
+    "lambda": 3,
+    "C2_prob": {
+      "K": 0.4242876885583267,
+      "Y": 0.5757123114416732,
+      "L": 0.0,
+      "A": 0.0
+    }
+  },
+  "questionnaire_prior": null,
+  "individual_theta": null,
+  "behavior_link": false
+}
