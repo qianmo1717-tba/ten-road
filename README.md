@@ -1,5 +1,11 @@
 # 十车道高速公路合流研究
 
+## 第四阶段 · 数据准备
+
+[数据交接与使用边界](stage4/data_handoff.md) · [数据索引](stage4/data_index.csv) · [下载与验收清单](stage4/十车道_公开轨迹数据下载清单.md) · [第三阶段接口](stage3/handoff.md)
+
+exiD v2.0（E1 地点 3、6；E2 地点 2、5）、INTERACTION `DR_CHN_Merging_ZS` 与 NGSIM US-101 已统一放入本地 `dataset/`（受 Git 忽略），逐文件证据为 `dataset/manifest.csv` 和 `dataset/download_report.md`。本阶段只完成数据准备与交接，尚未开展第四阶段建模。
+
 ## 第三阶段 · SVO 调研与驾驶员异质性建模
 
 [提交清单与运行说明](stage3/README.md) · [研究报告](stage3/Stage3.pdf) · [可编辑版](stage3/Stage3.docx) · [补充调查题本](stage3/3B/pilot.html) · [第四阶段接口](stage3/handoff.md)
