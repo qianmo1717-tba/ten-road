@@ -1,0 +1,18 @@
+﻿parameter,value,unit,source_or_status
+direction,兴城互通入口，向北京,,公开入口方向；单向五车道
+lanes,5 x 3.75,条/m,项目公开资料
+lane_functions,L4-L5 passenger; L1-L3 mixed; L3 variable (baseline mixed),,项目公开资料；按报告从外向内编号
+separator,0.5 m between lane 2 and 3,m,公开断面；V5未显式建模
+accel_lane,270,m,项目级单车道入口标准；非兴城实测
+taper,90,m,项目级单车道入口标准；非兴城实测
+design_speed,120,km/h,项目公开资料
+lane_speed_limits,L1-L3 100; L4-L5 120,km/h,货车专用道设计速度100的历史调查；现场标志待核
+mainline_truck,50,%,公开报道超过五成；实际抽样约50%
+ramp_truck,15,%,原模型假设；未现场核实
+ramp_flow,480,veh/h,原模型假设；未现场核实
+ramp_speed_cap,60,km/h,原模型假设；实际设计速度未公开
+auto_share,20,%,原模型假设；未调查
+demand_levels,3000 / 4000 / 5400,veh/h,"3,000参考2023年绥中段3,028辆/h小时观测；5,400为压力"
+depart_lane_mainline,free,,第1项修复；替代固定车道
+action_step_CH,0.2,s,0.4/0.6 s会在匝道产生紧急制动；数值动作步长
+field_calibration,none,,现场数据暂不可得；V5不是现场标定

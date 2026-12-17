@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+V5_runs/
+runs/
+work/
+*.gz
+*.log
+.env

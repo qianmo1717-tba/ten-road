@@ -1,0 +1,5 @@
+﻿group,N,stationary,slow,overlap_slow_static,firstNonHead,clearedAhead,pairs,rearTH,rearChanged,pairNonHead,pairStatic,pairSlow
+normal,1920,16,10,10,169,121,320,281,26,42,1,0
+high,1920,31,29,27,346,307,326,275,28,57,0,0
+stress,1920,57,74,38,509,455,322,264,20,91,5,7
+all,5760,104,113,75,1024,883,968,820,74,190,6,7
