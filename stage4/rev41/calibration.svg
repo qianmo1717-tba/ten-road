@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 390" width="760" height="390">
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="sans-serif" fill="#213148" font-size="13">
+<circle cx="225" cy="20" r="5" fill="#a65020"/><text x="238" y="25">4.0 M2</text>
+<circle cx="405" cy="20" r="5" fill="#036976"/><text x="418" y="25">4.1 M2</text>
+<text x="58" y="47" font-size="16">E2   n = 5712</text>
+<path d="M58 332h270 M58 62v270" stroke="#d8e0e7"/>
+<text x="58" y="352" text-anchor="middle">0.0</text>
+<text x="49" y="337" text-anchor="end">0.0</text>
+<path d="M58 278h270 M112 62v270" stroke="#d8e0e7"/>
+<text x="112" y="352" text-anchor="middle">0.2</text>
+<text x="49" y="283" text-anchor="end">0.2</text>
+<path d="M58 224h270 M166 62v270" stroke="#d8e0e7"/>
+<text x="166" y="352" text-anchor="middle">0.4</text>
+<text x="49" y="229" text-anchor="end">0.4</text>
+<path d="M58 170h270 M220 62v270" stroke="#d8e0e7"/>
+<text x="220" y="352" text-anchor="middle">0.6</text>
+<text x="49" y="175" text-anchor="end">0.6</text>
+<path d="M58 116h270 M274 62v270" stroke="#d8e0e7"/>
+<text x="274" y="352" text-anchor="middle">0.8</text>
+<text x="49" y="121" text-anchor="end">0.8</text>
+<path d="M58 62h270 M328 62v270" stroke="#d8e0e7"/>
+<text x="328" y="352" text-anchor="middle">1.0</text>
+<text x="49" y="67" text-anchor="end">1.0</text>
+<path d="M58 332l270 -270" stroke="#8193a8" stroke-dasharray="5 4"/>
+<circle cx="164.12277314823592" cy="62.0" r="4.0" fill="#a65020" fill-opacity=".62"><title>old2, n=1</title></circle>
+<circle cx="181.6424931123185" cy="332.0" r="4.495348781221221" fill="#a65020" fill-opacity=".62"><title>old2, n=5</title></circle>
+<circle cx="206.96755083462176" cy="183.5" r="5.5148668593658705" fill="#a65020" fill-opacity=".62"><title>old2, n=40</title></circle>
+<circle cx="233.12880903073273" cy="141.41176470588235" r="5.672345117783788" fill="#a65020" fill-opacity=".62"><title>old2, n=51</title></circle>
+<circle cx="262.0334759305574" cy="110.35820895522386" r="5.861005552576305" fill="#a65020" fill-opacity=".62"><title>old2, n=67</title></circle>
+<circle cx="289.9285672234179" cy="99.05882352941174" r="6.996088014880467" fill="#a65020" fill-opacity=".62"><title>old2, n=255</title></circle>
+<circle cx="323.2382270813344" cy="64.95862459852634" r="8" fill="#a65020" fill-opacity=".62"><title>old2, n=5293</title></circle>
+<circle cx="178.06566330641118" cy="278.0" r="4.495348781221221" fill="#036976" fill-opacity=".62"><title>new2, n=5</title></circle>
+<circle cx="205.17838021156425" cy="177.71428571428572" r="5.962256637665298" fill="#036976" fill-opacity=".62"><title>new2, n=77</title></circle>
+<circle cx="232.5637518347016" cy="146.15584415584416" r="5.962256637665298" fill="#036976" fill-opacity=".62"><title>new2, n=77</title></circle>
+<circle cx="262.5207311258083" cy="128.8041237113402" r="6.138288992714996" fill="#036976" fill-opacity=".62"><title>new2, n=97</title></circle>
+<circle cx="289.2453620682162" cy="97.60439560439559" r="6.672973939906468" fill="#036976" fill-opacity=".62"><title>new2, n=182</title></circle>
+<circle cx="325.72590253233335" cy="62.71672354948805" r="8" fill="#036976" fill-opacity=".62"><title>new2, n=5274</title></circle>
+<text x="436" y="47" font-size="16">E3   n = 1555</text>
+<path d="M436 332h270 M436 62v270" stroke="#d8e0e7"/>
+<text x="436" y="352" text-anchor="middle">0.0</text>
+<text x="427" y="337" text-anchor="end">0.0</text>
+<path d="M436 278h270 M490 62v270" stroke="#d8e0e7"/>
+<text x="490" y="352" text-anchor="middle">0.2</text>
+<text x="427" y="283" text-anchor="end">0.2</text>
+<path d="M436 224h270 M544 62v270" stroke="#d8e0e7"/>
+<text x="544" y="352" text-anchor="middle">0.4</text>
+<text x="427" y="229" text-anchor="end">0.4</text>
+<path d="M436 170h270 M598 62v270" stroke="#d8e0e7"/>
+<text x="598" y="352" text-anchor="middle">0.6</text>
+<text x="427" y="175" text-anchor="end">0.6</text>
+<path d="M436 116h270 M652 62v270" stroke="#d8e0e7"/>
+<text x="652" y="352" text-anchor="middle">0.8</text>
+<text x="427" y="121" text-anchor="end">0.8</text>
+<path d="M436 62h270 M706 62v270" stroke="#d8e0e7"/>
+<text x="706" y="352" text-anchor="middle">1.0</text>
+<text x="427" y="67" text-anchor="end">1.0</text>
+<path d="M436 332l270 -270" stroke="#8193a8" stroke-dasharray="5 4"/>
+<circle cx="530.790232110132" cy="197.0" r="4.189207115002721" fill="#a65020" fill-opacity=".62"><title>old2, n=2</title></circle>
+<circle cx="559.0874501574909" cy="204.94117647058823" r="5.030543184868931" fill="#a65020" fill-opacity=".62"><title>old2, n=17</title></circle>
+<circle cx="583.5950186066596" cy="154.1951219512195" r="5.530439534435243" fill="#a65020" fill-opacity=".62"><title>old2, n=41</title></circle>
+<circle cx="611.4922156475461" cy="125.0" r="5.340347319320716" fill="#a65020" fill-opacity=".62"><title>old2, n=30</title></circle>
+<circle cx="639.9303637286181" cy="105.78378378378378" r="5.932972087668518" fill="#a65020" fill-opacity=".62"><title>old2, n=74</title></circle>
+<circle cx="668.0448795290774" cy="102.29850746268656" r="6.402328159186034" fill="#a65020" fill-opacity=".62"><title>old2, n=134</title></circle>
+<circle cx="699.5115601562389" cy="65.43675417661098" r="8" fill="#a65020" fill-opacity=".62"><title>old2, n=1257</title></circle>
+<circle cx="538.8254262573085" cy="62.0" r="4.0" fill="#036976" fill-opacity=".62"><title>new2, n=1</title></circle>
+<circle cx="558.4001320039904" cy="197.0" r="4.414213562373095" fill="#036976" fill-opacity=".62"><title>new2, n=4</title></circle>
+<circle cx="584.1636801922916" cy="142.0" r="5.2795070569547775" fill="#036976" fill-opacity=".62"><title>new2, n=27</title></circle>
+<circle cx="611.1978596491037" cy="135.63636363636363" r="5.5755095769013945" fill="#036976" fill-opacity=".62"><title>new2, n=44</title></circle>
+<circle cx="639.3716438696474" cy="83.7741935483871" r="5.8060662632966835" fill="#036976" fill-opacity=".62"><title>new2, n=62</title></circle>
+<circle cx="667.9133982905023" cy="70.18181818181819" r="6.154342145529904" fill="#036976" fill-opacity=".62"><title>new2, n=99</title></circle>
+<circle cx="702.5445775078388" cy="62.61456752655539" r="8" fill="#036976" fill-opacity=".62"><title>new2, n=1318</title></circle>
+<text x="380" y="380" text-anchor="middle">Mean confidence</text><text transform="translate(14 200) rotate(-90)" text-anchor="middle">Accuracy</text></g></svg>
