@@ -1,10 +1,14 @@
 # 十车道高速公路合流研究
 
-## 第四阶段 · 数据准备
+## 第四阶段 · 多模式行为响应预测与 SVO 在线识别
+
+[4.2 第五阶段接入说明](stage4/handoff42/README.md) · [4.1 短时识别与让行修正](stage4/rev41/README.md) · [4.0 原始评估](stage4/README.md)
+
+4.2 沿用 4.1 参数，补齐实际车辆快照、条件响应分支和配对接口。4.1 改善了纵向让行运动判别，短时间内可靠识别个体偏好的证据仍不足。第五阶段需另验匝道退出路径、闭环执行和通行收益。E2、E3 均已使用。
 
 [数据交接与使用边界](stage4/data_handoff.md) · [数据索引](stage4/data_index.csv) · [下载与验收清单](stage4/十车道_公开轨迹数据下载清单.md) · [第三阶段接口](stage3/handoff.md)
 
-exiD v2.0（E1 地点 3、6；E2 地点 2、5）、INTERACTION `DR_CHN_Merging_ZS` 与 NGSIM US-101 已统一放入本地 `dataset/`（受 Git 忽略），逐文件证据为 `dataset/manifest.csv` 和 `dataset/download_report.md`。本阶段只完成数据准备与交接，尚未开展第四阶段建模。
+exiD v2.0（E1 地点 3、6；E2 地点 2、5）、INTERACTION `DR_CHN_Merging_ZS` 与 NGSIM US-101 已统一放入本地 `dataset/`（受 Git 忽略），逐文件证据为 `dataset/manifest.csv` 和 `dataset/download_report.md`。4.1 另从本地压缩包提取地点 4 作为 E3。
 
 ## 第三阶段 · SVO 调研与驾驶员异质性建模
 

@@ -1,0 +1,992 @@
+{
+  "beliefs": {
+    "M0": null,
+    "M1": {
+      "confidence": 0.3333333333333333,
+      "entropy": 1.0986122886681096,
+      "identified_deg": null,
+      "last_observation_frame": null,
+      "mean_deg": 30.0,
+      "median_deg": 30,
+      "n_updates": 0,
+      "posterior": [
+        0.3333333333333333,
+        0.3333333333333333,
+        0.3333333333333333
+      ],
+      "prior": [
+        0.3333333333333333,
+        0.3333333333333333,
+        0.3333333333333333
+      ],
+      "streak": 0
+    },
+    "M2": {
+      "confidence": 0.3333333333333333,
+      "entropy": 1.0986122886681096,
+      "identified_deg": null,
+      "last_observation_frame": null,
+      "mean_deg": 30.0,
+      "median_deg": 30,
+      "n_updates": 0,
+      "posterior": [
+        0.3333333333333333,
+        0.3333333333333333,
+        0.3333333333333333
+      ],
+      "prior": [
+        0.3333333333333333,
+        0.3333333333333333,
+        0.3333333333333333
+      ],
+      "streak": 0
+    }
+  },
+  "candidates": [
+    {
+      "arms": {
+        "M0": {
+          "branches": [
+            {
+              "entropy_after": null,
+              "kl_nats": 0.0,
+              "next_policy_ref": null,
+              "observation_value": "K",
+              "posterior_after": null,
+              "pre_action_id": "approach",
+              "probability": 0.6563924689392705
+            },
+            {
+              "entropy_after": null,
+              "kl_nats": 0.0,
+              "next_policy_ref": null,
+              "observation_value": "Y",
+              "posterior_after": null,
+              "pre_action_id": "approach",
+              "probability": 0.3296348670443816
+            },
+            {
+              "entropy_after": null,
+              "kl_nats": 0.0,
+              "next_policy_ref": null,
+              "observation_value": "L",
+              "posterior_after": null,
+              "pre_action_id": "approach",
+              "probability": 0.0063982819131511385
+            },
+            {
+              "entropy_after": null,
+              "kl_nats": 0.0,
+              "next_policy_ref": null,
+              "observation_value": "A",
+              "posterior_after": null,
+              "pre_action_id": "approach",
+              "probability": 0.0075743821031967
+            }
+          ],
+          "information_nats": 0.0
+        },
+        "M1": {
+          "branches": [
+            {
+              "entropy_after": 1.0986122886681096,
+              "kl_nats": 0.0,
+              "next_policy_ref": null,
+              "observation_value": "K",
+              "posterior_after": [
+                0.3333333333333333,
+                0.3333333333333333,
+                0.3333333333333333
+              ],
+              "pre_action_id": "approach",
+              "probability": 0.582120125834827
+            },
+            {
+              "entropy_after": 1.0986122886681096,
+              "kl_nats": 0.0,
+              "next_policy_ref": null,
+              "observation_value": "Y",
+              "posterior_after": [
+                0.3333333333333333,
+                0.3333333333333333,
+                0.3333333333333333
+              ],
+              "pre_action_id": "approach",
+              "probability": 0.40323982897919053
+            },
+            {
+              "entropy_after": 1.0986122886681096,
+              "kl_nats": 0.0,
+              "next_policy_ref": null,
+              "observation_value": "L",
+              "posterior_after": [
+                0.3333333333333333,
+                0.3333333333333333,
+                0.3333333333333333
+              ],
+              "pre_action_id": "approach",
+              "probability": 0.006999010239425767
+            },
+            {
+              "entropy_after": 1.0986122886681096,
+              "kl_nats": 0.0,
+              "next_policy_ref": null,
+              "observation_value": "A",
+              "posterior_after": [
+                0.3333333333333333,
+                0.3333333333333333,
+                0.3333333333333333
+              ],
+              "pre_action_id": "approach",
+              "probability": 0.007641034946556658
+            }
+          ],
+          "information_nats": 0.0
+        },
+        "M2": {
+          "branches": [
+            {
+              "entropy_after": 1.0435198910091978,
+              "kl_nats": 0.055092397658911815,
+              "next_policy_ref": null,
+              "observation_value": "K",
+              "posterior_after": [
+                0.46211408843154533,
+                0.3410801655205686,
+                0.19680574604788603
+              ],
+              "pre_action_id": "approach",
+              "probability": 0.582120125834827
+            },
+            {
+              "entropy_after": 0.9812513246983113,
+              "kl_nats": 0.11736096396979848,
+              "next_policy_ref": null,
+              "observation_value": "Y",
+              "posterior_after": [
+                0.1446307339724134,
+                0.3249380630705276,
+                0.530431202957059
+              ],
+              "pre_action_id": "approach",
+              "probability": 0.40323982897919053
+            },
+            {
+              "entropy_after": 0.8767790073787077,
+              "kl_nats": 0.221833281289402,
+              "next_policy_ref": null,
+              "observation_value": "L",
+              "posterior_after": [
+                0.09712419362029695,
+                0.27875852372402493,
+                0.624117282655678
+              ],
+              "pre_action_id": "approach",
+              "probability": 0.006999010239425767
+            },
+            {
+              "entropy_after": 0.7729338836697115,
+              "kl_nats": 0.3256784049983983,
+              "next_policy_ref": null,
+              "observation_value": "A",
+              "posterior_after": [
+                0.6971276018179928,
+                0.23618550760443827,
+                0.06668689057756885
+              ],
+              "pre_action_id": "approach",
+              "probability": 0.007641034946556658
+            }
+          ],
+          "information_nats": 0.08343614197888409
+        }
+      },
+      "mask": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "path_scope": "target_tangent_1s_partial_lateral",
+      "pre_action": {
+        "code": "approach",
+        "delay": 0.0,
+        "policy_type": "gentle_acceleration",
+        "source": "plan",
+        "speed": 25.0
+      },
+      "ramp": {
+        "abort_or_exit_path": null,
+        "alignment_position_m": null,
+        "alignment_speed_mps": null,
+        "allow_execution": false,
+        "backup_action": null,
+        "downstream_checked": false,
+        "feasible": null,
+        "lateral_duration_s": null,
+        "ramp_approach_path": null,
+        "rear_holds_speed_checked": false,
+        "reason": "missing_approach_and_exit",
+        "start_window_s": null,
+        "status": "unchecked",
+        "swept_area_checked": false
+      },
+      "reasons": {
+        "A": [],
+        "K": [],
+        "L": [],
+        "Y": []
+      },
+      "status": "choice",
+      "target_response_paths": {
+        "A": [
+          [
+            0.2,
+            4.8100000000000005,
+            0.0,
+            24.1,
+            "O"
+          ],
+          [
+            0.4,
+            9.64,
+            0.0,
+            24.2,
+            "O"
+          ],
+          [
+            0.6,
+            14.489999999999998,
+            0.0,
+            24.3,
+            "O"
+          ],
+          [
+            0.8,
+            19.360000000000003,
+            0.0,
+            24.4,
+            "O"
+          ],
+          [
+            1.0,
+            24.25,
+            0.0,
+            24.5,
+            "O"
+          ]
+        ],
+        "K": [
+          [
+            0.2,
+            4.7976600000000005,
+            0.0,
+            23.9766,
+            "O"
+          ],
+          [
+            0.4,
+            9.590640000000002,
+            0.0,
+            23.9532,
+            "O"
+          ],
+          [
+            0.6,
+            14.378939999999998,
+            0.0,
+            23.9298,
+            "O"
+          ],
+          [
+            0.8,
+            19.162560000000003,
+            0.0,
+            23.9064,
+            "O"
+          ],
+          [
+            1.0,
+            23.9415,
+            0.0,
+            23.883,
+            "O"
+          ]
+        ],
+        "L": [
+          [
+            0.2,
+            4.7976600000000005,
+            0.04586666666666667,
+            23.9766,
+            "O"
+          ],
+          [
+            0.4,
+            9.590640000000002,
+            0.17493333333333333,
+            23.9532,
+            "O"
+          ],
+          [
+            0.6,
+            14.378939999999998,
+            0.37439999999999996,
+            23.9298,
+            "O"
+          ],
+          [
+            0.8,
+            19.162560000000003,
+            0.6314666666666666,
+            23.9064,
+            "O"
+          ],
+          [
+            1.0,
+            23.9415,
+            0.9333333333333333,
+            23.883,
+            "OL"
+          ]
+        ],
+        "Y": [
+          [
+            0.2,
+            4.785660000000001,
+            0.0,
+            23.8566,
+            "O"
+          ],
+          [
+            0.4,
+            9.542640000000002,
+            0.0,
+            23.7132,
+            "O"
+          ],
+          [
+            0.6,
+            14.270939999999998,
+            0.0,
+            23.5698,
+            "O"
+          ],
+          [
+            0.8,
+            18.970560000000003,
+            0.0,
+            23.4264,
+            "O"
+          ],
+          [
+            1.0,
+            23.6415,
+            0.0,
+            23.283,
+            "O"
+          ]
+        ]
+      }
+    },
+    {
+      "arms": {
+        "M0": {
+          "branches": [
+            {
+              "entropy_after": null,
+              "kl_nats": 0.0,
+              "next_policy_ref": null,
+              "observation_value": "K",
+              "posterior_after": null,
+              "pre_action_id": "hold",
+              "probability": 0.7982775643725343
+            },
+            {
+              "entropy_after": null,
+              "kl_nats": 0.0,
+              "next_policy_ref": null,
+              "observation_value": "Y",
+              "posterior_after": null,
+              "pre_action_id": "hold",
+              "probability": 0.18529783985346215
+            },
+            {
+              "entropy_after": null,
+              "kl_nats": 0.0,
+              "next_policy_ref": null,
+              "observation_value": "L",
+              "posterior_after": null,
+              "pre_action_id": "hold",
+              "probability": 0.0075511153431880185
+            },
+            {
+              "entropy_after": null,
+              "kl_nats": 0.0,
+              "next_policy_ref": null,
+              "observation_value": "A",
+              "posterior_after": null,
+              "pre_action_id": "hold",
+              "probability": 0.008873480430815513
+            }
+          ],
+          "information_nats": 0.0
+        },
+        "M1": {
+          "branches": [
+            {
+              "entropy_after": 1.0986122886681096,
+              "kl_nats": 0.0,
+              "next_policy_ref": null,
+              "observation_value": "K",
+              "posterior_after": [
+                0.3333333333333333,
+                0.3333333333333333,
+                0.3333333333333333
+              ],
+              "pre_action_id": "hold",
+              "probability": 0.715774279109959
+            },
+            {
+              "entropy_after": 1.0986122886681096,
+              "kl_nats": 0.0,
+              "next_policy_ref": null,
+              "observation_value": "Y",
+              "posterior_after": [
+                0.3333333333333333,
+                0.3333333333333333,
+                0.3333333333333333
+              ],
+              "pre_action_id": "hold",
+              "probability": 0.2657192051220604
+            },
+            {
+              "entropy_after": 1.0986122886681096,
+              "kl_nats": 0.0,
+              "next_policy_ref": null,
+              "observation_value": "L",
+              "posterior_after": [
+                0.3333333333333333,
+                0.3333333333333333,
+                0.3333333333333333
+              ],
+              "pre_action_id": "hold",
+              "probability": 0.010026725471953457
+            },
+            {
+              "entropy_after": 1.0986122886681096,
+              "kl_nats": 0.0,
+              "next_policy_ref": null,
+              "observation_value": "A",
+              "posterior_after": [
+                0.3333333333333333,
+                0.3333333333333333,
+                0.3333333333333333
+              ],
+              "pre_action_id": "hold",
+              "probability": 0.00847979029602699
+            }
+          ],
+          "information_nats": 0.0
+        },
+        "M2": {
+          "branches": [
+            {
+              "entropy_after": 1.0732387049128493,
+              "kl_nats": 0.02537358375526029,
+              "next_policy_ref": null,
+              "observation_value": "K",
+              "posterior_after": [
+                0.41515645720852923,
+                0.34850837292449444,
+                0.2363351698669764
+              ],
+              "pre_action_id": "hold",
+              "probability": 0.715774279109959
+            },
+            {
+              "entropy_after": 0.917586713108949,
+              "kl_nats": 0.18102557555916093,
+              "next_policy_ref": null,
+              "observation_value": "Y",
+              "posterior_after": [
+                0.11206603563155378,
+                0.29829282728408607,
+                0.5896411370843603
+              ],
+              "pre_action_id": "hold",
+              "probability": 0.2657192051220604
+            },
+            {
+              "entropy_after": 0.7999130175329037,
+              "kl_nats": 0.29869927113520617,
+              "next_policy_ref": null,
+              "observation_value": "L",
+              "posterior_after": [
+                0.07267556071274175,
+                0.24891299357348362,
+                0.6784114457137745
+              ],
+              "pre_action_id": "hold",
+              "probability": 0.010026725471953457
+            },
+            {
+              "entropy_after": 0.8199687950256516,
+              "kl_nats": 0.27864349364245833,
+              "next_policy_ref": null,
+              "observation_value": "A",
+              "posterior_after": [
+                0.6684391304730154,
+                0.2502525007027562,
+                0.08130836882422861
+              ],
+              "pre_action_id": "hold",
+              "probability": 0.00847979029602699
+            }
+          ],
+          "information_nats": 0.071621544648987
+        }
+      },
+      "mask": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "path_scope": "target_tangent_1s_partial_lateral",
+      "pre_action": {
+        "code": "hold",
+        "delay": 0.0,
+        "policy_type": "maintain",
+        "source": "plan",
+        "speed": 24.0
+      },
+      "ramp": {
+        "abort_or_exit_path": null,
+        "alignment_position_m": null,
+        "alignment_speed_mps": null,
+        "allow_execution": false,
+        "backup_action": null,
+        "downstream_checked": false,
+        "feasible": null,
+        "lateral_duration_s": null,
+        "ramp_approach_path": null,
+        "rear_holds_speed_checked": false,
+        "reason": "missing_approach_and_exit",
+        "start_window_s": null,
+        "status": "unchecked",
+        "swept_area_checked": false
+      },
+      "reasons": {
+        "A": [],
+        "K": [],
+        "L": [],
+        "Y": []
+      },
+      "status": "choice",
+      "target_response_paths": {
+        "A": [
+          [
+            0.2,
+            4.8100000000000005,
+            0.0,
+            24.1,
+            "O"
+          ],
+          [
+            0.4,
+            9.64,
+            0.0,
+            24.2,
+            "O"
+          ],
+          [
+            0.6,
+            14.489999999999998,
+            0.0,
+            24.3,
+            "O"
+          ],
+          [
+            0.8,
+            19.360000000000003,
+            0.0,
+            24.4,
+            "O"
+          ],
+          [
+            1.0,
+            24.25,
+            0.0,
+            24.5,
+            "O"
+          ]
+        ],
+        "K": [
+          [
+            0.2,
+            4.7976600000000005,
+            0.0,
+            23.9766,
+            "O"
+          ],
+          [
+            0.4,
+            9.590640000000002,
+            0.0,
+            23.9532,
+            "O"
+          ],
+          [
+            0.6,
+            14.378939999999998,
+            0.0,
+            23.9298,
+            "O"
+          ],
+          [
+            0.8,
+            19.162560000000003,
+            0.0,
+            23.9064,
+            "O"
+          ],
+          [
+            1.0,
+            23.9415,
+            0.0,
+            23.883,
+            "O"
+          ]
+        ],
+        "L": [
+          [
+            0.2,
+            4.7976600000000005,
+            0.04586666666666667,
+            23.9766,
+            "O"
+          ],
+          [
+            0.4,
+            9.590640000000002,
+            0.17493333333333333,
+            23.9532,
+            "O"
+          ],
+          [
+            0.6,
+            14.378939999999998,
+            0.37439999999999996,
+            23.9298,
+            "O"
+          ],
+          [
+            0.8,
+            19.162560000000003,
+            0.6314666666666666,
+            23.9064,
+            "O"
+          ],
+          [
+            1.0,
+            23.9415,
+            0.9333333333333333,
+            23.883,
+            "OL"
+          ]
+        ],
+        "Y": [
+          [
+            0.2,
+            4.785660000000001,
+            0.0,
+            23.8566,
+            "O"
+          ],
+          [
+            0.4,
+            9.542640000000002,
+            0.0,
+            23.7132,
+            "O"
+          ],
+          [
+            0.6,
+            14.270939999999998,
+            0.0,
+            23.5698,
+            "O"
+          ],
+          [
+            0.8,
+            18.970560000000003,
+            0.0,
+            23.4264,
+            "O"
+          ],
+          [
+            1.0,
+            23.6415,
+            0.0,
+            23.283,
+            "O"
+          ]
+        ]
+      }
+    }
+  ],
+  "model_version": "4.1",
+  "receipt": "c58a29ab4066509a6dea8a479e8bc44362cd4905c28620eab6ebf81d04aecda9",
+  "schema_version": "4.2",
+  "snapshot": {
+    "actor_ids": {
+      "front": 2,
+      "left_alongside": [],
+      "left_front": 4,
+      "left_rear": 5,
+      "rear": 3,
+      "right_alongside": [],
+      "right_front": 1,
+      "right_rear": -1
+    },
+    "competing_entries": [],
+    "entries_checked": true,
+    "frame_rate": 25,
+    "gaps_m": {
+      "front": 58.0,
+      "left_front": 42.0,
+      "left_rear": 48.0,
+      "rear": 45.0,
+      "right_front": 5.0,
+      "right_rear": null
+    },
+    "lane": "O",
+    "ref": {
+      "frame": 0,
+      "front_id": 2,
+      "ramp_id": 1,
+      "rear_id": 3,
+      "recordingId": 1,
+      "scenario": "fixture",
+      "seed": 42,
+      "source": "simulation",
+      "target_id": 0
+    },
+    "roster": [
+      {
+        "acceleration_mps2": -0.18,
+        "frame": 0,
+        "heading_deg": 0.0,
+        "laneletIds": [
+          100
+        ],
+        "length_m": 5.0,
+        "neighbors": {
+          "front": 2,
+          "left_alongside": [],
+          "left_front": 4,
+          "left_rear": 5,
+          "rear": 3,
+          "right_alongside": [],
+          "right_front": 1,
+          "right_rear": -1
+        },
+        "position_m": [
+          0.0,
+          0.0
+        ],
+        "recordingId": 1,
+        "speed_mps": 24.0,
+        "trackId": 0,
+        "velocity_mps": [
+          24.0,
+          0.0
+        ],
+        "width_m": 2.0
+      },
+      {
+        "acceleration_mps2": 0.0,
+        "frame": 0,
+        "heading_deg": 0.0,
+        "laneletIds": [
+          102
+        ],
+        "length_m": 5.0,
+        "neighbors": {
+          "front": -1,
+          "left_alongside": [],
+          "left_front": -1,
+          "left_rear": -1,
+          "rear": -1,
+          "right_alongside": [],
+          "right_front": -1,
+          "right_rear": -1
+        },
+        "position_m": [
+          10.0,
+          -3.7
+        ],
+        "recordingId": 1,
+        "speed_mps": 24.0,
+        "trackId": 1,
+        "velocity_mps": [
+          24.0,
+          0.0
+        ],
+        "width_m": 2.0
+      },
+      {
+        "acceleration_mps2": 0.0,
+        "frame": 0,
+        "heading_deg": 0.0,
+        "laneletIds": [
+          100
+        ],
+        "length_m": 5.0,
+        "neighbors": {
+          "front": -1,
+          "left_alongside": [],
+          "left_front": -1,
+          "left_rear": -1,
+          "rear": -1,
+          "right_alongside": [],
+          "right_front": -1,
+          "right_rear": -1
+        },
+        "position_m": [
+          63.0,
+          0.0
+        ],
+        "recordingId": 1,
+        "speed_mps": 24.0,
+        "trackId": 2,
+        "velocity_mps": [
+          24.0,
+          0.0
+        ],
+        "width_m": 2.0
+      },
+      {
+        "acceleration_mps2": 0.0,
+        "frame": 0,
+        "heading_deg": 0.0,
+        "laneletIds": [
+          100
+        ],
+        "length_m": 5.0,
+        "neighbors": {
+          "front": -1,
+          "left_alongside": [],
+          "left_front": -1,
+          "left_rear": -1,
+          "rear": -1,
+          "right_alongside": [],
+          "right_front": -1,
+          "right_rear": -1
+        },
+        "position_m": [
+          -50.0,
+          0.0
+        ],
+        "recordingId": 1,
+        "speed_mps": 24.0,
+        "trackId": 3,
+        "velocity_mps": [
+          24.0,
+          0.0
+        ],
+        "width_m": 2.0
+      },
+      {
+        "acceleration_mps2": 0.0,
+        "frame": 0,
+        "heading_deg": 0.0,
+        "laneletIds": [
+          101
+        ],
+        "length_m": 5.0,
+        "neighbors": {
+          "front": -1,
+          "left_alongside": [],
+          "left_front": -1,
+          "left_rear": -1,
+          "rear": -1,
+          "right_alongside": [],
+          "right_front": -1,
+          "right_rear": -1
+        },
+        "position_m": [
+          47.0,
+          3.7
+        ],
+        "recordingId": 1,
+        "speed_mps": 24.0,
+        "trackId": 4,
+        "velocity_mps": [
+          24.0,
+          0.0
+        ],
+        "width_m": 2.0
+      },
+      {
+        "acceleration_mps2": 0.0,
+        "frame": 0,
+        "heading_deg": 0.0,
+        "laneletIds": [
+          101
+        ],
+        "length_m": 5.0,
+        "neighbors": {
+          "front": -1,
+          "left_alongside": [],
+          "left_front": -1,
+          "left_rear": -1,
+          "rear": -1,
+          "right_alongside": [],
+          "right_front": -1,
+          "right_rear": -1
+        },
+        "position_m": [
+          -53.0,
+          3.7
+        ],
+        "recordingId": 1,
+        "speed_mps": 24.0,
+        "trackId": 5,
+        "velocity_mps": [
+          24.0,
+          0.0
+        ],
+        "width_m": 2.0
+      }
+    ],
+    "state": {
+      "a": -0.18,
+      "back": 45.0,
+      "db": 0.0,
+      "df": 0.0,
+      "dlb": 0.0,
+      "dlf": 0.0,
+      "dx": 10.0,
+      "front": 58.0,
+      "half": 5.0,
+      "kind": "car",
+      "lane": "O",
+      "lateral": 0.1,
+      "lb": 48.0,
+      "lead_a": 0.0,
+      "lf": 42.0,
+      "room": true,
+      "v": 24.0,
+      "vy": 0.05,
+      "width": 2.0
+    },
+    "t_seconds": 0.0,
+    "time_origin": "recording_frame_0"
+  },
+  "weights_sha256": {
+    "rev41/fit.json": "a2ae658e39a0a5cf34c038c9da9c1a1f90ecab0792082737de411087f0d0ce87",
+    "weights.json": "432b42e71a5a1e0caabdbedfa83f22189a40d85e184cf623b3b4a329b61b1d53"
+  }
+}

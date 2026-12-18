@@ -1,0 +1,20 @@
+{
+  "split": "E1",
+  "counts": {
+    "unresolved_raw_links": 0,
+    "queries": 2803,
+    "id_zero_frames_with_query": 12,
+    "raw_vs_projected_front": 0,
+    "raw_vs_projected_rear": 0,
+    "current_entry_frames_with_query": 5,
+    "alongside": 1031,
+    "choice": 2669,
+    "forced": 126,
+    "failure": 8
+  },
+  "recordings": 23,
+  "validated_record_status_examples": 46,
+  "with_queries": 22,
+  "input_sha256": "d3c9e06725a1fceb4ef27306e61e1424b911cd789776a7c20b303992cfaf9e73",
+  "private_sha256": "4ea3e1a2abacb350c0a188898340d39b4cb91af7b20a89bfd8e3602eb03e6c00"
+}

@@ -1,0 +1,351 @@
+{
+  "source": "synthetic",
+  "trace": [
+    {
+      "frame": 0,
+      "before": {
+        "confidence": 0.3333333333333333,
+        "entropy": 1.0986122886681096,
+        "identified_deg": null,
+        "last_observation_frame": null,
+        "mean_deg": 30.0,
+        "median_deg": 30,
+        "n_updates": 0,
+        "posterior": [
+          0.3333333333333333,
+          0.3333333333333333,
+          0.3333333333333333
+        ],
+        "prior": [
+          0.3333333333333333,
+          0.3333333333333333,
+          0.3333333333333333
+        ],
+        "streak": 0
+      },
+      "pY": {
+        "M0": 0.3296348670443816,
+        "M1": 0.40323982897919053,
+        "M2": 0.40323982897919053
+      },
+      "plan": "approach",
+      "sent_fixture": "approach",
+      "mode": "Y",
+      "after": [
+        0.1446307339724134,
+        0.3249380630705276,
+        0.530431202957059
+      ],
+      "next_policy": null,
+      "control_benefit": null
+    },
+    {
+      "frame": 25,
+      "before": {
+        "confidence": 0.530431202957059,
+        "entropy": 0.9812513246983113,
+        "identified_deg": null,
+        "last_observation_frame": 25,
+        "mean_deg": 41.574014069539366,
+        "median_deg": 60,
+        "n_updates": 1,
+        "posterior": [
+          0.1446307339724134,
+          0.3249380630705276,
+          0.530431202957059
+        ],
+        "prior": [
+          0.3333333333333333,
+          0.3333333333333333,
+          0.3333333333333333
+        ],
+        "streak": 0
+      },
+      "pY": {
+        "M0": 0.3296348670443816,
+        "M1": 0.40323982897919053,
+        "M2": 0.49339625661229486
+      },
+      "plan": "approach",
+      "sent_fixture": "approach",
+      "mode": "Y",
+      "after": [
+        0.05128732011684761,
+        0.2588749339600285,
+        0.6898377459231239
+      ],
+      "next_policy": null,
+      "control_benefit": null
+    },
+    {
+      "frame": 50,
+      "before": {
+        "confidence": 0.6898377459231239,
+        "entropy": 0.7583215270307867,
+        "identified_deg": null,
+        "last_observation_frame": 50,
+        "mean_deg": 49.156512774188286,
+        "median_deg": 60,
+        "n_updates": 2,
+        "posterior": [
+          0.05128732011684761,
+          0.2588749339600285,
+          0.6898377459231239
+        ],
+        "prior": [
+          0.3333333333333333,
+          0.3333333333333333,
+          0.3333333333333333
+        ],
+        "streak": 0
+      },
+      "pY": {
+        "M0": 0.3296348670443816,
+        "M1": 0.40323982897919053,
+        "M2": 0.5533831644193259
+      },
+      "plan": "approach",
+      "sent_fixture": "approach",
+      "mode": "Y",
+      "after": [
+        0.016215462158455124,
+        0.18388627806864924,
+        0.7998982597728956
+      ],
+      "next_policy": null,
+      "control_benefit": null
+    },
+    {
+      "frame": 75,
+      "before": {
+        "confidence": 0.7998982597728956,
+        "entropy": 0.5568305705231585,
+        "identified_deg": null,
+        "last_observation_frame": 75,
+        "mean_deg": 53.51048392843322,
+        "median_deg": 60,
+        "n_updates": 3,
+        "posterior": [
+          0.016215462158455124,
+          0.18388627806864924,
+          0.7998982597728956
+        ],
+        "prior": [
+          0.3333333333333333,
+          0.3333333333333333,
+          0.3333333333333333
+        ],
+        "streak": 0
+      },
+      "pY": {
+        "M0": 0.3296348670443816,
+        "M1": 0.40323982897919053,
+        "M2": 0.5883929225211243
+      },
+      "plan": "approach",
+      "sent_fixture": "approach",
+      "mode": "Y",
+      "after": [
+        0.004821777406430318,
+        0.12284773295187121,
+        0.8723304896416986
+      ],
+      "next_policy": null,
+      "control_benefit": null
+    }
+  ],
+  "threshold": 0.6428571428571429,
+  "selected_sensitivity_case": [
+    {
+      "frame": 0,
+      "before": [
+        0.3333333333333333,
+        0.3333333333333333,
+        0.3333333333333333
+      ],
+      "rankings": {
+        "M0": {
+          "p": 0.5583262528885219,
+          "AB": 0.540828377,
+          "BC": 0.6,
+          "first": "BC",
+          "pre_action": "approach",
+          "control_benefit": null
+        },
+        "M1": {
+          "p": 0.546507561652809,
+          "AB": 0.5325552932,
+          "BC": 0.6,
+          "first": "BC",
+          "pre_action": "approach",
+          "control_benefit": null
+        },
+        "M2": {
+          "p": 0.546507561652809,
+          "AB": 0.5325552932,
+          "BC": 0.6,
+          "first": "BC",
+          "pre_action": "approach",
+          "control_benefit": null
+        }
+      },
+      "synthetic_mode": "Y",
+      "after": [
+        0.21534142578115634,
+        0.3360499557684922,
+        0.44860861845035144
+      ]
+    },
+    {
+      "frame": 25,
+      "before": [
+        0.21534142578115634,
+        0.3360499557684922,
+        0.44860861845035144
+      ],
+      "rankings": {
+        "M0": {
+          "p": 0.5583262528885219,
+          "AB": 0.540828377,
+          "BC": 0.6,
+          "first": "BC",
+          "pre_action": "approach",
+          "control_benefit": null
+        },
+        "M1": {
+          "p": 0.546507561652809,
+          "AB": 0.5325552932,
+          "BC": 0.6,
+          "first": "BC",
+          "pre_action": "approach",
+          "control_benefit": null
+        },
+        "M2": {
+          "p": 0.5911318632543159,
+          "AB": 0.5637923043,
+          "BC": 0.6,
+          "first": "BC",
+          "pre_action": "approach",
+          "control_benefit": null
+        }
+      },
+      "synthetic_mode": "Y",
+      "after": [
+        0.12861399519246625,
+        0.3132136970980897,
+        0.558172307709444
+      ]
+    },
+    {
+      "frame": 50,
+      "before": [
+        0.12861399519246625,
+        0.3132136970980897,
+        0.558172307709444
+      ],
+      "rankings": {
+        "M0": {
+          "p": 0.5583262528885219,
+          "AB": 0.540828377,
+          "BC": 0.6,
+          "first": "BC",
+          "pre_action": "approach",
+          "control_benefit": null
+        },
+        "M1": {
+          "p": 0.546507561652809,
+          "AB": 0.5325552932,
+          "BC": 0.6,
+          "first": "BC",
+          "pre_action": "approach",
+          "control_benefit": null
+        },
+        "M2": {
+          "p": 0.6285147560702284,
+          "AB": 0.5899603292,
+          "BC": 0.6,
+          "first": "BC",
+          "pre_action": "approach",
+          "control_benefit": null
+        }
+      },
+      "synthetic_mode": "Y",
+      "after": [
+        0.0722466584689883,
+        0.27456586305405706,
+        0.6531874784769546
+      ]
+    },
+    {
+      "frame": 75,
+      "before": [
+        0.0722466584689883,
+        0.27456586305405706,
+        0.6531874784769546
+      ],
+      "rankings": {
+        "M0": {
+          "p": 0.5583262528885219,
+          "AB": 0.540828377,
+          "BC": 0.6,
+          "first": "BC",
+          "pre_action": "approach",
+          "control_benefit": null
+        },
+        "M1": {
+          "p": 0.546507561652809,
+          "AB": 0.5325552932,
+          "BC": 0.6,
+          "first": "BC",
+          "pre_action": "approach",
+          "control_benefit": null
+        },
+        "M2": {
+          "p": 0.6572044338447841,
+          "AB": 0.6100431037,
+          "BC": 0.6,
+          "first": "AB",
+          "pre_action": "approach",
+          "control_benefit": null
+        }
+      },
+      "synthetic_mode": "Y",
+      "after": [
+        0.038811666825225064,
+        0.23017986343359648,
+        0.7310084697411784
+      ]
+    }
+  ],
+  "ranking_only": [
+    {
+      "p": 0.3,
+      "AB": 0.36,
+      "BC": 0.6,
+      "first": "BC",
+      "pre_action": "approach",
+      "control_benefit": null
+    },
+    {
+      "p": 0.55,
+      "AB": 0.535,
+      "BC": 0.6,
+      "first": "BC",
+      "pre_action": "approach",
+      "control_benefit": null
+    },
+    {
+      "p": 0.75,
+      "AB": 0.675,
+      "BC": 0.6,
+      "first": "AB",
+      "pre_action": "approach",
+      "control_benefit": null
+    }
+  ],
+  "opportunity_ranking_changes": 1,
+  "pre_action_changes": 0,
+  "transitions": 2,
+  "executed_comparisons": 0,
+  "traffic_benefit": null
+}
