@@ -1,0 +1,7 @@
+seed,cell,fixed,post,before,after,mean_deg,gain
+710017,base,hold/nudge,hold/hold,0,0,21.00766424,0.00157873338
+710058,base,hold/slow,hold/ease,1,0,24.71032051,0.00330486786
+710244,base,gentle/nudge,gentle/gentle,1,1,22.15610883,0.00092917031
+710017,000,hold/nudge,hold/hold,0,0,21.67955267,0.00069431811
+710017,101,hold/nudge,hold/hold,0,0,21.00077845,0.00131049664
+710017,102,hold/nudge,hold/hold,0,0,21.00077845,0.00131049664

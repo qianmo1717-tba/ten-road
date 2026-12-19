@@ -2,6 +2,10 @@
 
 ## 第七阶段 · 完整实验体系与开发验收
 
+[7.1 针对性优化报告](stage7/rev71/README.md) · [实现核验和复算](stage7/rev71/reproduce.md) · [同条件配对](stage7/rev71/results/pairs.csv) · [确认状态](stage7/rev71/results/gate.json)
+
+7.1 保留为开发候选。六组同条件比较中，含匝道来源车辆的动态净距不足减少 63 段，静止横移减少 15 段，最小风险处置增加 6 个周期。在线与冻结偏好组的路网请求和轨迹一致。7.0 基线继续保留。
+
 [7.0 研究报告](stage7/README.md) · [实验登记](stage7/protocol.md) · [对照和复算](stage7/reproduce.md) · [逐种子差值](stage7/results/pairs.csv) · [延长清空](stage7/results/clear_pairs.csv)
 
 局部主动接近比被动多完成 47/256 次，冻结偏好更新未改变动作。持续到车开发扫描仍有安全违规，未启动独立联合确认。

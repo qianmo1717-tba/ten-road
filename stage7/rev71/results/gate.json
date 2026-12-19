@@ -1,0 +1,20 @@
+{
+  "version": "7.1",
+  "status": "development_only",
+  "new_confirmation_seeds": [],
+  "locked_demand": null,
+  "screened_only": 7500,
+  "verified_aliases": {},
+  "joint_pass": false,
+  "safety_pass": false,
+  "confirm_intervals": null,
+  "blocking": [
+    "dynamic clearance violations",
+    "static lateral movements",
+    "unverified emergency handling",
+    "incomplete AP authority and strategy mapping",
+    "entry queues confound saturation",
+    "no independent confirmation pairs"
+  ],
+  "scope": "development role comparison; retain stage7 v7.0; no substitution"
+}
