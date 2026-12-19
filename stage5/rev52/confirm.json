@@ -1,0 +1,2772 @@
+{
+  "counts": {
+    "backup_rejected": 0,
+    "before_end": 18,
+    "both_failed": 20,
+    "first_failed": 51,
+    "n": 256,
+    "proposals": 96,
+    "violation": 0
+  },
+  "events": [
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563000,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563001,
+      "violations": {}
+    },
+    {
+      "backup": null,
+      "first": [],
+      "proposed": true,
+      "remaining": [],
+      "seed": 563002,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563003,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "proposed": true,
+      "remaining": [],
+      "seed": 563004,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563005,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "proposed": true,
+      "remaining": [],
+      "seed": 563006,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "proposed": true,
+      "remaining": [],
+      "seed": 563007,
+      "violations": {}
+    },
+    {
+      "backup": null,
+      "first": [],
+      "proposed": true,
+      "remaining": [],
+      "seed": 563008,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563009,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563010,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "proposed": true,
+      "remaining": [
+        13,
+        14,
+        15
+      ],
+      "seed": 563011,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563012,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563013,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "proposed": true,
+      "remaining": [],
+      "seed": 563014,
+      "violations": {}
+    },
+    {
+      "backup": null,
+      "first": [],
+      "proposed": true,
+      "remaining": [],
+      "seed": 563015,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563016,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563017,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563018,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563019,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563020,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "proposed": true,
+      "remaining": [],
+      "seed": 563021,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563022,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563023,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563024,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "proposed": true,
+      "remaining": [],
+      "seed": 563025,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563026,
+      "violations": {}
+    },
+    {
+      "backup": null,
+      "first": [],
+      "proposed": true,
+      "remaining": [],
+      "seed": 563027,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563028,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563029,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563030,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563031,
+      "violations": {}
+    },
+    {
+      "backup": null,
+      "first": [],
+      "proposed": true,
+      "remaining": [],
+      "seed": 563032,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "proposed": true,
+      "remaining": [],
+      "seed": 563033,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563034,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563035,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563036,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563037,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563038,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563039,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "proposed": true,
+      "remaining": [],
+      "seed": 563040,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563041,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563042,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "proposed": true,
+      "remaining": [],
+      "seed": 563043,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563044,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563045,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563046,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563047,
+      "violations": {}
+    },
+    {
+      "backup": null,
+      "first": [],
+      "proposed": true,
+      "remaining": [],
+      "seed": 563048,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563049,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563050,
+      "violations": {}
+    },
+    {
+      "backup": null,
+      "first": [],
+      "proposed": true,
+      "remaining": [],
+      "seed": 563051,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563052,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "proposed": true,
+      "remaining": [],
+      "seed": 563053,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563054,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563055,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563056,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "proposed": true,
+      "remaining": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "seed": 563057,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "proposed": true,
+      "remaining": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "seed": 563058,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563059,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563060,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "proposed": true,
+      "remaining": [
+        8,
+        9,
+        10
+      ],
+      "seed": 563061,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563062,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "proposed": true,
+      "remaining": [],
+      "seed": 563063,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563064,
+      "violations": {}
+    },
+    {
+      "backup": null,
+      "first": [],
+      "proposed": true,
+      "remaining": [],
+      "seed": 563065,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563066,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563067,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563068,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563069,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563070,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "proposed": true,
+      "remaining": [],
+      "seed": 563071,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563072,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563073,
+      "violations": {}
+    },
+    {
+      "backup": null,
+      "first": [],
+      "proposed": true,
+      "remaining": [],
+      "seed": 563074,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563075,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563076,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563077,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563078,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563079,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "proposed": true,
+      "remaining": [],
+      "seed": 563080,
+      "violations": {}
+    },
+    {
+      "backup": null,
+      "first": [],
+      "proposed": true,
+      "remaining": [],
+      "seed": 563081,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563082,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563083,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563084,
+      "violations": {}
+    },
+    {
+      "backup": null,
+      "first": [],
+      "proposed": true,
+      "remaining": [],
+      "seed": 563085,
+      "violations": {}
+    },
+    {
+      "backup": null,
+      "first": [],
+      "proposed": true,
+      "remaining": [],
+      "seed": 563086,
+      "violations": {}
+    },
+    {
+      "backup": null,
+      "first": [],
+      "proposed": true,
+      "remaining": [],
+      "seed": 563087,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563088,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563089,
+      "violations": {}
+    },
+    {
+      "backup": null,
+      "first": [],
+      "proposed": true,
+      "remaining": [],
+      "seed": 563090,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563091,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "proposed": true,
+      "remaining": [],
+      "seed": 563092,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563093,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563094,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563095,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563096,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563097,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "proposed": true,
+      "remaining": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "seed": 563098,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563099,
+      "violations": {}
+    },
+    {
+      "backup": null,
+      "first": [],
+      "proposed": true,
+      "remaining": [],
+      "seed": 563100,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563101,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563102,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563103,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563104,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563105,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563106,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563107,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563108,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563109,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563110,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563111,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "proposed": true,
+      "remaining": [],
+      "seed": 563112,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563113,
+      "violations": {}
+    },
+    {
+      "backup": null,
+      "first": [],
+      "proposed": true,
+      "remaining": [],
+      "seed": 563114,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563115,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563116,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "proposed": true,
+      "remaining": [],
+      "seed": 563117,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563118,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563119,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563120,
+      "violations": {}
+    },
+    {
+      "backup": null,
+      "first": [],
+      "proposed": true,
+      "remaining": [],
+      "seed": 563121,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563122,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563123,
+      "violations": {}
+    },
+    {
+      "backup": null,
+      "first": [],
+      "proposed": true,
+      "remaining": [],
+      "seed": 563124,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563125,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563126,
+      "violations": {}
+    },
+    {
+      "backup": null,
+      "first": [],
+      "proposed": true,
+      "remaining": [],
+      "seed": 563127,
+      "violations": {}
+    },
+    {
+      "backup": null,
+      "first": [],
+      "proposed": true,
+      "remaining": [],
+      "seed": 563128,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563129,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563130,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "proposed": true,
+      "remaining": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "seed": 563131,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563132,
+      "violations": {}
+    },
+    {
+      "backup": null,
+      "first": [],
+      "proposed": true,
+      "remaining": [],
+      "seed": 563133,
+      "violations": {}
+    },
+    {
+      "backup": null,
+      "first": [],
+      "proposed": true,
+      "remaining": [],
+      "seed": 563134,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "proposed": true,
+      "remaining": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "seed": 563135,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563136,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "proposed": true,
+      "remaining": [
+        15
+      ],
+      "seed": 563137,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563138,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563139,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563140,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "proposed": true,
+      "remaining": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "seed": 563141,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563142,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563143,
+      "violations": {}
+    },
+    {
+      "backup": null,
+      "first": [],
+      "proposed": true,
+      "remaining": [],
+      "seed": 563144,
+      "violations": {}
+    },
+    {
+      "backup": null,
+      "first": [],
+      "proposed": true,
+      "remaining": [],
+      "seed": 563145,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563146,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "proposed": true,
+      "remaining": [],
+      "seed": 563147,
+      "violations": {}
+    },
+    {
+      "backup": null,
+      "first": [],
+      "proposed": true,
+      "remaining": [],
+      "seed": 563148,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [
+        7,
+        8,
+        9
+      ],
+      "proposed": true,
+      "remaining": [],
+      "seed": 563149,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "proposed": true,
+      "remaining": [],
+      "seed": 563150,
+      "violations": {}
+    },
+    {
+      "backup": null,
+      "first": [],
+      "proposed": true,
+      "remaining": [],
+      "seed": 563151,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563152,
+      "violations": {}
+    },
+    {
+      "backup": null,
+      "first": [],
+      "proposed": true,
+      "remaining": [],
+      "seed": 563153,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [
+        7,
+        8,
+        9
+      ],
+      "proposed": true,
+      "remaining": [],
+      "seed": 563154,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "proposed": true,
+      "remaining": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "seed": 563155,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563156,
+      "violations": {}
+    },
+    {
+      "backup": null,
+      "first": [],
+      "proposed": true,
+      "remaining": [],
+      "seed": 563157,
+      "violations": {}
+    },
+    {
+      "backup": null,
+      "first": [],
+      "proposed": true,
+      "remaining": [],
+      "seed": 563158,
+      "violations": {}
+    },
+    {
+      "backup": null,
+      "first": [],
+      "proposed": true,
+      "remaining": [],
+      "seed": 563159,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563160,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "proposed": true,
+      "remaining": [
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "seed": 563161,
+      "violations": {}
+    },
+    {
+      "backup": null,
+      "first": [],
+      "proposed": true,
+      "remaining": [],
+      "seed": 563162,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563163,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "proposed": true,
+      "remaining": [],
+      "seed": 563164,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563165,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [
+        7
+      ],
+      "proposed": true,
+      "remaining": [],
+      "seed": 563166,
+      "violations": {}
+    },
+    {
+      "backup": null,
+      "first": [],
+      "proposed": true,
+      "remaining": [],
+      "seed": 563167,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563168,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563169,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [
+        7,
+        8,
+        9,
+        10
+      ],
+      "proposed": true,
+      "remaining": [],
+      "seed": 563170,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563171,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563172,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563173,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563174,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563175,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "proposed": true,
+      "remaining": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "seed": 563176,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563177,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563178,
+      "violations": {}
+    },
+    {
+      "backup": null,
+      "first": [],
+      "proposed": true,
+      "remaining": [],
+      "seed": 563179,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "proposed": true,
+      "remaining": [],
+      "seed": 563180,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563181,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563182,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "proposed": true,
+      "remaining": [],
+      "seed": 563183,
+      "violations": {}
+    },
+    {
+      "backup": null,
+      "first": [],
+      "proposed": true,
+      "remaining": [],
+      "seed": 563184,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563185,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563186,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563187,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563188,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563189,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563190,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563191,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "proposed": true,
+      "remaining": [],
+      "seed": 563192,
+      "violations": {}
+    },
+    {
+      "backup": null,
+      "first": [],
+      "proposed": true,
+      "remaining": [],
+      "seed": 563193,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563194,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563195,
+      "violations": {}
+    },
+    {
+      "backup": null,
+      "first": [],
+      "proposed": true,
+      "remaining": [],
+      "seed": 563196,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563197,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "proposed": true,
+      "remaining": [
+        13,
+        14,
+        15
+      ],
+      "seed": 563198,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563199,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "proposed": true,
+      "remaining": [],
+      "seed": 563200,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "proposed": true,
+      "remaining": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "seed": 563201,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "proposed": true,
+      "remaining": [],
+      "seed": 563202,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563203,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "proposed": true,
+      "remaining": [],
+      "seed": 563204,
+      "violations": {}
+    },
+    {
+      "backup": null,
+      "first": [],
+      "proposed": true,
+      "remaining": [],
+      "seed": 563205,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563206,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "proposed": true,
+      "remaining": [],
+      "seed": 563207,
+      "violations": {}
+    },
+    {
+      "backup": null,
+      "first": [],
+      "proposed": true,
+      "remaining": [],
+      "seed": 563208,
+      "violations": {}
+    },
+    {
+      "backup": null,
+      "first": [],
+      "proposed": true,
+      "remaining": [],
+      "seed": 563209,
+      "violations": {}
+    },
+    {
+      "backup": null,
+      "first": [],
+      "proposed": true,
+      "remaining": [],
+      "seed": 563210,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563211,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563212,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563213,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563214,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563215,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563216,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563217,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563218,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563219,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "proposed": true,
+      "remaining": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "seed": 563220,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563221,
+      "violations": {}
+    },
+    {
+      "backup": null,
+      "first": [],
+      "proposed": true,
+      "remaining": [],
+      "seed": 563222,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563223,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563224,
+      "violations": {}
+    },
+    {
+      "backup": null,
+      "first": [],
+      "proposed": true,
+      "remaining": [],
+      "seed": 563225,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "proposed": true,
+      "remaining": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "seed": 563226,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563227,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "proposed": true,
+      "remaining": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "seed": 563228,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563229,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563230,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563231,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [
+        15
+      ],
+      "proposed": true,
+      "remaining": [
+        15
+      ],
+      "seed": 563232,
+      "violations": {}
+    },
+    {
+      "backup": null,
+      "first": [],
+      "proposed": true,
+      "remaining": [],
+      "seed": 563233,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563234,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "proposed": true,
+      "remaining": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "seed": 563235,
+      "violations": {}
+    },
+    {
+      "backup": null,
+      "first": [],
+      "proposed": true,
+      "remaining": [],
+      "seed": 563236,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563237,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563238,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "proposed": true,
+      "remaining": [],
+      "seed": 563239,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563240,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563241,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563242,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563243,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563244,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563245,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563246,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563247,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563248,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563249,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563250,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563251,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563252,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "proposed": true,
+      "remaining": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "seed": 563253,
+      "violations": {}
+    },
+    {
+      "backup": true,
+      "first": [],
+      "proposed": false,
+      "remaining": [],
+      "seed": 563254,
+      "violations": {}
+    },
+    {
+      "backup": null,
+      "first": [],
+      "proposed": true,
+      "remaining": [],
+      "seed": 563255,
+      "violations": {}
+    }
+  ],
+  "freeze": {
+    "alternate.py": "b7ade6119dde92a6f29abe9f608e92653f3990040047ec7b71690be6378d1dfb",
+    "confirm.py": "18b2844720d97a53891d52492c051e8fa0802aa3cc9ae979e8f01d2086b44eb7"
+  }
+}

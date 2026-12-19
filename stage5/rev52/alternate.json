@@ -1,0 +1,2909 @@
+{
+  "counts": {
+    "before_end": 55,
+    "original_steps": 1343,
+    "remaining": 62,
+    "remaining_steps": 326,
+    "retested": 138
+  },
+  "events": [
+    {
+      "causes": {
+        "dynamic_gap": 3,
+        "exit_clearance": 5
+      },
+      "original": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "remaining": [
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "seed": 562000
+    },
+    {
+      "causes": {
+        "road_end": 12,
+        "stop_distance": 12
+      },
+      "original": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "remaining": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "seed": 562003
+    },
+    {
+      "causes": {},
+      "original": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "remaining": [],
+      "seed": 562007
+    },
+    {
+      "causes": {
+        "dynamic_gap": 3,
+        "exit_clearance": 5,
+        "road_end": 9,
+        "stop_distance": 9
+      },
+      "original": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        14,
+        15
+      ],
+      "remaining": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        14,
+        15
+      ],
+      "seed": 562026
+    },
+    {
+      "causes": {},
+      "original": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "remaining": [],
+      "seed": 562030
+    },
+    {
+      "causes": {},
+      "original": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "remaining": [],
+      "seed": 562035
+    },
+    {
+      "causes": {},
+      "original": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "remaining": [],
+      "seed": 562046
+    },
+    {
+      "causes": {},
+      "original": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "remaining": [],
+      "seed": 562056
+    },
+    {
+      "causes": {
+        "road_end": 1,
+        "stop_distance": 1
+      },
+      "original": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "remaining": [
+        15
+      ],
+      "seed": 562057
+    },
+    {
+      "causes": {},
+      "original": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "remaining": [],
+      "seed": 562060
+    },
+    {
+      "causes": {
+        "road_end": 6,
+        "stop_distance": 6
+      },
+      "original": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "remaining": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "seed": 562063
+    },
+    {
+      "causes": {},
+      "original": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "remaining": [],
+      "seed": 562064
+    },
+    {
+      "causes": {
+        "road_end": 3,
+        "stop_distance": 3
+      },
+      "original": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "remaining": [
+        13,
+        14,
+        15
+      ],
+      "seed": 562068
+    },
+    {
+      "causes": {
+        "road_end": 12,
+        "stop_distance": 12
+      },
+      "original": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "remaining": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "seed": 562073
+    },
+    {
+      "causes": {},
+      "original": [
+        7,
+        8,
+        9,
+        10
+      ],
+      "remaining": [],
+      "seed": 562077
+    },
+    {
+      "causes": {
+        "road_end": 2,
+        "stop_distance": 2
+      },
+      "original": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "remaining": [
+        14,
+        15
+      ],
+      "seed": 562087
+    },
+    {
+      "causes": {
+        "road_end": 1,
+        "stop_distance": 1
+      },
+      "original": [
+        15
+      ],
+      "remaining": [
+        15
+      ],
+      "seed": 562091
+    },
+    {
+      "causes": {},
+      "original": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "remaining": [],
+      "seed": 562094
+    },
+    {
+      "causes": {
+        "road_end": 2,
+        "stop_distance": 2
+      },
+      "original": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "remaining": [
+        9,
+        10
+      ],
+      "seed": 562095
+    },
+    {
+      "causes": {},
+      "original": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "remaining": [],
+      "seed": 562096
+    },
+    {
+      "causes": {
+        "road_end": 1,
+        "stop_distance": 1
+      },
+      "original": [
+        15
+      ],
+      "remaining": [
+        15
+      ],
+      "seed": 562101
+    },
+    {
+      "causes": {},
+      "original": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "remaining": [],
+      "seed": 562102
+    },
+    {
+      "causes": {
+        "road_end": 3,
+        "stop_distance": 3
+      },
+      "original": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "remaining": [
+        13,
+        14,
+        15
+      ],
+      "seed": 562104
+    },
+    {
+      "causes": {},
+      "original": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "remaining": [],
+      "seed": 562117
+    },
+    {
+      "causes": {},
+      "original": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "remaining": [],
+      "seed": 562118
+    },
+    {
+      "causes": {},
+      "original": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "remaining": [],
+      "seed": 562126
+    },
+    {
+      "causes": {},
+      "original": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "remaining": [],
+      "seed": 562127
+    },
+    {
+      "causes": {
+        "road_end": 8,
+        "stop_distance": 8
+      },
+      "original": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "remaining": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "seed": 562128
+    },
+    {
+      "causes": {},
+      "original": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "remaining": [],
+      "seed": 562131
+    },
+    {
+      "causes": {
+        "road_end": 6,
+        "stop_distance": 6
+      },
+      "original": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "remaining": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "seed": 562134
+    },
+    {
+      "causes": {},
+      "original": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "remaining": [],
+      "seed": 562136
+    },
+    {
+      "causes": {},
+      "original": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "remaining": [],
+      "seed": 562145
+    },
+    {
+      "causes": {
+        "road_end": 9,
+        "stop_distance": 9
+      },
+      "original": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "remaining": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "seed": 562150
+    },
+    {
+      "causes": {},
+      "original": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "remaining": [],
+      "seed": 562154
+    },
+    {
+      "causes": {
+        "road_end": 10,
+        "stop_distance": 10
+      },
+      "original": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "remaining": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "seed": 562158
+    },
+    {
+      "causes": {},
+      "original": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "remaining": [],
+      "seed": 562163
+    },
+    {
+      "causes": {
+        "road_end": 13,
+        "stop_distance": 13
+      },
+      "original": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "remaining": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "seed": 562164
+    },
+    {
+      "causes": {},
+      "original": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "remaining": [],
+      "seed": 562167
+    },
+    {
+      "causes": {
+        "road_end": 4,
+        "stop_distance": 4
+      },
+      "original": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "remaining": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "seed": 562168
+    },
+    {
+      "causes": {},
+      "original": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "remaining": [],
+      "seed": 562169
+    },
+    {
+      "causes": {},
+      "original": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "remaining": [],
+      "seed": 562170
+    },
+    {
+      "causes": {
+        "road_end": 2,
+        "stop_distance": 2
+      },
+      "original": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "remaining": [
+        14,
+        15
+      ],
+      "seed": 562171
+    },
+    {
+      "causes": {},
+      "original": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "remaining": [],
+      "seed": 562174
+    },
+    {
+      "causes": {},
+      "original": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "remaining": [],
+      "seed": 562175
+    },
+    {
+      "causes": {},
+      "original": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "remaining": [],
+      "seed": 562176
+    },
+    {
+      "causes": {},
+      "original": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "remaining": [],
+      "seed": 562181
+    },
+    {
+      "causes": {},
+      "original": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "remaining": [],
+      "seed": 562182
+    },
+    {
+      "causes": {
+        "road_end": 10,
+        "stop_distance": 10
+      },
+      "original": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "remaining": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "seed": 562186
+    },
+    {
+      "causes": {},
+      "original": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "remaining": [],
+      "seed": 562188
+    },
+    {
+      "causes": {},
+      "original": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "remaining": [],
+      "seed": 562189
+    },
+    {
+      "causes": {},
+      "original": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "remaining": [],
+      "seed": 562196
+    },
+    {
+      "causes": {
+        "road_end": 2,
+        "stop_distance": 2
+      },
+      "original": [
+        14,
+        15
+      ],
+      "remaining": [
+        14,
+        15
+      ],
+      "seed": 562198
+    },
+    {
+      "causes": {
+        "road_end": 6,
+        "stop_distance": 6
+      },
+      "original": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "remaining": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "seed": 562200
+    },
+    {
+      "causes": {
+        "road_end": 2,
+        "stop_distance": 2
+      },
+      "original": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "remaining": [
+        14,
+        15
+      ],
+      "seed": 562201
+    },
+    {
+      "causes": {},
+      "original": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "remaining": [],
+      "seed": 562202
+    },
+    {
+      "causes": {
+        "dynamic_gap": 4,
+        "exit_clearance": 4,
+        "road_end": 4,
+        "stop_distance": 4
+      },
+      "original": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "remaining": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "seed": 562204
+    },
+    {
+      "causes": {},
+      "original": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "remaining": [],
+      "seed": 562206
+    },
+    {
+      "causes": {
+        "road_end": 3,
+        "stop_distance": 3
+      },
+      "original": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "remaining": [
+        8,
+        9,
+        10
+      ],
+      "seed": 562210
+    },
+    {
+      "causes": {
+        "road_end": 5,
+        "stop_distance": 5
+      },
+      "original": [
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "remaining": [
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "seed": 562214
+    },
+    {
+      "causes": {},
+      "original": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "remaining": [],
+      "seed": 562216
+    },
+    {
+      "causes": {},
+      "original": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "remaining": [],
+      "seed": 562221
+    },
+    {
+      "causes": {},
+      "original": [
+        7,
+        8
+      ],
+      "remaining": [],
+      "seed": 562224
+    },
+    {
+      "causes": {
+        "road_end": 1,
+        "stop_distance": 1
+      },
+      "original": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "remaining": [
+        15
+      ],
+      "seed": 562226
+    },
+    {
+      "causes": {},
+      "original": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "remaining": [],
+      "seed": 562227
+    },
+    {
+      "causes": {
+        "road_end": 1,
+        "stop_distance": 1
+      },
+      "original": [
+        7
+      ],
+      "remaining": [
+        7
+      ],
+      "seed": 562228
+    },
+    {
+      "causes": {
+        "road_end": 6,
+        "stop_distance": 6
+      },
+      "original": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "remaining": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "seed": 562233
+    },
+    {
+      "causes": {
+        "dynamic_gap": 1,
+        "exit_clearance": 3,
+        "road_end": 12,
+        "stop_distance": 12
+      },
+      "original": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "remaining": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "seed": 562246
+    },
+    {
+      "causes": {},
+      "original": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "remaining": [],
+      "seed": 562249
+    },
+    {
+      "causes": {},
+      "original": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "remaining": [],
+      "seed": 562263
+    },
+    {
+      "causes": {
+        "road_end": 13,
+        "stop_distance": 13
+      },
+      "original": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "remaining": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "seed": 562267
+    },
+    {
+      "causes": {
+        "road_end": 1,
+        "stop_distance": 1
+      },
+      "original": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "remaining": [
+        15
+      ],
+      "seed": 562268
+    },
+    {
+      "causes": {},
+      "original": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "remaining": [],
+      "seed": 562277
+    },
+    {
+      "causes": {},
+      "original": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "remaining": [],
+      "seed": 562281
+    },
+    {
+      "causes": {},
+      "original": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "remaining": [],
+      "seed": 562284
+    },
+    {
+      "causes": {},
+      "original": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "remaining": [],
+      "seed": 562285
+    },
+    {
+      "causes": {},
+      "original": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "remaining": [],
+      "seed": 562289
+    },
+    {
+      "causes": {},
+      "original": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "remaining": [],
+      "seed": 562298
+    },
+    {
+      "causes": {
+        "exit_clearance": 1,
+        "road_end": 6,
+        "stop_distance": 6
+      },
+      "original": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "remaining": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "seed": 562303
+    },
+    {
+      "causes": {},
+      "original": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "remaining": [],
+      "seed": 562312
+    },
+    {
+      "causes": {},
+      "original": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "remaining": [],
+      "seed": 562318
+    },
+    {
+      "causes": {},
+      "original": [
+        7,
+        8,
+        9,
+        10
+      ],
+      "remaining": [],
+      "seed": 562326
+    },
+    {
+      "causes": {
+        "road_end": 8,
+        "stop_distance": 8
+      },
+      "original": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "remaining": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "seed": 562330
+    },
+    {
+      "causes": {},
+      "original": [
+        7,
+        8,
+        9,
+        10
+      ],
+      "remaining": [],
+      "seed": 562342
+    },
+    {
+      "causes": {
+        "road_end": 2,
+        "stop_distance": 2
+      },
+      "original": [
+        14,
+        15
+      ],
+      "remaining": [
+        14,
+        15
+      ],
+      "seed": 562343
+    },
+    {
+      "causes": {},
+      "original": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "remaining": [],
+      "seed": 562344
+    },
+    {
+      "causes": {},
+      "original": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "remaining": [],
+      "seed": 562345
+    },
+    {
+      "causes": {},
+      "original": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "remaining": [],
+      "seed": 562354
+    },
+    {
+      "causes": {
+        "road_end": 3,
+        "stop_distance": 3
+      },
+      "original": [
+        13,
+        14,
+        15
+      ],
+      "remaining": [
+        13,
+        14,
+        15
+      ],
+      "seed": 562355
+    },
+    {
+      "causes": {},
+      "original": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "remaining": [],
+      "seed": 562356
+    },
+    {
+      "causes": {},
+      "original": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "remaining": [],
+      "seed": 562363
+    },
+    {
+      "causes": {},
+      "original": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "remaining": [],
+      "seed": 562368
+    },
+    {
+      "causes": {
+        "road_end": 3,
+        "stop_distance": 3
+      },
+      "original": [
+        13,
+        14,
+        15
+      ],
+      "remaining": [
+        13,
+        14,
+        15
+      ],
+      "seed": 562371
+    },
+    {
+      "causes": {},
+      "original": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "remaining": [],
+      "seed": 562375
+    },
+    {
+      "causes": {},
+      "original": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "remaining": [],
+      "seed": 562377
+    },
+    {
+      "causes": {
+        "road_end": 5,
+        "stop_distance": 5
+      },
+      "original": [
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "remaining": [
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "seed": 562386
+    },
+    {
+      "causes": {
+        "road_end": 1,
+        "stop_distance": 1
+      },
+      "original": [
+        8
+      ],
+      "remaining": [
+        8
+      ],
+      "seed": 562387
+    },
+    {
+      "causes": {
+        "road_end": 4,
+        "stop_distance": 4
+      },
+      "original": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "remaining": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "seed": 562388
+    },
+    {
+      "causes": {},
+      "original": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "remaining": [],
+      "seed": 562390
+    },
+    {
+      "causes": {},
+      "original": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "remaining": [],
+      "seed": 562391
+    },
+    {
+      "causes": {
+        "road_end": 8,
+        "stop_distance": 8
+      },
+      "original": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "remaining": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "seed": 562392
+    },
+    {
+      "causes": {},
+      "original": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "remaining": [],
+      "seed": 562398
+    },
+    {
+      "causes": {},
+      "original": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "remaining": [],
+      "seed": 562401
+    },
+    {
+      "causes": {},
+      "original": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "remaining": [],
+      "seed": 562403
+    },
+    {
+      "causes": {
+        "road_end": 1,
+        "stop_distance": 1
+      },
+      "original": [
+        15
+      ],
+      "remaining": [
+        15
+      ],
+      "seed": 562406
+    },
+    {
+      "causes": {},
+      "original": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "remaining": [],
+      "seed": 562410
+    },
+    {
+      "causes": {
+        "road_end": 8,
+        "stop_distance": 8
+      },
+      "original": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "remaining": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "seed": 562413
+    },
+    {
+      "causes": {},
+      "original": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "remaining": [],
+      "seed": 562414
+    },
+    {
+      "causes": {
+        "road_end": 9,
+        "stop_distance": 9
+      },
+      "original": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "remaining": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "seed": 562419
+    },
+    {
+      "causes": {
+        "road_end": 12,
+        "stop_distance": 12
+      },
+      "original": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "remaining": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "seed": 562421
+    },
+    {
+      "causes": {
+        "road_end": 6,
+        "stop_distance": 6
+      },
+      "original": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "remaining": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "seed": 562424
+    },
+    {
+      "causes": {},
+      "original": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        15
+      ],
+      "remaining": [],
+      "seed": 562427
+    },
+    {
+      "causes": {
+        "dynamic_gap": 5,
+        "exit_clearance": 5,
+        "road_end": 5,
+        "stop_distance": 5
+      },
+      "original": [
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "remaining": [
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "seed": 562432
+    },
+    {
+      "causes": {
+        "road_end": 8,
+        "stop_distance": 8
+      },
+      "original": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "remaining": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "seed": 562433
+    },
+    {
+      "causes": {},
+      "original": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "remaining": [],
+      "seed": 562437
+    },
+    {
+      "causes": {},
+      "original": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "remaining": [],
+      "seed": 562443
+    },
+    {
+      "causes": {
+        "exit_clearance": 2,
+        "road_end": 2,
+        "stop_distance": 2
+      },
+      "original": [
+        14,
+        15
+      ],
+      "remaining": [
+        14,
+        15
+      ],
+      "seed": 562448
+    },
+    {
+      "causes": {
+        "road_end": 3,
+        "stop_distance": 3
+      },
+      "original": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "remaining": [
+        11,
+        12,
+        13
+      ],
+      "seed": 562449
+    },
+    {
+      "causes": {},
+      "original": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "remaining": [],
+      "seed": 562452
+    },
+    {
+      "causes": {},
+      "original": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "remaining": [],
+      "seed": 562457
+    },
+    {
+      "causes": {},
+      "original": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "remaining": [],
+      "seed": 562459
+    },
+    {
+      "causes": {
+        "road_end": 7,
+        "stop_distance": 7
+      },
+      "original": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "remaining": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "seed": 562460
+    },
+    {
+      "causes": {
+        "road_end": 7,
+        "stop_distance": 7
+      },
+      "original": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "remaining": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "seed": 562464
+    },
+    {
+      "causes": {
+        "road_end": 7,
+        "stop_distance": 7
+      },
+      "original": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "remaining": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "seed": 562470
+    },
+    {
+      "causes": {
+        "road_end": 5,
+        "stop_distance": 5
+      },
+      "original": [
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "remaining": [
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "seed": 562471
+    },
+    {
+      "causes": {
+        "exit_clearance": 2,
+        "road_end": 6,
+        "stop_distance": 6
+      },
+      "original": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "remaining": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "seed": 562473
+    },
+    {
+      "causes": {},
+      "original": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "remaining": [],
+      "seed": 562474
+    },
+    {
+      "causes": {},
+      "original": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "remaining": [],
+      "seed": 562475
+    },
+    {
+      "causes": {},
+      "original": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "remaining": [],
+      "seed": 562476
+    },
+    {
+      "causes": {},
+      "original": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "remaining": [],
+      "seed": 562482
+    },
+    {
+      "causes": {
+        "dynamic_gap": 4,
+        "exit_clearance": 4,
+        "road_end": 4,
+        "stop_distance": 4
+      },
+      "original": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "remaining": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "seed": 562485
+    },
+    {
+      "causes": {
+        "road_end": 3,
+        "stop_distance": 3
+      },
+      "original": [
+        13,
+        14,
+        15
+      ],
+      "remaining": [
+        13,
+        14,
+        15
+      ],
+      "seed": 562488
+    },
+    {
+      "causes": {
+        "dynamic_gap": 1,
+        "exit_clearance": 3,
+        "road_end": 3,
+        "stop_distance": 3
+      },
+      "original": [
+        13,
+        14,
+        15
+      ],
+      "remaining": [
+        13,
+        14,
+        15
+      ],
+      "seed": 562489
+    },
+    {
+      "causes": {
+        "road_end": 2,
+        "stop_distance": 2
+      },
+      "original": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "remaining": [
+        14,
+        15
+      ],
+      "seed": 562492
+    },
+    {
+      "causes": {
+        "road_end": 4,
+        "stop_distance": 4
+      },
+      "original": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "remaining": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "seed": 562494
+    },
+    {
+      "causes": {
+        "road_end": 8,
+        "stop_distance": 8
+      },
+      "original": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "remaining": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "seed": 562496
+    },
+    {
+      "causes": {},
+      "original": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "remaining": [],
+      "seed": 562502
+    },
+    {
+      "causes": {
+        "road_end": 1,
+        "stop_distance": 1
+      },
+      "original": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "remaining": [
+        15
+      ],
+      "seed": 562508
+    },
+    {
+      "causes": {},
+      "original": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "remaining": [],
+      "seed": 562509
+    }
+  ]
+}

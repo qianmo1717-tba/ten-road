@@ -1,0 +1,576 @@
+{
+  "budget": {
+    "audit": [],
+    "status": "timeout",
+    "windows": []
+  },
+  "cut": {
+    "allow_execution": false,
+    "backup": "unverified_do_not_execute",
+    "check": {
+      "comparisons": 2121,
+      "continuous_envelope": "unverified",
+      "first": {
+        "changed_pair": {
+          "ids": [
+            1
+          ],
+          "step": 34
+        },
+        "dynamic_gap": {
+          "ids": [
+            1,
+            8
+          ],
+          "step": 42
+        },
+        "gap_under_2m": {
+          "ids": [
+            1,
+            8
+          ],
+          "step": 42
+        },
+        "overlap": {
+          "ids": [
+            1,
+            8
+          ],
+          "step": 42
+        },
+        "reservation": {
+          "ids": [
+            1,
+            8
+          ],
+          "step": 34
+        },
+        "sweep_warning": {
+          "ids": [
+            1,
+            8
+          ],
+          "step": 41
+        }
+      },
+      "minimum_gap_m": -4.0000000000000995,
+      "steps": 100,
+      "violations": {
+        "changed_pair": {
+          "coarse": 9,
+          "events": 1,
+          "samples": 17
+        },
+        "dynamic_gap": {
+          "coarse": 30,
+          "events": 1,
+          "samples": 59
+        },
+        "gap_under_2m": {
+          "coarse": 30,
+          "events": 1,
+          "samples": 59
+        },
+        "overlap": {
+          "coarse": 30,
+          "events": 1,
+          "samples": 59
+        },
+        "reservation": {
+          "coarse": 9,
+          "events": 1,
+          "samples": 17
+        },
+        "sweep_warning": {
+          "coarse": 30,
+          "events": 1,
+          "samples": 60
+        }
+      }
+    },
+    "code": "competing_entry",
+    "previous": {
+      "allow_execution": false,
+      "reference_point": "center",
+      "source": "simulated_measurement",
+      "time": {
+        "frame": null,
+        "origin": [
+          "simulation",
+          "local5",
+          800003,
+          800003,
+          "recording_frame_0"
+        ],
+        "seconds": 3.3,
+        "step": 33,
+        "tick": null,
+        "units20ms": 165
+      },
+      "vehicles": [
+        {
+          "a": 0.0,
+          "id": 0,
+          "kind": "truck",
+          "lanes": [
+            1
+          ],
+          "length": 12.0,
+          "progress": 0,
+          "s": 75.43587202183522,
+          "v": 16.82618662889677,
+          "width": 2.5,
+          "y": 0.0
+        },
+        {
+          "a": 0.0,
+          "id": 1,
+          "kind": "car",
+          "lanes": [
+            0,
+            1
+          ],
+          "length": 5.0,
+          "progress": 0,
+          "s": 102.0267603950262,
+          "v": 20.103469673506805,
+          "width": 2.0,
+          "y": -2.3382240740740743
+        },
+        {
+          "a": 0.0,
+          "id": 2,
+          "kind": "car",
+          "lanes": [
+            1
+          ],
+          "length": 5.0,
+          "progress": 0,
+          "s": 131.50294903121497,
+          "v": 18.570554242525542,
+          "width": 2.0,
+          "y": 0.0
+        },
+        {
+          "a": 0.0,
+          "id": 3,
+          "kind": "car",
+          "lanes": [
+            1
+          ],
+          "length": 5.0,
+          "progress": 0,
+          "s": 39.91679921686915,
+          "v": 18.278646554409843,
+          "width": 2.0,
+          "y": 0.0
+        },
+        {
+          "a": 0.0,
+          "id": 4,
+          "kind": "car",
+          "lanes": [
+            2
+          ],
+          "length": 5.0,
+          "progress": 0,
+          "s": 134.07645523821668,
+          "v": 18.90371701673513,
+          "width": 2.0,
+          "y": 3.75
+        },
+        {
+          "a": 0.0,
+          "id": 5,
+          "kind": "car",
+          "lanes": [
+            2
+          ],
+          "length": 5.0,
+          "progress": 0,
+          "s": 28.07645523821662,
+          "v": 18.90371701673513,
+          "width": 2.0,
+          "y": 3.75
+        },
+        {
+          "a": 0.0,
+          "id": 8,
+          "kind": "car",
+          "lanes": [
+            2
+          ],
+          "length": 5.0,
+          "progress": 0,
+          "s": 103.02676039502616,
+          "v": 20.103469673506805,
+          "width": 2.0,
+          "y": 2.94
+        }
+      ]
+    },
+    "reveal_step": 24,
+    "state": {
+      "allow_execution": false,
+      "reference_point": "center",
+      "source": "simulated_measurement",
+      "time": {
+        "frame": 85,
+        "origin": [
+          "simulation",
+          "local5",
+          800003,
+          800003,
+          "recording_frame_0"
+        ],
+        "seconds": 3.4,
+        "step": 34,
+        "tick": 17,
+        "units20ms": 170
+      },
+      "vehicles": [
+        {
+          "a": 0.0,
+          "id": 0,
+          "kind": "truck",
+          "lanes": [
+            1
+          ],
+          "length": 12.0,
+          "progress": 0,
+          "s": 77.1184906847249,
+          "v": 16.82618662889677,
+          "width": 2.5,
+          "y": 0.0
+        },
+        {
+          "a": 0.0,
+          "id": 1,
+          "kind": "car",
+          "lanes": [
+            0,
+            1
+          ],
+          "length": 5.0,
+          "progress": 0,
+          "s": 104.03710736237689,
+          "v": 20.103469673506805,
+          "width": 2.0,
+          "y": -2.108681481481481
+        },
+        {
+          "a": 0.0,
+          "id": 2,
+          "kind": "car",
+          "lanes": [
+            1
+          ],
+          "length": 5.0,
+          "progress": 0,
+          "s": 133.36000445546753,
+          "v": 18.570554242525542,
+          "width": 2.0,
+          "y": 0.0
+        },
+        {
+          "a": 0.0,
+          "id": 3,
+          "kind": "car",
+          "lanes": [
+            1
+          ],
+          "length": 5.0,
+          "progress": 0,
+          "s": 41.744663872310134,
+          "v": 18.278646554409843,
+          "width": 2.0,
+          "y": 0.0
+        },
+        {
+          "a": 0.0,
+          "id": 4,
+          "kind": "car",
+          "lanes": [
+            2
+          ],
+          "length": 5.0,
+          "progress": 0,
+          "s": 135.96682693989018,
+          "v": 18.90371701673513,
+          "width": 2.0,
+          "y": 3.75
+        },
+        {
+          "a": 0.0,
+          "id": 5,
+          "kind": "car",
+          "lanes": [
+            2
+          ],
+          "length": 5.0,
+          "progress": 0,
+          "s": 29.966826939890133,
+          "v": 18.90371701673513,
+          "width": 2.0,
+          "y": 3.75
+        },
+        {
+          "a": 0.0,
+          "id": 8,
+          "kind": "car",
+          "lanes": [
+            1,
+            2
+          ],
+          "length": 5.0,
+          "progress": 0,
+          "s": 105.03710736237684,
+          "v": 20.103469673506805,
+          "width": 2.0,
+          "y": 2.7777777777777777
+        }
+      ]
+    },
+    "synthetic": true,
+    "withdrawal_checks": {
+      "0": {
+        "comparisons": 2121,
+        "continuous_envelope": "unverified",
+        "first": {},
+        "minimum_gap_m": 10.186658214260717,
+        "steps": 100,
+        "violations": {}
+      },
+      "30": {
+        "comparisons": 2121,
+        "continuous_envelope": "unverified",
+        "first": {},
+        "minimum_gap_m": 10.186658214260717,
+        "steps": 100,
+        "violations": {}
+      }
+    }
+  },
+  "insufficient_road": {
+    "audit": [
+      [
+        10,
+        2,
+        0,
+        "no_exit"
+      ],
+      [
+        11,
+        2,
+        0,
+        "no_exit"
+      ],
+      [
+        12,
+        2,
+        0,
+        "no_exit"
+      ],
+      [
+        13,
+        2,
+        0,
+        "no_exit"
+      ],
+      [
+        14,
+        2,
+        0,
+        "no_exit"
+      ],
+      [
+        15,
+        2,
+        0,
+        "no_exit"
+      ],
+      [
+        16,
+        2,
+        0,
+        "no_exit"
+      ],
+      [
+        17,
+        2,
+        0,
+        "no_exit"
+      ],
+      [
+        18,
+        2,
+        0,
+        "no_exit"
+      ]
+    ],
+    "status": "infeasible",
+    "windows": []
+  },
+  "reversal": {
+    "allow_execution": false,
+    "rows": [
+      [
+        0,
+        0.0,
+        4.1,
+        2,
+        0
+      ],
+      [
+        1,
+        2.2,
+        5.8999999999999995,
+        2,
+        0
+      ],
+      [
+        2,
+        4.4,
+        7.699999999999999,
+        2,
+        0
+      ],
+      [
+        3,
+        6.6000000000000005,
+        9.5,
+        2,
+        0
+      ],
+      [
+        4,
+        8.8,
+        11.3,
+        2,
+        0
+      ],
+      [
+        5,
+        11.0,
+        13.100000000000001,
+        2,
+        0
+      ],
+      [
+        6,
+        13.2,
+        14.900000000000002,
+        2,
+        0
+      ],
+      [
+        7,
+        15.399999999999999,
+        16.700000000000003,
+        2,
+        0
+      ],
+      [
+        8,
+        17.599999999999998,
+        18.500000000000004,
+        2,
+        0
+      ],
+      [
+        9,
+        19.799999999999997,
+        20.300000000000004,
+        2,
+        0
+      ],
+      [
+        10,
+        21.999999999999996,
+        22.100000000000005,
+        2,
+        0
+      ],
+      [
+        11,
+        24.199999999999996,
+        23.900000000000006,
+        0,
+        3
+      ],
+      [
+        12,
+        26.399999999999995,
+        25.700000000000006,
+        0,
+        3
+      ],
+      [
+        13,
+        28.599999999999994,
+        27.500000000000007,
+        0,
+        3
+      ],
+      [
+        14,
+        30.799999999999994,
+        29.300000000000008,
+        0,
+        3
+      ],
+      [
+        15,
+        32.99999999999999,
+        31.10000000000001,
+        0,
+        3
+      ],
+      [
+        16,
+        35.199999999999996,
+        32.900000000000006,
+        0,
+        3
+      ],
+      [
+        17,
+        37.4,
+        34.7,
+        0,
+        3
+      ],
+      [
+        18,
+        39.6,
+        36.5,
+        0,
+        3
+      ],
+      [
+        19,
+        41.800000000000004,
+        38.3,
+        0,
+        3
+      ],
+      [
+        20,
+        44.00000000000001,
+        40.099999999999994,
+        0,
+        3
+      ]
+    ],
+    "source": "R0009_like_reconstruction"
+  },
+  "timeout_no_exit": {
+    "allow_execution": false,
+    "check": null,
+    "code": "timeout",
+    "fallback": "minimum_risk_required",
+    "first_step": 20,
+    "issued_command": null,
+    "old_plan": "unchecked_discard"
+  }
+}

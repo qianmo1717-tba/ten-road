@@ -1,0 +1,481 @@
+{
+  "meta": {
+    "arch": "AMD64",
+    "count": 64,
+    "injected": {
+      "allow_execution": false,
+      "check": {
+        "comparisons": 1005,
+        "continuous_envelope": "unverified",
+        "first": {},
+        "minimum_gap_m": 39.95243356270781,
+        "steps": 66,
+        "violations": {}
+      },
+      "code": "timeout",
+      "fallback": "brake_reference",
+      "first_step": 20,
+      "issued_command": null,
+      "old_plan": "unchecked_discard"
+    },
+    "logical_cpus": 8,
+    "maximum": 111.00519999990865,
+    "mean": 46.75271562499006,
+    "numpy": "2.5.1",
+    "os": "Windows",
+    "over200": 0,
+    "p95": 94.77485999989311,
+    "python": "3.14.6",
+    "scope": "offline proposal + safety review + interface; no MPC, no disk I/O"
+  },
+  "records": [
+    {
+      "proposal": 15.930000000025757,
+      "safety_and_export": 5.791100000351435,
+      "seed": 0,
+      "timeout": null,
+      "total": 21.72110000037719
+    },
+    {
+      "proposal": 10.97799999979543,
+      "safety_and_export": 35.244800000327814,
+      "seed": 1,
+      "timeout": null,
+      "total": 46.22280000012324
+    },
+    {
+      "proposal": 15.031599999929313,
+      "safety_and_export": 5.31070000033651,
+      "seed": 2,
+      "timeout": null,
+      "total": 20.342300000265823
+    },
+    {
+      "proposal": 31.979299999875366,
+      "safety_and_export": 58.10979999978372,
+      "seed": 3,
+      "timeout": null,
+      "total": 90.08909999965908
+    },
+    {
+      "proposal": 31.356899999991583,
+      "safety_and_export": 4.866400000082649,
+      "seed": 4,
+      "timeout": null,
+      "total": 36.22330000007423
+    },
+    {
+      "proposal": 29.00390000013431,
+      "safety_and_export": 37.83559999965291,
+      "seed": 5,
+      "timeout": null,
+      "total": 66.83949999978722
+    },
+    {
+      "proposal": 14.837400000033085,
+      "safety_and_export": 5.3506999997807725,
+      "seed": 6,
+      "timeout": null,
+      "total": 20.188099999813858
+    },
+    {
+      "proposal": 15.611300000273332,
+      "safety_and_export": 4.850100000112434,
+      "seed": 7,
+      "timeout": null,
+      "total": 20.461400000385765
+    },
+    {
+      "proposal": 23.670900000070105,
+      "safety_and_export": 5.8030000000144355,
+      "seed": 8,
+      "timeout": null,
+      "total": 29.47390000008454
+    },
+    {
+      "proposal": 14.156400000047142,
+      "safety_and_export": 70.19919999993363,
+      "seed": 9,
+      "timeout": null,
+      "total": 84.35559999998077
+    },
+    {
+      "proposal": 20.20230000016454,
+      "safety_and_export": 52.97840000002907,
+      "seed": 10,
+      "timeout": null,
+      "total": 73.18070000019361
+    },
+    {
+      "proposal": 18.32799999965573,
+      "safety_and_export": 78.19020000033561,
+      "seed": 11,
+      "timeout": null,
+      "total": 96.51819999999134
+    },
+    {
+      "proposal": 13.936199999989185,
+      "safety_and_export": 4.633300000023155,
+      "seed": 12,
+      "timeout": null,
+      "total": 18.56950000001234
+    },
+    {
+      "proposal": 16.470200000185287,
+      "safety_and_export": 69.83069999978397,
+      "seed": 13,
+      "timeout": null,
+      "total": 86.30089999996926
+    },
+    {
+      "proposal": 15.188800000032643,
+      "safety_and_export": 5.34590000006574,
+      "seed": 14,
+      "timeout": null,
+      "total": 20.534700000098383
+    },
+    {
+      "proposal": 15.621500000179367,
+      "safety_and_export": 5.528899999717396,
+      "seed": 15,
+      "timeout": null,
+      "total": 21.150399999896763
+    },
+    {
+      "proposal": 22.74470000020301,
+      "safety_and_export": 35.81339999982447,
+      "seed": 16,
+      "timeout": null,
+      "total": 58.55810000002748
+    },
+    {
+      "proposal": 24.11519999986922,
+      "safety_and_export": 70.94540000025518,
+      "seed": 17,
+      "timeout": null,
+      "total": 95.0606000001244
+    },
+    {
+      "proposal": 15.106099999684375,
+      "safety_and_export": 5.75780000008308,
+      "seed": 18,
+      "timeout": null,
+      "total": 20.863899999767455
+    },
+    {
+      "proposal": 23.71709999988525,
+      "safety_and_export": 5.000099999961094,
+      "seed": 19,
+      "timeout": null,
+      "total": 28.717199999846343
+    },
+    {
+      "proposal": 9.803899999951682,
+      "safety_and_export": 5.3324000000429805,
+      "seed": 20,
+      "timeout": null,
+      "total": 15.136299999994662
+    },
+    {
+      "proposal": 18.75419999987571,
+      "safety_and_export": 5.592399999841291,
+      "seed": 21,
+      "timeout": null,
+      "total": 24.346599999717
+    },
+    {
+      "proposal": 13.226500000200758,
+      "safety_and_export": 77.360299999782,
+      "seed": 22,
+      "timeout": null,
+      "total": 90.58679999998276
+    },
+    {
+      "proposal": 17.999200000303972,
+      "safety_and_export": 5.509799999799725,
+      "seed": 23,
+      "timeout": null,
+      "total": 23.509000000103697
+    },
+    {
+      "proposal": 11.699000000135129,
+      "safety_and_export": 5.872400000043854,
+      "seed": 24,
+      "timeout": null,
+      "total": 17.571400000178983
+    },
+    {
+      "proposal": 17.84159999988333,
+      "safety_and_export": 7.044999999834545,
+      "seed": 25,
+      "timeout": null,
+      "total": 24.886599999717873
+    },
+    {
+      "proposal": 21.304199999576667,
+      "safety_and_export": 5.096300000332121,
+      "seed": 26,
+      "timeout": null,
+      "total": 26.40049999990879
+    },
+    {
+      "proposal": 14.144300000225485,
+      "safety_and_export": 5.416699999841512,
+      "seed": 27,
+      "timeout": null,
+      "total": 19.561000000066997
+    },
+    {
+      "proposal": 15.717199999926379,
+      "safety_and_export": 5.1836000002367655,
+      "seed": 28,
+      "timeout": null,
+      "total": 20.900800000163144
+    },
+    {
+      "proposal": 17.214599999988422,
+      "safety_and_export": 4.673500000080821,
+      "seed": 29,
+      "timeout": null,
+      "total": 21.888100000069244
+    },
+    {
+      "proposal": 27.25879999979952,
+      "safety_and_export": 36.168800000268675,
+      "seed": 30,
+      "timeout": null,
+      "total": 63.427600000068196
+    },
+    {
+      "proposal": 15.476199999739038,
+      "safety_and_export": 62.39740000000893,
+      "seed": 31,
+      "timeout": null,
+      "total": 77.87359999974797
+    },
+    {
+      "proposal": 35.82559999995283,
+      "safety_and_export": 30.09669999983089,
+      "seed": 32,
+      "timeout": null,
+      "total": 65.92229999978372
+    },
+    {
+      "proposal": 24.967800000013085,
+      "safety_and_export": 52.38499999995838,
+      "seed": 33,
+      "timeout": null,
+      "total": 77.35279999997147
+    },
+    {
+      "proposal": 28.822700000091572,
+      "safety_and_export": 36.30119999979797,
+      "seed": 34,
+      "timeout": null,
+      "total": 65.12389999988955
+    },
+    {
+      "proposal": 20.865500000127213,
+      "safety_and_export": 33.56900000017049,
+      "seed": 35,
+      "timeout": null,
+      "total": 54.4345000002977
+    },
+    {
+      "proposal": 38.50650000003952,
+      "safety_and_export": 6.4910999999483465,
+      "seed": 36,
+      "timeout": null,
+      "total": 44.99759999998787
+    },
+    {
+      "proposal": 34.348900000168214,
+      "safety_and_export": 76.65629999974044,
+      "seed": 37,
+      "timeout": null,
+      "total": 111.00519999990865
+    },
+    {
+      "proposal": 23.126099999899452,
+      "safety_and_export": 66.062299999885,
+      "seed": 38,
+      "timeout": null,
+      "total": 89.18839999978445
+    },
+    {
+      "proposal": 11.097300000074029,
+      "safety_and_export": 29.69589999975142,
+      "seed": 39,
+      "timeout": null,
+      "total": 40.79319999982545
+    },
+    {
+      "proposal": 15.380900000309339,
+      "safety_and_export": 5.380399999921792,
+      "seed": 40,
+      "timeout": null,
+      "total": 20.76130000023113
+    },
+    {
+      "proposal": 25.475299999925483,
+      "safety_and_export": 69.53109999994922,
+      "seed": 41,
+      "timeout": null,
+      "total": 95.0063999998747
+    },
+    {
+      "proposal": 17.41889999993873,
+      "safety_and_export": 54.56210000011197,
+      "seed": 42,
+      "timeout": null,
+      "total": 71.9810000000507
+    },
+    {
+      "proposal": 19.215499999972963,
+      "safety_and_export": 30.533999999988737,
+      "seed": 43,
+      "timeout": null,
+      "total": 49.7494999999617
+    },
+    {
+      "proposal": 17.050800000106392,
+      "safety_and_export": 5.09539999984554,
+      "seed": 44,
+      "timeout": null,
+      "total": 22.146199999951932
+    },
+    {
+      "proposal": 14.983600000050501,
+      "safety_and_export": 5.258299999695737,
+      "seed": 45,
+      "timeout": null,
+      "total": 20.241899999746238
+    },
+    {
+      "proposal": 15.527100000326755,
+      "safety_and_export": 5.2237999998396845,
+      "seed": 46,
+      "timeout": null,
+      "total": 20.75090000016644
+    },
+    {
+      "proposal": 21.750300000348943,
+      "safety_and_export": 5.828399999700196,
+      "seed": 47,
+      "timeout": null,
+      "total": 27.57870000004914
+    },
+    {
+      "proposal": 15.477500000088185,
+      "safety_and_export": 4.752899999857618,
+      "seed": 48,
+      "timeout": null,
+      "total": 20.230399999945803
+    },
+    {
+      "proposal": 23.855299999922863,
+      "safety_and_export": 40.73190000008253,
+      "seed": 49,
+      "timeout": null,
+      "total": 64.5872000000054
+    },
+    {
+      "proposal": 16.111999999793625,
+      "safety_and_export": 5.373500000132481,
+      "seed": 50,
+      "timeout": null,
+      "total": 21.485499999926105
+    },
+    {
+      "proposal": 32.79720000000452,
+      "safety_and_export": 34.85809999983758,
+      "seed": 51,
+      "timeout": null,
+      "total": 67.6552999998421
+    },
+    {
+      "proposal": 15.919899999971676,
+      "safety_and_export": 4.888399999799731,
+      "seed": 52,
+      "timeout": null,
+      "total": 20.808299999771407
+    },
+    {
+      "proposal": 31.26350000002276,
+      "safety_and_export": 40.18339999993259,
+      "seed": 53,
+      "timeout": null,
+      "total": 71.44689999995535
+    },
+    {
+      "proposal": 18.045799999981682,
+      "safety_and_export": 75.41700000001583,
+      "seed": 54,
+      "timeout": null,
+      "total": 93.46279999999751
+    },
+    {
+      "proposal": 12.31210000014471,
+      "safety_and_export": 30.857899999773508,
+      "seed": 55,
+      "timeout": null,
+      "total": 43.16999999991822
+    },
+    {
+      "proposal": 22.011100000327133,
+      "safety_and_export": 5.262599999696249,
+      "seed": 56,
+      "timeout": null,
+      "total": 27.273700000023382
+    },
+    {
+      "proposal": 21.06450000019322,
+      "safety_and_export": 58.61289999984365,
+      "seed": 57,
+      "timeout": null,
+      "total": 79.67740000003687
+    },
+    {
+      "proposal": 16.13939999970171,
+      "safety_and_export": 5.3520000001299195,
+      "seed": 58,
+      "timeout": null,
+      "total": 21.49139999983163
+    },
+    {
+      "proposal": 13.969900000120106,
+      "safety_and_export": 49.926899999718444,
+      "seed": 59,
+      "timeout": null,
+      "total": 63.89679999983855
+    },
+    {
+      "proposal": 25.01699999993434,
+      "safety_and_export": 52.34950000021854,
+      "seed": 60,
+      "timeout": null,
+      "total": 77.36650000015288
+    },
+    {
+      "proposal": 15.474599999834027,
+      "safety_and_export": 4.611300000306073,
+      "seed": 61,
+      "timeout": null,
+      "total": 20.0859000001401
+    },
+    {
+      "proposal": 15.988800000286574,
+      "safety_and_export": 6.0880000000906875,
+      "seed": 62,
+      "timeout": null,
+      "total": 22.07680000037726
+    },
+    {
+      "proposal": 13.33969999996043,
+      "safety_and_export": 5.6257999999616,
+      "seed": 63,
+      "timeout": null,
+      "total": 18.96549999992203
+    }
+  ]
+}
