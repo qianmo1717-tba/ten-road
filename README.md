@@ -2,6 +2,10 @@
 
 ## 第六阶段 · 轨迹规划与闭环控制
 
+[6.2 同权限开发对照与风险复核](stage6/rev62/README.md) · [第七阶段实验准备表](stage6/rev62/handoff.md) · [配对差值](stage6/rev62/results/pairs.csv) · [反例回放](stage6/rev62/results/minimum_risk.json)
+
+6.2 保留四种部分权限配置。关闭次车预调速的交互组仍有 16 次原范围动态净距不足、7 个最小风险处置周期。41,984 条预约记录完成对账。正式联合验收未通过安全前置检查。
+
 [6.1 针对性优化与交接](stage6/rev61/README.md) · [局部配对](stage6/rev61/results/paired.csv) · [双向十车道持续到车](stage6/rev61/results/network.csv) · [异常车辆](stage6/rev61/results/static.csv)
 
 6.1 在原 91 个场景中保留 53 辆过线，最小风险处置由 14 个降至 13 个。SUMO 六组开发对照仍有 22 次动态净距不足、2 辆静止横移。正式性能验收暂停。下列 6.0 文件原样封存。

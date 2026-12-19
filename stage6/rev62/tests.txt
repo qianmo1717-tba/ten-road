@@ -1,0 +1,59 @@
+python -B -m unittest discover -s stage6 -v
+test_dual_and_withdraw (test_stage6.ClosedLoop.test_dual_and_withdraw) ... ok
+test_faults (test_stage6.ClosedLoop.test_faults) ... ok
+test_future_pair (test_stage6.ClosedLoop.test_future_pair) ... ok
+test_horizon_costs (test_stage6.ClosedLoop.test_horizon_costs) ... ok
+test_input_gate (test_stage6.ClosedLoop.test_input_gate) ... ok
+test_minimum_risk_is_failure (test_stage6.ClosedLoop.test_minimum_risk_is_failure) ... ok
+test_ownership (test_stage6.ClosedLoop.test_ownership) ... ok
+test_reconstructed_order (test_stage6.ClosedLoop.test_reconstructed_order) ... ok
+test_clip_and_receipt (test_stage6.Model.test_clip_and_receipt) ... ok
+test_constant_speed_and_task_example (test_stage6.Model.test_constant_speed_and_task_example) ... ok
+test_interstep_and_impact (test_stage6.Model.test_interstep_and_impact) ... ok
+test_six_conditions (test_stage6.Model.test_six_conditions) ... ok
+test_stop_hold_and_restart (test_stage6.Model.test_stop_hold_and_restart) ... ok
+test_zero_crossing_before_step_end (test_stage6.Model.test_zero_crossing_before_step_end) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 3.945s
+
+OK
+python -B stage6/rev61/test_local.py -v
+test_advisory_and_veto (__main__.GuardTests.test_advisory_and_veto) ... ok
+test_delayed_brake (__main__.GuardTests.test_delayed_brake) ... ok
+test_no_lookahead (__main__.GuardTests.test_no_lookahead) ... ok
+test_original_inputs (__main__.GuardTests.test_original_inputs) ... ok
+test_queue_identity (__main__.GuardTests.test_queue_identity) ... ok
+test_unseen_return (__main__.GuardTests.test_unseen_return) ... ok
+test_upstream_is_separate (__main__.GuardTests.test_upstream_is_separate) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 2.578s
+
+OK
+python -B stage6/rev61/test_network.py -v
+test_average_acceleration (__main__.Adapter.test_average_acceleration) ... ok
+test_brake_before_limit (__main__.Adapter.test_brake_before_limit) ... ok
+test_centres (__main__.Adapter.test_centres) ... ok
+test_no_human_control_or_overtake (__main__.Adapter.test_no_human_control_or_overtake) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.001s
+
+OK
+python -B stage6/rev62/test62.py -v
+test_authority_drift (__main__.Audit.test_authority_drift) ... ok
+test_formal_exclusions (__main__.Audit.test_formal_exclusions) ... ok
+test_gap_missing_pair (__main__.Audit.test_gap_missing_pair) ... ok
+test_identity_not_counts (__main__.Audit.test_identity_not_counts) ... ok
+test_paired_metrics (__main__.Audit.test_paired_metrics) ... ok
+test_pre_bounds (__main__.Audit.test_pre_bounds) ... ok
+test_queue_transfer (__main__.Audit.test_queue_transfer) ... ok
+test_registry (__main__.Audit.test_registry) ... ok
+test_seal (__main__.Audit.test_seal) ... ok
+test_zero_boundary (__main__.Audit.test_zero_boundary) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.068s
+
+OK

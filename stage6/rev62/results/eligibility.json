@@ -1,0 +1,11 @@
+{
+  "status": "blocked",
+  "reasons": [
+    "count_or_duplicate",
+    "unlocked_or_reused",
+    "demand_group",
+    "eligibility",
+    "safety"
+  ],
+  "intervals": "data_insufficient"
+}
