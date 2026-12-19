@@ -1,5 +1,11 @@
 # 十车道高速公路合流研究
 
+## 第六阶段 · 轨迹规划与闭环控制
+
+[6.0 局部闭环与验收报告](stage6/README.md) · [控制模型与权限](stage6/model.md) · [逐车台账](stage6/results/vehicles.csv) · [失败快照](stage6/results/failures.json)
+
+91 个场景完成两轮复跑，14 个场景进入最小风险处置。保留未通过结论，仅供局部回归与第七阶段实验设计。
+
 ## 第五阶段 · 主动交互与动态汇入机会决策
 
 [5.2 第六阶段离线交接](stage5/rev52/README.md) · [参考接口](stage5/rev52/sample.json) · [独立确认记录](stage5/rev52/confirm.json)

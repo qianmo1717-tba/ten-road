@@ -1,0 +1,3881 @@
+{
+  "sample": {
+    "error": 5.684341886080802e-14,
+    "main": {
+      "0": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "2": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "3": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "4": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "5": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      }
+    },
+    "changes": [
+      [
+        20,
+        1,
+        2,
+        0
+      ]
+    ],
+    "reference": {
+      "pair": [
+        2,
+        0
+      ],
+      "end": 36,
+      "speed": 20.103469673506805,
+      "earliest": 20,
+      "initial_pair": [
+        2,
+        0
+      ],
+      "actual_at_launch_request": [
+        2,
+        0
+      ]
+    },
+    "lower": 14.08217946789937
+  },
+  "delayed": {
+    "error": 5.684341886080802e-14,
+    "main": {
+      "0": {
+        "displacement_loss": 2.299999999999841,
+        "brake_steps": 2,
+        "first_brake": 61
+      },
+      "2": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "3": {
+        "displacement_loss": 1.6699999999997317,
+        "brake_steps": 9,
+        "first_brake": 94
+      },
+      "4": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "5": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      }
+    },
+    "changes": [
+      [
+        20,
+        1,
+        2,
+        0
+      ]
+    ],
+    "reference": {
+      "pair": [
+        2,
+        0
+      ],
+      "end": 34,
+      "speed": 23.669235356662643,
+      "earliest": 30,
+      "initial_pair": [
+        2,
+        0
+      ],
+      "actual_at_launch_request": [
+        2,
+        0
+      ]
+    },
+    "lower": 11.131378150039344
+  },
+  "cut": {
+    "error": 5.684341886080802e-14,
+    "main": {
+      "0": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "2": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "3": {
+        "displacement_loss": 0.0,
+        "brake_steps": 7,
+        "first_brake": 145
+      },
+      "4": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "5": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "8": {
+        "displacement_loss": 0.0,
+        "brake_steps": 6,
+        "first_brake": 141
+      }
+    },
+    "changes": [
+      [
+        20,
+        1,
+        2,
+        0
+      ],
+      [
+        34,
+        1,
+        8,
+        0
+      ],
+      [
+        86,
+        1,
+        0,
+        3
+      ],
+      [
+        153,
+        1,
+        3,
+        null
+      ]
+    ],
+    "reference": {
+      "pair": [
+        2,
+        0
+      ],
+      "end": 36,
+      "speed": 20.103469673506805,
+      "earliest": 20,
+      "initial_pair": [
+        2,
+        0
+      ],
+      "actual_at_launch_request": [
+        2,
+        0
+      ]
+    },
+    "lower": 8.278072197872282
+  },
+  "late_cut": {
+    "error": 1.4210854715202004e-14,
+    "main": {
+      "0": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "2": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "3": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "4": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "5": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "8": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      }
+    },
+    "changes": [
+      [
+        20,
+        1,
+        2,
+        0
+      ]
+    ],
+    "reference": {
+      "pair": [
+        2,
+        0
+      ],
+      "end": 36,
+      "speed": 20.103469673506805,
+      "earliest": 20,
+      "initial_pair": [
+        2,
+        0
+      ],
+      "actual_at_launch_request": [
+        2,
+        0
+      ]
+    },
+    "lower": 17.713963519330637
+  },
+  "timeout": {
+    "error": 2.842170943040401e-14,
+    "main": {
+      "0": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "2": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "3": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "4": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "5": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      }
+    },
+    "changes": [
+      [
+        20,
+        1,
+        2,
+        0
+      ]
+    ],
+    "reference": {
+      "pair": [
+        2,
+        0
+      ],
+      "end": 36,
+      "speed": 20.103469673506805,
+      "earliest": 20,
+      "initial_pair": [
+        2,
+        0
+      ],
+      "actual_at_launch_request": [
+        2,
+        0
+      ]
+    },
+    "lower": 14.08217946789937
+  },
+  "cut_timeout": {
+    "error": 5.684341886080802e-14,
+    "main": {
+      "0": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "2": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "3": {
+        "displacement_loss": 0.0,
+        "brake_steps": 7,
+        "first_brake": 145
+      },
+      "4": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "5": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "8": {
+        "displacement_loss": 0.0,
+        "brake_steps": 6,
+        "first_brake": 141
+      }
+    },
+    "changes": [
+      [
+        20,
+        1,
+        2,
+        0
+      ],
+      [
+        34,
+        1,
+        8,
+        0
+      ],
+      [
+        86,
+        1,
+        0,
+        3
+      ],
+      [
+        153,
+        1,
+        3,
+        null
+      ]
+    ],
+    "reference": {
+      "pair": [
+        2,
+        0
+      ],
+      "end": 36,
+      "speed": 20.103469673506805,
+      "earliest": 20,
+      "initial_pair": [
+        2,
+        0
+      ],
+      "actual_at_launch_request": [
+        2,
+        0
+      ]
+    },
+    "lower": 8.278072197872282
+  },
+  "solver_failure": {
+    "error": 2.842170943040401e-14,
+    "main": {
+      "0": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "2": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "3": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "4": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "5": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      }
+    },
+    "changes": [
+      [
+        20,
+        1,
+        2,
+        0
+      ]
+    ],
+    "reference": {
+      "pair": [
+        2,
+        0
+      ],
+      "end": 36,
+      "speed": 20.103469673506805,
+      "earliest": 20,
+      "initial_pair": [
+        2,
+        0
+      ],
+      "actual_at_launch_request": [
+        2,
+        0
+      ]
+    },
+    "lower": 14.08217946789937
+  },
+  "R0009": {
+    "error": 0.0,
+    "main": {
+      "0": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "2": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "3": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      }
+    },
+    "changes": [
+      [
+        0,
+        1,
+        2,
+        0
+      ],
+      [
+        11,
+        1,
+        0,
+        3
+      ]
+    ],
+    "reference": null,
+    "lower": 14.090000000000222
+  },
+  "queue_0": {
+    "error": 5.684341886080802e-14,
+    "main": {
+      "0": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "2": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "3": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      }
+    },
+    "changes": [
+      [
+        0,
+        1,
+        2,
+        0
+      ],
+      [
+        0,
+        7,
+        0,
+        3
+      ]
+    ],
+    "reference": null,
+    "lower": 24.99
+  },
+  "queue_1": {
+    "error": 5.684341886080802e-14,
+    "main": {
+      "0": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "2": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "3": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      }
+    },
+    "changes": [
+      [
+        0,
+        1,
+        2,
+        0
+      ],
+      [
+        0,
+        7,
+        0,
+        3
+      ]
+    ],
+    "reference": null,
+    "lower": 24.99
+  },
+  "queue_pending": {
+    "error": 0.0,
+    "main": {
+      "0": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "2": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "3": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      }
+    },
+    "changes": [
+      [
+        0,
+        1,
+        2,
+        0
+      ]
+    ],
+    "reference": null,
+    "lower": 24.99
+  },
+  "blocked": {
+    "error": 5.684341886080802e-14,
+    "main": {
+      "0": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "2": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "3": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      }
+    },
+    "changes": [
+      [
+        0,
+        1,
+        0,
+        3
+      ],
+      [
+        118,
+        1,
+        3,
+        null
+      ]
+    ],
+    "reference": null,
+    "lower": 15.99
+  },
+  "no_exit": {
+    "error": 0.0,
+    "main": {
+      "0": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "2": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      }
+    },
+    "changes": [
+      [
+        0,
+        1,
+        2,
+        0
+      ]
+    ],
+    "reference": null,
+    "lower": 74.99
+  },
+  "end_140_8_24_0": {
+    "error": 5.684341886080802e-14,
+    "main": {
+      "0": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "2": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      }
+    },
+    "changes": [
+      [
+        0,
+        1,
+        2,
+        0
+      ]
+    ],
+    "reference": null,
+    "lower": 74.99
+  },
+  "end_140_8_24_10": {
+    "error": 5.684341886080802e-14,
+    "main": {
+      "0": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "2": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      }
+    },
+    "changes": [
+      [
+        0,
+        1,
+        2,
+        0
+      ]
+    ],
+    "reference": null,
+    "lower": 74.99
+  },
+  "end_140_8_30_0": {
+    "error": 0.0,
+    "main": {
+      "0": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "2": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      }
+    },
+    "changes": [
+      [
+        0,
+        1,
+        2,
+        0
+      ]
+    ],
+    "reference": null,
+    "lower": 34.99
+  },
+  "end_140_8_30_10": {
+    "error": 0.0,
+    "main": {
+      "0": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "2": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      }
+    },
+    "changes": [
+      [
+        0,
+        1,
+        2,
+        0
+      ]
+    ],
+    "reference": null,
+    "lower": 34.99
+  },
+  "end_140_8_36_0": {
+    "error": 0.0,
+    "main": {
+      "0": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "2": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      }
+    },
+    "changes": [
+      [
+        0,
+        1,
+        2,
+        0
+      ]
+    ],
+    "reference": null,
+    "lower": 34.99
+  },
+  "end_140_8_36_10": {
+    "error": 0.0,
+    "main": {
+      "0": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "2": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      }
+    },
+    "changes": [
+      [
+        0,
+        1,
+        2,
+        0
+      ]
+    ],
+    "reference": null,
+    "lower": 34.99
+  },
+  "end_140_20_24_0": {
+    "error": 5.684341886080802e-14,
+    "main": {
+      "0": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "2": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      }
+    },
+    "changes": [
+      [
+        0,
+        1,
+        2,
+        0
+      ],
+      [
+        82,
+        1,
+        0,
+        null
+      ]
+    ],
+    "reference": null,
+    "lower": 74.99
+  },
+  "end_140_20_24_10": {
+    "error": 5.684341886080802e-14,
+    "main": {
+      "0": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "2": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      }
+    },
+    "changes": [
+      [
+        0,
+        1,
+        2,
+        0
+      ],
+      [
+        82,
+        1,
+        0,
+        null
+      ]
+    ],
+    "reference": null,
+    "lower": 74.99
+  },
+  "end_140_20_30_0": {
+    "error": 0.0,
+    "main": {
+      "0": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "2": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      }
+    },
+    "changes": [
+      [
+        0,
+        1,
+        2,
+        0
+      ]
+    ],
+    "reference": null,
+    "lower": 34.99
+  },
+  "end_140_20_30_10": {
+    "error": 0.0,
+    "main": {
+      "0": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "2": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      }
+    },
+    "changes": [
+      [
+        0,
+        1,
+        2,
+        0
+      ]
+    ],
+    "reference": null,
+    "lower": 34.99
+  },
+  "end_140_20_36_0": {
+    "error": 0.0,
+    "main": {
+      "0": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "2": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      }
+    },
+    "changes": [
+      [
+        0,
+        1,
+        2,
+        0
+      ]
+    ],
+    "reference": null,
+    "lower": 34.99
+  },
+  "end_140_20_36_10": {
+    "error": 0.0,
+    "main": {
+      "0": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "2": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      }
+    },
+    "changes": [
+      [
+        0,
+        1,
+        2,
+        0
+      ]
+    ],
+    "reference": null,
+    "lower": 34.99
+  },
+  "end_205_8_24_0": {
+    "error": 5.684341886080802e-14,
+    "main": {
+      "0": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "2": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      }
+    },
+    "changes": [
+      [
+        0,
+        1,
+        2,
+        0
+      ],
+      [
+        125,
+        1,
+        0,
+        null
+      ]
+    ],
+    "reference": null,
+    "lower": 74.99
+  },
+  "end_205_8_24_10": {
+    "error": 5.684341886080802e-14,
+    "main": {
+      "0": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "2": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      }
+    },
+    "changes": [
+      [
+        0,
+        1,
+        2,
+        0
+      ],
+      [
+        125,
+        1,
+        0,
+        null
+      ]
+    ],
+    "reference": null,
+    "lower": 74.99
+  },
+  "end_205_8_30_0": {
+    "error": 0.0,
+    "main": {
+      "0": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "2": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      }
+    },
+    "changes": [
+      [
+        0,
+        1,
+        2,
+        0
+      ]
+    ],
+    "reference": null,
+    "lower": 34.99
+  },
+  "end_205_8_30_10": {
+    "error": 0.0,
+    "main": {
+      "0": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "2": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      }
+    },
+    "changes": [
+      [
+        0,
+        1,
+        2,
+        0
+      ]
+    ],
+    "reference": null,
+    "lower": 34.99
+  },
+  "end_205_8_36_0": {
+    "error": 0.0,
+    "main": {
+      "0": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "2": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      }
+    },
+    "changes": [
+      [
+        0,
+        1,
+        2,
+        0
+      ]
+    ],
+    "reference": null,
+    "lower": 34.99
+  },
+  "end_205_8_36_10": {
+    "error": 0.0,
+    "main": {
+      "0": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "2": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      }
+    },
+    "changes": [
+      [
+        0,
+        1,
+        2,
+        0
+      ]
+    ],
+    "reference": null,
+    "lower": 34.99
+  },
+  "end_205_20_24_0": {
+    "error": 0.0,
+    "main": {
+      "0": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "2": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      }
+    },
+    "changes": [
+      [
+        0,
+        1,
+        2,
+        0
+      ]
+    ],
+    "reference": null,
+    "lower": 74.99
+  },
+  "end_205_20_24_10": {
+    "error": 0.0,
+    "main": {
+      "0": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "2": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      }
+    },
+    "changes": [
+      [
+        0,
+        1,
+        2,
+        0
+      ]
+    ],
+    "reference": null,
+    "lower": 74.99
+  },
+  "end_205_20_30_0": {
+    "error": 0.0,
+    "main": {
+      "0": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "2": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      }
+    },
+    "changes": [
+      [
+        0,
+        1,
+        2,
+        0
+      ]
+    ],
+    "reference": null,
+    "lower": 74.99
+  },
+  "end_205_20_30_10": {
+    "error": 0.0,
+    "main": {
+      "0": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "2": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      }
+    },
+    "changes": [
+      [
+        0,
+        1,
+        2,
+        0
+      ]
+    ],
+    "reference": null,
+    "lower": 74.99
+  },
+  "end_205_20_36_0": {
+    "error": 0.0,
+    "main": {
+      "0": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "2": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      }
+    },
+    "changes": [
+      [
+        0,
+        1,
+        2,
+        0
+      ]
+    ],
+    "reference": null,
+    "lower": 74.99
+  },
+  "end_205_20_36_10": {
+    "error": 0.0,
+    "main": {
+      "0": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "2": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      }
+    },
+    "changes": [
+      [
+        0,
+        1,
+        2,
+        0
+      ]
+    ],
+    "reference": null,
+    "lower": 74.99
+  },
+  "end_245_8_24_0": {
+    "error": 5.684341886080802e-14,
+    "main": {
+      "0": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "2": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      }
+    },
+    "changes": [
+      [
+        0,
+        1,
+        2,
+        0
+      ],
+      [
+        75,
+        1,
+        0,
+        null
+      ]
+    ],
+    "reference": null,
+    "lower": 74.99
+  },
+  "end_245_8_24_10": {
+    "error": 5.684341886080802e-14,
+    "main": {
+      "0": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "2": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      }
+    },
+    "changes": [
+      [
+        0,
+        1,
+        2,
+        0
+      ],
+      [
+        75,
+        1,
+        0,
+        null
+      ]
+    ],
+    "reference": null,
+    "lower": 74.99
+  },
+  "end_245_8_30_0": {
+    "error": 5.684341886080802e-14,
+    "main": {
+      "0": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "2": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      }
+    },
+    "changes": [
+      [
+        0,
+        1,
+        2,
+        0
+      ],
+      [
+        75,
+        1,
+        0,
+        null
+      ]
+    ],
+    "reference": null,
+    "lower": 74.99
+  },
+  "end_245_8_30_10": {
+    "error": 5.684341886080802e-14,
+    "main": {
+      "0": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "2": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      }
+    },
+    "changes": [
+      [
+        0,
+        1,
+        2,
+        0
+      ],
+      [
+        75,
+        1,
+        0,
+        null
+      ]
+    ],
+    "reference": null,
+    "lower": 74.99
+  },
+  "end_245_8_36_0": {
+    "error": 5.684341886080802e-14,
+    "main": {
+      "0": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "2": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      }
+    },
+    "changes": [
+      [
+        0,
+        1,
+        2,
+        0
+      ],
+      [
+        75,
+        1,
+        0,
+        null
+      ]
+    ],
+    "reference": null,
+    "lower": 74.99
+  },
+  "end_245_8_36_10": {
+    "error": 5.684341886080802e-14,
+    "main": {
+      "0": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "2": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      }
+    },
+    "changes": [
+      [
+        0,
+        1,
+        2,
+        0
+      ],
+      [
+        75,
+        1,
+        0,
+        null
+      ]
+    ],
+    "reference": null,
+    "lower": 74.99
+  },
+  "end_245_20_24_0": {
+    "error": 0.0,
+    "main": {
+      "0": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "2": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      }
+    },
+    "changes": [
+      [
+        0,
+        1,
+        2,
+        0
+      ]
+    ],
+    "reference": null,
+    "lower": 74.99
+  },
+  "end_245_20_24_10": {
+    "error": 0.0,
+    "main": {
+      "0": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "2": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      }
+    },
+    "changes": [
+      [
+        0,
+        1,
+        2,
+        0
+      ]
+    ],
+    "reference": null,
+    "lower": 74.99
+  },
+  "end_245_20_30_0": {
+    "error": 0.0,
+    "main": {
+      "0": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "2": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      }
+    },
+    "changes": [
+      [
+        0,
+        1,
+        2,
+        0
+      ]
+    ],
+    "reference": null,
+    "lower": 74.99
+  },
+  "end_245_20_30_10": {
+    "error": 0.0,
+    "main": {
+      "0": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "2": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      }
+    },
+    "changes": [
+      [
+        0,
+        1,
+        2,
+        0
+      ]
+    ],
+    "reference": null,
+    "lower": 74.99
+  },
+  "end_245_20_36_0": {
+    "error": 0.0,
+    "main": {
+      "0": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "2": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      }
+    },
+    "changes": [
+      [
+        0,
+        1,
+        2,
+        0
+      ]
+    ],
+    "reference": null,
+    "lower": 74.99
+  },
+  "end_245_20_36_10": {
+    "error": 0.0,
+    "main": {
+      "0": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "2": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      }
+    },
+    "changes": [
+      [
+        0,
+        1,
+        2,
+        0
+      ]
+    ],
+    "reference": null,
+    "lower": 74.99
+  },
+  "history_551058": {
+    "error": 5.684341886080802e-14,
+    "main": {
+      "0": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "2": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "3": {
+        "displacement_loss": 0.0,
+        "brake_steps": 18,
+        "first_brake": 44
+      },
+      "4": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "5": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      }
+    },
+    "changes": [
+      [
+        20,
+        1,
+        2,
+        0
+      ],
+      [
+        46,
+        1,
+        null,
+        2
+      ],
+      [
+        64,
+        1,
+        2,
+        0
+      ],
+      [
+        121,
+        1,
+        0,
+        3
+      ],
+      [
+        130,
+        1,
+        3,
+        null
+      ]
+    ],
+    "reference": null,
+    "lower": 9.940782307737143
+  },
+  "history_551455": {
+    "error": 5.684341886080802e-14,
+    "main": {
+      "0": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "2": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "3": {
+        "displacement_loss": 0.0,
+        "brake_steps": 25,
+        "first_brake": 32
+      },
+      "4": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "5": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      }
+    },
+    "changes": [
+      [
+        20,
+        1,
+        2,
+        0
+      ],
+      [
+        42,
+        1,
+        null,
+        2
+      ],
+      [
+        73,
+        1,
+        2,
+        0
+      ],
+      [
+        128,
+        1,
+        0,
+        3
+      ],
+      [
+        137,
+        1,
+        3,
+        null
+      ]
+    ],
+    "reference": null,
+    "lower": 9.290635371026772
+  },
+  "history_551769": {
+    "error": 5.684341886080802e-14,
+    "main": {
+      "0": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "2": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "3": {
+        "displacement_loss": 0.0,
+        "brake_steps": 22,
+        "first_brake": 42
+      },
+      "4": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "5": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      }
+    },
+    "changes": [
+      [
+        20,
+        1,
+        null,
+        2
+      ],
+      [
+        79,
+        1,
+        2,
+        0
+      ],
+      [
+        120,
+        1,
+        0,
+        3
+      ],
+      [
+        129,
+        1,
+        3,
+        null
+      ]
+    ],
+    "reference": null,
+    "lower": 9.388212903196225
+  },
+  "history_551987": {
+    "error": 5.684341886080802e-14,
+    "main": {
+      "0": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "2": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "3": {
+        "displacement_loss": 0.0,
+        "brake_steps": 22,
+        "first_brake": 38
+      },
+      "4": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "5": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      }
+    },
+    "changes": [
+      [
+        20,
+        1,
+        2,
+        0
+      ],
+      [
+        29,
+        1,
+        null,
+        2
+      ],
+      [
+        75,
+        1,
+        2,
+        0
+      ],
+      [
+        122,
+        1,
+        0,
+        3
+      ],
+      [
+        131,
+        1,
+        3,
+        null
+      ]
+    ],
+    "reference": null,
+    "lower": 9.367747106072263
+  },
+  "history_552377": {
+    "error": 5.684341886080802e-14,
+    "main": {
+      "0": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "2": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "3": {
+        "displacement_loss": 0.0,
+        "brake_steps": 18,
+        "first_brake": 48
+      },
+      "4": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "5": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      }
+    },
+    "changes": [
+      [
+        20,
+        1,
+        2,
+        0
+      ]
+    ],
+    "reference": null,
+    "lower": 9.411490635647388
+  },
+  "history_552455": {
+    "error": 5.684341886080802e-14,
+    "main": {
+      "0": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "2": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "3": {
+        "displacement_loss": 0.0,
+        "brake_steps": 21,
+        "first_brake": 28
+      },
+      "4": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "5": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      }
+    },
+    "changes": [
+      [
+        20,
+        1,
+        2,
+        0
+      ]
+    ],
+    "reference": null,
+    "lower": 9.163325928272164
+  },
+  "exit_563011": {
+    "error": 5.684341886080802e-14,
+    "main": {
+      "0": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "2": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "3": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "4": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "5": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      }
+    },
+    "changes": [
+      [
+        20,
+        1,
+        2,
+        0
+      ]
+    ],
+    "reference": {
+      "pair": [
+        2,
+        0
+      ],
+      "end": 36,
+      "speed": 22.277940101870236,
+      "earliest": 20,
+      "initial_pair": [
+        2,
+        0
+      ],
+      "actual_at_launch_request": [
+        2,
+        0
+      ]
+    },
+    "lower": 19.11399377334323
+  },
+  "exit_563057": {
+    "error": 5.684341886080802e-14,
+    "main": {
+      "0": {
+        "displacement_loss": 2.750000000000341,
+        "brake_steps": 5,
+        "first_brake": 78
+      },
+      "2": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "3": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "4": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "5": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      }
+    },
+    "changes": [
+      [
+        20,
+        1,
+        2,
+        0
+      ]
+    ],
+    "reference": {
+      "pair": [
+        2,
+        0
+      ],
+      "end": 36,
+      "speed": 22.123166223717025,
+      "earliest": 30,
+      "initial_pair": [
+        2,
+        0
+      ],
+      "actual_at_launch_request": [
+        2,
+        0
+      ]
+    },
+    "lower": 10.343543348214942
+  },
+  "exit_563058": {
+    "error": 5.684341886080802e-14,
+    "main": {
+      "0": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "2": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "3": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "4": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "5": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      }
+    },
+    "changes": [
+      [
+        20,
+        1,
+        2,
+        0
+      ]
+    ],
+    "reference": {
+      "pair": [
+        2,
+        0
+      ],
+      "end": 36,
+      "speed": 24.199253284198978,
+      "earliest": 20,
+      "initial_pair": [
+        2,
+        0
+      ],
+      "actual_at_launch_request": [
+        2,
+        0
+      ]
+    },
+    "lower": 14.139034892739508
+  },
+  "exit_563061": {
+    "error": 5.684341886080802e-14,
+    "main": {
+      "0": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "2": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "3": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "4": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "5": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      }
+    },
+    "changes": [
+      [
+        20,
+        1,
+        2,
+        0
+      ]
+    ],
+    "reference": {
+      "pair": [
+        2,
+        0
+      ],
+      "end": 36,
+      "speed": 23.843374555213288,
+      "earliest": 20,
+      "initial_pair": [
+        2,
+        0
+      ],
+      "actual_at_launch_request": [
+        2,
+        0
+      ]
+    },
+    "lower": 17.877662722332207
+  },
+  "exit_563098": {
+    "error": 5.684341886080802e-14,
+    "main": {
+      "0": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "2": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "3": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "4": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "5": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      }
+    },
+    "changes": [
+      [
+        20,
+        1,
+        2,
+        0
+      ],
+      [
+        33,
+        1,
+        2,
+        3
+      ]
+    ],
+    "reference": {
+      "pair": [
+        2,
+        3
+      ],
+      "end": 36,
+      "speed": 26.32656002977483,
+      "earliest": 34,
+      "initial_pair": [
+        2,
+        0
+      ],
+      "actual_at_launch_request": [
+        2,
+        3
+      ]
+    },
+    "lower": 24.47057715654576
+  },
+  "exit_563131": {
+    "error": 5.684341886080802e-14,
+    "main": {
+      "0": {
+        "displacement_loss": 11.749999999999432,
+        "brake_steps": 9,
+        "first_brake": 51
+      },
+      "2": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "3": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "4": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "5": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      }
+    },
+    "changes": [
+      [
+        20,
+        1,
+        2,
+        0
+      ]
+    ],
+    "reference": {
+      "pair": [
+        2,
+        0
+      ],
+      "end": 36,
+      "speed": 22.821846144423997,
+      "earliest": 30,
+      "initial_pair": [
+        2,
+        0
+      ],
+      "actual_at_launch_request": [
+        2,
+        0
+      ]
+    },
+    "lower": 11.267682665967092
+  },
+  "exit_563135": {
+    "error": 5.684341886080802e-14,
+    "main": {
+      "0": {
+        "displacement_loss": 0.16999999999984539,
+        "brake_steps": 1,
+        "first_brake": 112
+      },
+      "2": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "3": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "4": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "5": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      }
+    },
+    "changes": [
+      [
+        20,
+        1,
+        2,
+        0
+      ]
+    ],
+    "reference": {
+      "pair": [
+        2,
+        0
+      ],
+      "end": 36,
+      "speed": 21.281502112295232,
+      "earliest": 20,
+      "initial_pair": [
+        2,
+        0
+      ],
+      "actual_at_launch_request": [
+        2,
+        0
+      ]
+    },
+    "lower": 10.187048516815585
+  },
+  "exit_563137": {
+    "error": 5.684341886080802e-14,
+    "main": {
+      "0": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "2": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "3": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "4": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "5": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      }
+    },
+    "changes": [
+      [
+        20,
+        1,
+        2,
+        0
+      ]
+    ],
+    "reference": {
+      "pair": [
+        2,
+        0
+      ],
+      "end": 36,
+      "speed": 19.948707731275903,
+      "earliest": 20,
+      "initial_pair": [
+        2,
+        0
+      ],
+      "actual_at_launch_request": [
+        2,
+        0
+      ]
+    },
+    "lower": 17.326629673861735
+  },
+  "exit_563141": {
+    "error": 5.684341886080802e-14,
+    "main": {
+      "0": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "2": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "3": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "4": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "5": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      }
+    },
+    "changes": [
+      [
+        20,
+        1,
+        2,
+        0
+      ]
+    ],
+    "reference": {
+      "pair": [
+        2,
+        0
+      ],
+      "end": 36,
+      "speed": 23.671425337593448,
+      "earliest": 20,
+      "initial_pair": [
+        2,
+        0
+      ],
+      "actual_at_launch_request": [
+        2,
+        0
+      ]
+    },
+    "lower": 12.288525285269193
+  },
+  "exit_563155": {
+    "error": 5.684341886080802e-14,
+    "main": {
+      "0": {
+        "displacement_loss": 2.5599999999989222,
+        "brake_steps": 2,
+        "first_brake": 54
+      },
+      "2": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "3": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "4": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "5": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      }
+    },
+    "changes": [
+      [
+        20,
+        1,
+        2,
+        0
+      ]
+    ],
+    "reference": {
+      "pair": [
+        2,
+        0
+      ],
+      "end": 36,
+      "speed": 24.42774413475579,
+      "earliest": 26,
+      "initial_pair": [
+        2,
+        0
+      ],
+      "actual_at_launch_request": [
+        2,
+        0
+      ]
+    },
+    "lower": 10.332432587545233
+  },
+  "exit_563161": {
+    "error": 5.684341886080802e-14,
+    "main": {
+      "0": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "2": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "3": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "4": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "5": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      }
+    },
+    "changes": [
+      [
+        20,
+        1,
+        2,
+        0
+      ]
+    ],
+    "reference": {
+      "pair": [
+        2,
+        0
+      ],
+      "end": 24,
+      "speed": 24.78208060386947,
+      "earliest": 20,
+      "initial_pair": [
+        2,
+        0
+      ],
+      "actual_at_launch_request": [
+        2,
+        0
+      ]
+    },
+    "lower": 12.596457453935704
+  },
+  "exit_563176": {
+    "error": 5.684341886080802e-14,
+    "main": {
+      "0": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "2": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "3": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "4": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "5": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      }
+    },
+    "changes": [
+      [
+        20,
+        1,
+        2,
+        0
+      ]
+    ],
+    "reference": {
+      "pair": [
+        2,
+        0
+      ],
+      "end": 36,
+      "speed": 22.889127859395668,
+      "earliest": 20,
+      "initial_pair": [
+        2,
+        0
+      ],
+      "actual_at_launch_request": [
+        2,
+        0
+      ]
+    },
+    "lower": 14.89054464226482
+  },
+  "exit_563198": {
+    "error": 5.684341886080802e-14,
+    "main": {
+      "0": {
+        "displacement_loss": 6.0800000000005525,
+        "brake_steps": 4,
+        "first_brake": 42
+      },
+      "2": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "3": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "4": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "5": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      }
+    },
+    "changes": [
+      [
+        20,
+        1,
+        2,
+        0
+      ]
+    ],
+    "reference": {
+      "pair": [
+        2,
+        0
+      ],
+      "end": 36,
+      "speed": 21.06486383373716,
+      "earliest": 20,
+      "initial_pair": [
+        2,
+        0
+      ],
+      "actual_at_launch_request": [
+        2,
+        0
+      ]
+    },
+    "lower": 9.984315952222195
+  },
+  "exit_563201": {
+    "error": 5.684341886080802e-14,
+    "main": {
+      "0": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "2": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "3": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "4": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "5": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      }
+    },
+    "changes": [
+      [
+        20,
+        1,
+        2,
+        0
+      ]
+    ],
+    "reference": {
+      "pair": [
+        2,
+        0
+      ],
+      "end": 36,
+      "speed": 23.47985656293447,
+      "earliest": 20,
+      "initial_pair": [
+        2,
+        0
+      ],
+      "actual_at_launch_request": [
+        2,
+        0
+      ]
+    },
+    "lower": 11.829357264267392
+  },
+  "exit_563220": {
+    "error": 5.684341886080802e-14,
+    "main": {
+      "0": {
+        "displacement_loss": 15.289999999999225,
+        "brake_steps": 11,
+        "first_brake": 46
+      },
+      "2": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "3": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "4": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "5": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      }
+    },
+    "changes": [
+      [
+        20,
+        1,
+        2,
+        0
+      ]
+    ],
+    "reference": {
+      "pair": [
+        2,
+        0
+      ],
+      "end": 36,
+      "speed": 23.346147975341978,
+      "earliest": 28,
+      "initial_pair": [
+        2,
+        0
+      ],
+      "actual_at_launch_request": [
+        2,
+        0
+      ]
+    },
+    "lower": 10.70530313883352
+  },
+  "exit_563226": {
+    "error": 0.0,
+    "main": {
+      "0": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "2": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "3": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "4": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "5": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      }
+    },
+    "changes": [
+      [
+        20,
+        1,
+        2,
+        0
+      ]
+    ],
+    "reference": {
+      "pair": [
+        2,
+        0
+      ],
+      "end": 36,
+      "speed": 20.116248034109358,
+      "earliest": 20,
+      "initial_pair": [
+        2,
+        0
+      ],
+      "actual_at_launch_request": [
+        2,
+        0
+      ]
+    },
+    "lower": 16.97141525507543
+  },
+  "exit_563228": {
+    "error": 5.684341886080802e-14,
+    "main": {
+      "0": {
+        "displacement_loss": 10.810000000000741,
+        "brake_steps": 7,
+        "first_brake": 40
+      },
+      "2": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "3": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "4": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "5": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      }
+    },
+    "changes": [
+      [
+        20,
+        1,
+        2,
+        0
+      ]
+    ],
+    "reference": {
+      "pair": [
+        2,
+        0
+      ],
+      "end": 36,
+      "speed": 21.934716256781307,
+      "earliest": 20,
+      "initial_pair": [
+        2,
+        0
+      ],
+      "actual_at_launch_request": [
+        2,
+        0
+      ]
+    },
+    "lower": 10.15005694480586
+  },
+  "exit_563232": {
+    "error": 5.684341886080802e-14,
+    "main": {
+      "0": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "2": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "3": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "4": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "5": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      }
+    },
+    "changes": [
+      [
+        20,
+        1,
+        2,
+        0
+      ]
+    ],
+    "reference": {
+      "pair": [
+        2,
+        0
+      ],
+      "end": 30,
+      "speed": 26.728256192424375,
+      "earliest": 20,
+      "initial_pair": [
+        2,
+        0
+      ],
+      "actual_at_launch_request": [
+        2,
+        0
+      ]
+    },
+    "lower": 16.68604848119826
+  },
+  "exit_563235": {
+    "error": 5.684341886080802e-14,
+    "main": {
+      "0": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "2": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "3": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "4": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "5": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      }
+    },
+    "changes": [
+      [
+        20,
+        1,
+        2,
+        0
+      ]
+    ],
+    "reference": {
+      "pair": [
+        2,
+        0
+      ],
+      "end": 36,
+      "speed": 24.463622460732193,
+      "earliest": 20,
+      "initial_pair": [
+        2,
+        0
+      ],
+      "actual_at_launch_request": [
+        2,
+        0
+      ]
+    },
+    "lower": 11.339188927275464
+  },
+  "exit_563253": {
+    "error": 5.684341886080802e-14,
+    "main": {
+      "0": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "2": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "3": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "4": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "5": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      }
+    },
+    "changes": [
+      [
+        20,
+        1,
+        2,
+        0
+      ]
+    ],
+    "reference": {
+      "pair": [
+        2,
+        0
+      ],
+      "end": 36,
+      "speed": 22.8407424151015,
+      "earliest": 20,
+      "initial_pair": [
+        2,
+        0
+      ],
+      "actual_at_launch_request": [
+        2,
+        0
+      ]
+    },
+    "lower": 13.190257572988392
+  },
+  "dev_610000": {
+    "error": 5.684341886080802e-14,
+    "main": {
+      "0": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "2": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "3": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "4": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "5": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      }
+    },
+    "changes": [
+      [
+        20,
+        1,
+        2,
+        0
+      ],
+      [
+        35,
+        1,
+        0,
+        3
+      ],
+      [
+        128,
+        1,
+        3,
+        null
+      ]
+    ],
+    "reference": null,
+    "lower": 31.40109193257408
+  },
+  "dev_610001": {
+    "error": 5.684341886080802e-14,
+    "main": {
+      "0": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "2": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "3": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "4": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "5": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      }
+    },
+    "changes": [
+      [
+        20,
+        1,
+        2,
+        0
+      ],
+      [
+        74,
+        1,
+        0,
+        3
+      ],
+      [
+        134,
+        1,
+        3,
+        null
+      ]
+    ],
+    "reference": null,
+    "lower": 56.98999999999972
+  },
+  "dev_610002": {
+    "error": 5.684341886080802e-14,
+    "main": {
+      "0": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "2": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "3": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "4": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "5": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      }
+    },
+    "changes": [
+      [
+        20,
+        1,
+        2,
+        0
+      ]
+    ],
+    "reference": null,
+    "lower": 15.673956433647893
+  },
+  "dev_610003": {
+    "error": 5.684341886080802e-14,
+    "main": {
+      "0": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "2": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "3": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "4": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "5": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      }
+    },
+    "changes": [
+      [
+        20,
+        1,
+        2,
+        0
+      ],
+      [
+        107,
+        1,
+        0,
+        3
+      ],
+      [
+        148,
+        1,
+        3,
+        null
+      ]
+    ],
+    "reference": null,
+    "lower": 31.594694305589538
+  },
+  "dev_610004": {
+    "error": 5.684341886080802e-14,
+    "main": {
+      "0": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "2": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "3": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "4": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "5": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      }
+    },
+    "changes": [
+      [
+        20,
+        1,
+        2,
+        0
+      ],
+      [
+        33,
+        1,
+        2,
+        3
+      ]
+    ],
+    "reference": {
+      "pair": [
+        2,
+        3
+      ],
+      "end": 36,
+      "speed": 19.055734621397107,
+      "earliest": 34,
+      "initial_pair": [
+        2,
+        0
+      ],
+      "actual_at_launch_request": [
+        2,
+        3
+      ]
+    },
+    "lower": 11.326147494297308
+  },
+  "dev_610005": {
+    "error": 5.684341886080802e-14,
+    "main": {
+      "0": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "2": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "3": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "4": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "5": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      }
+    },
+    "changes": [
+      [
+        20,
+        1,
+        2,
+        0
+      ]
+    ],
+    "reference": {
+      "pair": [
+        2,
+        0
+      ],
+      "end": 36,
+      "speed": 18.973025153828168,
+      "earliest": 20,
+      "initial_pair": [
+        2,
+        0
+      ],
+      "actual_at_launch_request": [
+        2,
+        0
+      ]
+    },
+    "lower": 18.28851347272614
+  },
+  "dev_610006": {
+    "error": 5.684341886080802e-14,
+    "main": {
+      "0": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "2": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "3": {
+        "displacement_loss": 14.209999999999127,
+        "brake_steps": 15,
+        "first_brake": 62
+      },
+      "4": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "5": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      }
+    },
+    "changes": [
+      [
+        20,
+        1,
+        0,
+        3
+      ]
+    ],
+    "reference": null,
+    "lower": 9.918658818037036
+  },
+  "dev_610007": {
+    "error": 5.684341886080802e-14,
+    "main": {
+      "0": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "2": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "3": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "4": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "5": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      }
+    },
+    "changes": [
+      [
+        20,
+        1,
+        2,
+        0
+      ]
+    ],
+    "reference": {
+      "pair": [
+        2,
+        0
+      ],
+      "end": 30,
+      "speed": 27.060106028818044,
+      "earliest": 28,
+      "initial_pair": [
+        2,
+        0
+      ],
+      "actual_at_launch_request": [
+        2,
+        0
+      ]
+    },
+    "lower": 17.153372205822567
+  },
+  "dev_610008": {
+    "error": 5.684341886080802e-14,
+    "main": {
+      "0": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "2": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "3": {
+        "displacement_loss": 2.710000000000207,
+        "brake_steps": 9,
+        "first_brake": 125
+      },
+      "4": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "5": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      }
+    },
+    "changes": [
+      [
+        20,
+        1,
+        0,
+        3
+      ]
+    ],
+    "reference": null,
+    "lower": 9.732176272821155
+  },
+  "dev_610009": {
+    "error": 5.684341886080802e-14,
+    "main": {
+      "0": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "2": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "3": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "4": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "5": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      }
+    },
+    "changes": [
+      [
+        20,
+        1,
+        2,
+        0
+      ],
+      [
+        113,
+        1,
+        0,
+        3
+      ],
+      [
+        166,
+        1,
+        3,
+        null
+      ]
+    ],
+    "reference": null,
+    "lower": 38.237688432659446
+  },
+  "dev_610010": {
+    "error": 5.684341886080802e-14,
+    "main": {
+      "0": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "2": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "3": {
+        "displacement_loss": 0.0,
+        "brake_steps": 5,
+        "first_brake": 184
+      },
+      "4": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "5": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "6": {
+        "displacement_loss": 0.0,
+        "brake_steps": 3,
+        "first_brake": 179
+      }
+    },
+    "changes": [
+      [
+        20,
+        1,
+        2,
+        0
+      ],
+      [
+        30,
+        1,
+        6,
+        0
+      ],
+      [
+        128,
+        1,
+        0,
+        3
+      ],
+      [
+        153,
+        1,
+        3,
+        null
+      ]
+    ],
+    "reference": null,
+    "lower": 8.844201783968336
+  },
+  "dev_610011": {
+    "error": 5.684341886080802e-14,
+    "main": {
+      "0": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "2": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "3": {
+        "displacement_loss": 24.000000000000853,
+        "brake_steps": 18,
+        "first_brake": 86
+      },
+      "4": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "5": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      }
+    },
+    "changes": [
+      [
+        20,
+        1,
+        0,
+        3
+      ]
+    ],
+    "reference": {
+      "pair": [
+        0,
+        3
+      ],
+      "end": 36,
+      "speed": 14.006484183278001,
+      "earliest": 34,
+      "initial_pair": [
+        0,
+        3
+      ],
+      "actual_at_launch_request": [
+        0,
+        3
+      ]
+    },
+    "lower": 7.2647589668315415
+  },
+  "dev_610012": {
+    "error": 5.684341886080802e-14,
+    "main": {
+      "0": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "2": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "3": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "4": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "5": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      }
+    },
+    "changes": [
+      [
+        20,
+        1,
+        2,
+        0
+      ],
+      [
+        21,
+        1,
+        0,
+        3
+      ]
+    ],
+    "reference": null,
+    "lower": 14.610441022333864
+  },
+  "dev_610013": {
+    "error": 5.684341886080802e-14,
+    "main": {
+      "0": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "2": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "3": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "4": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "5": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      }
+    },
+    "changes": [
+      [
+        20,
+        1,
+        2,
+        0
+      ],
+      [
+        78,
+        1,
+        0,
+        3
+      ],
+      [
+        134,
+        1,
+        3,
+        null
+      ]
+    ],
+    "reference": null,
+    "lower": 37.309463178083305
+  },
+  "dev_610014": {
+    "error": 5.684341886080802e-14,
+    "main": {
+      "0": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "2": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "3": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "4": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "5": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      }
+    },
+    "changes": [
+      [
+        20,
+        1,
+        2,
+        0
+      ]
+    ],
+    "reference": {
+      "pair": [
+        2,
+        0
+      ],
+      "end": 36,
+      "speed": 27.587680817506822,
+      "earliest": 28,
+      "initial_pair": [
+        2,
+        0
+      ],
+      "actual_at_launch_request": [
+        2,
+        0
+      ]
+    },
+    "lower": 15.637741695568385
+  },
+  "dev_610015": {
+    "error": 5.684341886080802e-14,
+    "main": {
+      "0": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "2": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "3": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "4": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "5": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      }
+    },
+    "changes": [
+      [
+        20,
+        1,
+        2,
+        0
+      ],
+      [
+        40,
+        1,
+        0,
+        3
+      ]
+    ],
+    "reference": null,
+    "lower": 13.288716882056141
+  }
+}

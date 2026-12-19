@@ -1,0 +1,75 @@
+{
+  "step": 20,
+  "head": 1,
+  "pair": [
+    2,
+    0
+  ],
+  "room": 128.54780314427825,
+  "reason": null,
+  "last_brake_s": 204.44005296374553,
+  "trials": [
+    {
+      "name": "stop",
+      "cost": 67.816250420055,
+      "terms": {
+        "alignment": 0.0,
+        "delay": 141.47957262872868,
+        "comfort": 228.72999999999956,
+        "mainline": 0.0,
+        "takeover": 0.0
+      },
+      "lower": 14.37267145300199,
+      "end_room": null
+    },
+    {
+      "name": "launch0",
+      "cost": 4.227154144449455,
+      "terms": {
+        "alignment": 0.3737141835251798,
+        "delay": 9.776575257868258,
+        "comfort": 5.395482758379817,
+        "mainline": 0.0,
+        "takeover": 0.0
+      },
+      "lower": 14.37267145300199,
+      "end_room": 129.7743288319191
+    },
+    {
+      "name": "launch1",
+      "cost": 5.716572126729753,
+      "terms": {
+        "alignment": 0.5229271644086446,
+        "delay": 14.28882363442357,
+        "comfort": 2.40695862841074,
+        "mainline": 0.0,
+        "takeover": 0.0
+      },
+      "lower": 14.37267145300199,
+      "end_room": 132.27579637650535
+    },
+    {
+      "name": "launch2",
+      "cost": 8.792426331243647,
+      "terms": {
+        "alignment": 0.666462452568422,
+        "delay": 22.11539092005199,
+        "comfort": 4.8197132082128595,
+        "mainline": 0.0,
+        "takeover": 0.0
+      },
+      "lower": 14.37267145300199,
+      "end_room": 133.95440538334378
+    }
+  ],
+  "chosen": "launch0",
+  "issued": {
+    "1": 3.75
+  },
+  "failed": false,
+  "ms": 9.676000001491047,
+  "fault": null,
+  "epoch": 1,
+  "finish": 50,
+  "goal": 0.0
+}

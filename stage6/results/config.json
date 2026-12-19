@@ -1,0 +1,569 @@
+{
+  "python": "3.14.6",
+  "numpy": "2.5.1",
+  "os": "Windows",
+  "release": "11",
+  "machine": "AMD64",
+  "cpu": "Intel64 Family 6 Model 189 Stepping 1, GenuineIntel",
+  "logical": 8,
+  "h": 0.1,
+  "period_steps": 2,
+  "horizon_steps": 100,
+  "budget_ms": 200.0,
+  "width": 3.75,
+  "nose": 267.5,
+  "line": 270.0,
+  "accel": [
+    -3.5,
+    2.0
+  ],
+  "speed": [
+    0,
+    35.0
+  ],
+  "jerk": 4.0,
+  "lateral_max": [
+    3.0,
+    4.0
+  ],
+  "weights": {
+    "alignment": 1.0,
+    "delay": 0.35,
+    "comfort": 0.08,
+    "mainline": 0.4,
+    "takeover": 0.5
+  },
+  "arm": "M2",
+  "cases": [
+    {
+      "name": "sample",
+      "seed": 3
+    },
+    {
+      "name": "delayed",
+      "seed": 170
+    },
+    {
+      "name": "cut",
+      "seed": 3,
+      "cut": 24
+    },
+    {
+      "name": "late_cut",
+      "seed": 3,
+      "cut": 36
+    },
+    {
+      "name": "timeout",
+      "seed": 3,
+      "faults": {
+        "20": "timeout",
+        "26": "timeout"
+      }
+    },
+    {
+      "name": "cut_timeout",
+      "seed": 3,
+      "cut": 24,
+      "faults": {
+        "24": "timeout"
+      }
+    },
+    {
+      "name": "solver_failure",
+      "seed": 3,
+      "faults": {
+        "20": "solver_error"
+      }
+    },
+    {
+      "name": "R0009",
+      "kind": "reversal"
+    },
+    {
+      "name": "queue_0",
+      "kind": "queue",
+      "pre": false
+    },
+    {
+      "name": "queue_1",
+      "kind": "queue",
+      "pre": true
+    },
+    {
+      "name": "queue_pending",
+      "kind": "queue",
+      "pending": true,
+      "steps": 40
+    },
+    {
+      "name": "blocked",
+      "kind": "blocked"
+    },
+    {
+      "name": "no_exit",
+      "kind": "road",
+      "x": 252,
+      "v": 20,
+      "faults": {
+        "0": "timeout"
+      }
+    },
+    {
+      "name": "end_140_8_24_0",
+      "kind": "road",
+      "x": 140,
+      "v": 8,
+      "duration": 24,
+      "start": 0
+    },
+    {
+      "name": "end_140_8_24_10",
+      "kind": "road",
+      "x": 140,
+      "v": 8,
+      "duration": 24,
+      "start": 10
+    },
+    {
+      "name": "end_140_8_30_0",
+      "kind": "road",
+      "x": 140,
+      "v": 8,
+      "duration": 30,
+      "start": 0
+    },
+    {
+      "name": "end_140_8_30_10",
+      "kind": "road",
+      "x": 140,
+      "v": 8,
+      "duration": 30,
+      "start": 10
+    },
+    {
+      "name": "end_140_8_36_0",
+      "kind": "road",
+      "x": 140,
+      "v": 8,
+      "duration": 36,
+      "start": 0
+    },
+    {
+      "name": "end_140_8_36_10",
+      "kind": "road",
+      "x": 140,
+      "v": 8,
+      "duration": 36,
+      "start": 10
+    },
+    {
+      "name": "end_140_20_24_0",
+      "kind": "road",
+      "x": 140,
+      "v": 20,
+      "duration": 24,
+      "start": 0
+    },
+    {
+      "name": "end_140_20_24_10",
+      "kind": "road",
+      "x": 140,
+      "v": 20,
+      "duration": 24,
+      "start": 10
+    },
+    {
+      "name": "end_140_20_30_0",
+      "kind": "road",
+      "x": 140,
+      "v": 20,
+      "duration": 30,
+      "start": 0
+    },
+    {
+      "name": "end_140_20_30_10",
+      "kind": "road",
+      "x": 140,
+      "v": 20,
+      "duration": 30,
+      "start": 10
+    },
+    {
+      "name": "end_140_20_36_0",
+      "kind": "road",
+      "x": 140,
+      "v": 20,
+      "duration": 36,
+      "start": 0
+    },
+    {
+      "name": "end_140_20_36_10",
+      "kind": "road",
+      "x": 140,
+      "v": 20,
+      "duration": 36,
+      "start": 10
+    },
+    {
+      "name": "end_205_8_24_0",
+      "kind": "road",
+      "x": 205,
+      "v": 8,
+      "duration": 24,
+      "start": 0
+    },
+    {
+      "name": "end_205_8_24_10",
+      "kind": "road",
+      "x": 205,
+      "v": 8,
+      "duration": 24,
+      "start": 10
+    },
+    {
+      "name": "end_205_8_30_0",
+      "kind": "road",
+      "x": 205,
+      "v": 8,
+      "duration": 30,
+      "start": 0
+    },
+    {
+      "name": "end_205_8_30_10",
+      "kind": "road",
+      "x": 205,
+      "v": 8,
+      "duration": 30,
+      "start": 10
+    },
+    {
+      "name": "end_205_8_36_0",
+      "kind": "road",
+      "x": 205,
+      "v": 8,
+      "duration": 36,
+      "start": 0
+    },
+    {
+      "name": "end_205_8_36_10",
+      "kind": "road",
+      "x": 205,
+      "v": 8,
+      "duration": 36,
+      "start": 10
+    },
+    {
+      "name": "end_205_20_24_0",
+      "kind": "road",
+      "x": 205,
+      "v": 20,
+      "duration": 24,
+      "start": 0
+    },
+    {
+      "name": "end_205_20_24_10",
+      "kind": "road",
+      "x": 205,
+      "v": 20,
+      "duration": 24,
+      "start": 10
+    },
+    {
+      "name": "end_205_20_30_0",
+      "kind": "road",
+      "x": 205,
+      "v": 20,
+      "duration": 30,
+      "start": 0
+    },
+    {
+      "name": "end_205_20_30_10",
+      "kind": "road",
+      "x": 205,
+      "v": 20,
+      "duration": 30,
+      "start": 10
+    },
+    {
+      "name": "end_205_20_36_0",
+      "kind": "road",
+      "x": 205,
+      "v": 20,
+      "duration": 36,
+      "start": 0
+    },
+    {
+      "name": "end_205_20_36_10",
+      "kind": "road",
+      "x": 205,
+      "v": 20,
+      "duration": 36,
+      "start": 10
+    },
+    {
+      "name": "end_245_8_24_0",
+      "kind": "road",
+      "x": 245,
+      "v": 8,
+      "duration": 24,
+      "start": 0
+    },
+    {
+      "name": "end_245_8_24_10",
+      "kind": "road",
+      "x": 245,
+      "v": 8,
+      "duration": 24,
+      "start": 10
+    },
+    {
+      "name": "end_245_8_30_0",
+      "kind": "road",
+      "x": 245,
+      "v": 8,
+      "duration": 30,
+      "start": 0
+    },
+    {
+      "name": "end_245_8_30_10",
+      "kind": "road",
+      "x": 245,
+      "v": 8,
+      "duration": 30,
+      "start": 10
+    },
+    {
+      "name": "end_245_8_36_0",
+      "kind": "road",
+      "x": 245,
+      "v": 8,
+      "duration": 36,
+      "start": 0
+    },
+    {
+      "name": "end_245_8_36_10",
+      "kind": "road",
+      "x": 245,
+      "v": 8,
+      "duration": 36,
+      "start": 10
+    },
+    {
+      "name": "end_245_20_24_0",
+      "kind": "road",
+      "x": 245,
+      "v": 20,
+      "duration": 24,
+      "start": 0
+    },
+    {
+      "name": "end_245_20_24_10",
+      "kind": "road",
+      "x": 245,
+      "v": 20,
+      "duration": 24,
+      "start": 10
+    },
+    {
+      "name": "end_245_20_30_0",
+      "kind": "road",
+      "x": 245,
+      "v": 20,
+      "duration": 30,
+      "start": 0
+    },
+    {
+      "name": "end_245_20_30_10",
+      "kind": "road",
+      "x": 245,
+      "v": 20,
+      "duration": 30,
+      "start": 10
+    },
+    {
+      "name": "end_245_20_36_0",
+      "kind": "road",
+      "x": 245,
+      "v": 20,
+      "duration": 36,
+      "start": 0
+    },
+    {
+      "name": "end_245_20_36_10",
+      "kind": "road",
+      "x": 245,
+      "v": 20,
+      "duration": 36,
+      "start": 10
+    },
+    {
+      "name": "history_551058",
+      "seed": 551058
+    },
+    {
+      "name": "history_551455",
+      "seed": 551455
+    },
+    {
+      "name": "history_551769",
+      "seed": 551769
+    },
+    {
+      "name": "history_551987",
+      "seed": 551987
+    },
+    {
+      "name": "history_552377",
+      "seed": 552377
+    },
+    {
+      "name": "history_552455",
+      "seed": 552455
+    },
+    {
+      "name": "exit_563011",
+      "seed": 563011
+    },
+    {
+      "name": "exit_563057",
+      "seed": 563057
+    },
+    {
+      "name": "exit_563058",
+      "seed": 563058
+    },
+    {
+      "name": "exit_563061",
+      "seed": 563061
+    },
+    {
+      "name": "exit_563098",
+      "seed": 563098
+    },
+    {
+      "name": "exit_563131",
+      "seed": 563131
+    },
+    {
+      "name": "exit_563135",
+      "seed": 563135
+    },
+    {
+      "name": "exit_563137",
+      "seed": 563137
+    },
+    {
+      "name": "exit_563141",
+      "seed": 563141
+    },
+    {
+      "name": "exit_563155",
+      "seed": 563155
+    },
+    {
+      "name": "exit_563161",
+      "seed": 563161
+    },
+    {
+      "name": "exit_563176",
+      "seed": 563176
+    },
+    {
+      "name": "exit_563198",
+      "seed": 563198
+    },
+    {
+      "name": "exit_563201",
+      "seed": 563201
+    },
+    {
+      "name": "exit_563220",
+      "seed": 563220
+    },
+    {
+      "name": "exit_563226",
+      "seed": 563226
+    },
+    {
+      "name": "exit_563228",
+      "seed": 563228
+    },
+    {
+      "name": "exit_563232",
+      "seed": 563232
+    },
+    {
+      "name": "exit_563235",
+      "seed": 563235
+    },
+    {
+      "name": "exit_563253",
+      "seed": 563253
+    },
+    {
+      "name": "dev_610000",
+      "seed": 610000
+    },
+    {
+      "name": "dev_610001",
+      "seed": 610001
+    },
+    {
+      "name": "dev_610002",
+      "seed": 610002
+    },
+    {
+      "name": "dev_610003",
+      "seed": 610003
+    },
+    {
+      "name": "dev_610004",
+      "seed": 610004
+    },
+    {
+      "name": "dev_610005",
+      "seed": 610005
+    },
+    {
+      "name": "dev_610006",
+      "seed": 610006
+    },
+    {
+      "name": "dev_610007",
+      "seed": 610007
+    },
+    {
+      "name": "dev_610008",
+      "seed": 610008
+    },
+    {
+      "name": "dev_610009",
+      "seed": 610009
+    },
+    {
+      "name": "dev_610010",
+      "seed": 610010
+    },
+    {
+      "name": "dev_610011",
+      "seed": 610011
+    },
+    {
+      "name": "dev_610012",
+      "seed": 610012
+    },
+    {
+      "name": "dev_610013",
+      "seed": 610013
+    },
+    {
+      "name": "dev_610014",
+      "seed": 610014
+    },
+    {
+      "name": "dev_610015",
+      "seed": 610015
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "identical_cases": 91,
+  "same_files": [
+    "vehicles.csv",
+    "tracking.json",
+    "config.json",
+    "digests.json"
+  ],
+  "rerun_timing": {
+    "n": 5403,
+    "mean_ms": 3.485331519543592,
+    "p95_ms": 8.721240000159012,
+    "maximum_ms": 21.05219999793917,
+    "over200": 0,
+    "rate": 0.0
+  },
+  "counts": {
+    "cycles": 5403,
+    "receipts": 11206,
+    "stop_events": 29,
+    "limited_moving": 842,
+    "hold_limited": 2411,
+    "physics_steps": 10806,
+    "continue_without_return": 486
+  },
+  "max_errors_sva": [
+    5.684341886080802e-14,
+    3.552713678800501e-15,
+    0.0
+  ]
+}

@@ -1,0 +1,87 @@
+stage4/handoff42
+test_bayes_isolation_and_rewrite (test_contract.TestHandoff.test_bayes_isolation_and_rewrite) ... ok
+test_followup (test_contract.TestHandoff.test_followup) ... ok
+test_frame_and_identity (test_contract.TestHandoff.test_frame_and_identity) ... ok
+test_hashes (test_contract.TestHandoff.test_hashes) ... ok
+test_late_and_stale (test_contract.TestHandoff.test_late_and_stale) ... ok
+test_no_lookahead (test_contract.TestHandoff.test_no_lookahead) ... ok
+test_no_update (test_contract.TestHandoff.test_no_update) ... ok
+test_normalization_and_mask (test_contract.TestHandoff.test_normalization_and_mask) ... ok
+test_posterior_to_order_only (test_contract.TestHandoff.test_posterior_to_order_only) ... ok
+test_proxy_never_executed (test_contract.TestHandoff.test_proxy_never_executed) ... ok
+test_ranking (test_contract.TestHandoff.test_ranking) ... ok
+test_schema_and_determinism (test_contract.TestHandoff.test_schema_and_determinism) ... ok
+test_unchecked_paths (test_contract.TestHandoff.test_unchecked_paths) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.157s
+
+OK
+stage5
+test_boundary (test_stage5.Interaction.test_boundary) ... ok
+test_censor (test_stage5.Interaction.test_censor) ... ok
+test_forced_and_failure (test_stage5.Interaction.test_forced_and_failure) ... ok
+test_frozen (test_stage5.Interaction.test_frozen) ... ok
+test_probability_and_no_future (test_stage5.Interaction.test_probability_and_no_future) ... ok
+test_reproduce_examples (test_stage5.Interaction.test_reproduce_examples) ... ok
+test_threshold (test_stage5.Interaction.test_threshold) ... ok
+test_clock_and_one_frame (test_stage5.Windows.test_clock_and_one_frame) ... ok
+test_expand (test_stage5.Windows.test_expand) ... ok
+test_ramp_blockage (test_stage5.Windows.test_ramp_blockage) ... ok
+test_stop (test_stage5.Windows.test_stop) ... ok
+test_witnesses (test_stage5.Windows.test_witnesses) ... ok
+test_wrong_order_and_zero (test_stage5.Windows.test_wrong_order_and_zero) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.416s
+
+OK
+stage5/rev51
+test_background_regression (test_rev51.Checks.test_background_regression) ... ok
+test_base (test_rev51.Checks.test_base) ... ok
+test_guard (test_rev51.Checks.test_guard) ... ok
+test_loss_and_timeout (test_rev51.Checks.test_loss_and_timeout) ... ok
+test_near_tie (test_rev51.Checks.test_near_tie) ... ok
+test_real_change_in_commands (test_rev51.Checks.test_real_change_in_commands) ... ok
+test_same_pair_and_exit (test_rev51.Checks.test_same_pair_and_exit) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 1.213s
+
+OK
+stage5/rev52
+test_boundaries (test_rev52.Transfer.test_boundaries) ... ok
+test_clock (test_rev52.Transfer.test_clock) ... ok
+test_failures (test_rev52.Transfer.test_failures) ... ok
+test_future_and_receipts (test_rev52.Transfer.test_future_and_receipts) ... ok
+test_history (test_rev52.Transfer.test_history) ... ok
+test_integrity (test_rev52.Transfer.test_integrity) ... ok
+test_jerk (test_rev52.Transfer.test_jerk) ... ok
+test_queue (test_rev52.Transfer.test_queue) ... ok
+test_reject_missing_and_duplicate (test_rev52.Transfer.test_reject_missing_and_duplicate) ... ok
+test_transfer (test_rev52.Transfer.test_transfer) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.330s
+
+OK
+stage6
+test_dual_and_withdraw (test_stage6.ClosedLoop.test_dual_and_withdraw) ... ok
+test_faults (test_stage6.ClosedLoop.test_faults) ... ok
+test_future_pair (test_stage6.ClosedLoop.test_future_pair) ... ok
+test_horizon_costs (test_stage6.ClosedLoop.test_horizon_costs) ... ok
+test_input_gate (test_stage6.ClosedLoop.test_input_gate) ... ok
+test_minimum_risk_is_failure (test_stage6.ClosedLoop.test_minimum_risk_is_failure) ... ok
+test_ownership (test_stage6.ClosedLoop.test_ownership) ... ok
+test_reconstructed_order (test_stage6.ClosedLoop.test_reconstructed_order) ... ok
+test_clip_and_receipt (test_stage6.Model.test_clip_and_receipt) ... ok
+test_constant_speed_and_task_example (test_stage6.Model.test_constant_speed_and_task_example) ... ok
+test_interstep_and_impact (test_stage6.Model.test_interstep_and_impact) ... ok
+test_six_conditions (test_stage6.Model.test_six_conditions) ... ok
+test_stop_hold_and_restart (test_stage6.Model.test_stop_hold_and_restart) ... ok
+test_zero_crossing_before_step_end (test_stage6.Model.test_zero_crossing_before_step_end) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 3.325s
+
+OK

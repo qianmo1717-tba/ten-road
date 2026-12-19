@@ -1,0 +1,1340 @@
+[
+  {
+    "name": "sample",
+    "start": 20,
+    "end": 122,
+    "cycles": 51,
+    "reference": {
+      "pair": [
+        2,
+        0
+      ],
+      "end": 36,
+      "speed": 20.103469673506805,
+      "earliest": 20,
+      "initial_pair": [
+        2,
+        0
+      ],
+      "actual_at_launch_request": [
+        2,
+        0
+      ]
+    },
+    "ledger": {
+      "1": {
+        "entered": 20,
+        "grant": 20,
+        "launches": [
+          [
+            20,
+            2,
+            0
+          ]
+        ],
+        "complete": 50,
+        "line": 122,
+        "stopped_steps": 0,
+        "dual_steps": 9,
+        "first_dual": 31,
+        "last_dual": 39,
+        "status": "crossed",
+        "follow_incomplete": false,
+        "end_s": 270.9472551744737,
+        "end_v": 18.618337686190486,
+        "waiting_s": 3.0
+      }
+    },
+    "changes": [
+      [
+        20,
+        1,
+        2,
+        0
+      ]
+    ],
+    "violation_steps": {},
+    "events": {},
+    "min_lower": 14.08217946789937,
+    "replay_error": 5.684341886080802e-14,
+    "main": {
+      "0": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "2": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "3": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "4": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "5": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      }
+    },
+    "exceptions": [],
+    "failure": null
+  },
+  {
+    "name": "delayed",
+    "start": 20,
+    "end": 120,
+    "cycles": 50,
+    "reference": {
+      "pair": [
+        2,
+        0
+      ],
+      "end": 34,
+      "speed": 23.669235356662643,
+      "earliest": 30,
+      "initial_pair": [
+        2,
+        0
+      ],
+      "actual_at_launch_request": [
+        2,
+        0
+      ]
+    },
+    "ledger": {
+      "1": {
+        "entered": 20,
+        "grant": 20,
+        "launches": [
+          [
+            30,
+            2,
+            0
+          ]
+        ],
+        "complete": 60,
+        "line": 105,
+        "stopped_steps": 0,
+        "dual_steps": 9,
+        "first_dual": 41,
+        "last_dual": 49,
+        "status": "crossed",
+        "follow_incomplete": false,
+        "end_s": 304.4846744083095,
+        "end_v": 22.265215367192525,
+        "waiting_s": 4.0
+      }
+    },
+    "changes": [
+      [
+        20,
+        1,
+        2,
+        0
+      ]
+    ],
+    "violation_steps": {},
+    "events": {},
+    "min_lower": 11.131378150039344,
+    "replay_error": 5.684341886080802e-14,
+    "main": {
+      "0": {
+        "displacement_loss": 2.299999999999841,
+        "brake_steps": 2,
+        "first_brake": 61
+      },
+      "2": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "3": {
+        "displacement_loss": 1.6699999999997317,
+        "brake_steps": 9,
+        "first_brake": 94
+      },
+      "4": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "5": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      }
+    },
+    "exceptions": [],
+    "failure": null
+  },
+  {
+    "name": "cut",
+    "start": 20,
+    "end": 220,
+    "cycles": 100,
+    "reference": {
+      "pair": [
+        2,
+        0
+      ],
+      "end": 36,
+      "speed": 20.103469673506805,
+      "earliest": 20,
+      "initial_pair": [
+        2,
+        0
+      ],
+      "actual_at_launch_request": [
+        2,
+        0
+      ]
+    },
+    "ledger": {
+      "1": {
+        "entered": 20,
+        "grant": 20,
+        "launches": [
+          [
+            20,
+            2,
+            0
+          ]
+        ],
+        "complete": null,
+        "line": null,
+        "stopped_steps": 49,
+        "dual_steps": 0,
+        "first_dual": null,
+        "last_dual": null,
+        "status": "unmerged",
+        "follow_incomplete": false,
+        "end_s": 264.9783394755052,
+        "end_v": 0.0,
+        "waiting_s": 20.0
+      }
+    },
+    "changes": [
+      [
+        20,
+        1,
+        2,
+        0
+      ],
+      [
+        34,
+        1,
+        8,
+        0
+      ],
+      [
+        86,
+        1,
+        0,
+        3
+      ],
+      [
+        153,
+        1,
+        3,
+        null
+      ]
+    ],
+    "violation_steps": {},
+    "events": {},
+    "min_lower": 8.278072197872282,
+    "replay_error": 5.684341886080802e-14,
+    "main": {
+      "0": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "2": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "3": {
+        "displacement_loss": 0.0,
+        "brake_steps": 7,
+        "first_brake": 145
+      },
+      "4": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "5": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "8": {
+        "displacement_loss": 0.0,
+        "brake_steps": 6,
+        "first_brake": 141
+      }
+    },
+    "exceptions": [],
+    "failure": null
+  },
+  {
+    "name": "late_cut",
+    "start": 20,
+    "end": 38,
+    "cycles": 9,
+    "reference": {
+      "pair": [
+        2,
+        0
+      ],
+      "end": 36,
+      "speed": 20.103469673506805,
+      "earliest": 20,
+      "initial_pair": [
+        2,
+        0
+      ],
+      "actual_at_launch_request": [
+        2,
+        0
+      ]
+    },
+    "ledger": {
+      "1": {
+        "entered": 20,
+        "grant": 20,
+        "launches": [
+          [
+            20,
+            2,
+            0
+          ]
+        ],
+        "complete": null,
+        "line": null,
+        "stopped_steps": 0,
+        "dual_steps": 8,
+        "first_dual": 31,
+        "last_dual": 38,
+        "status": "unmerged",
+        "follow_incomplete": true,
+        "end_s": 111.59587882494826,
+        "end_v": 19.800559491290358,
+        "waiting_s": 1.8
+      }
+    },
+    "changes": [
+      [
+        20,
+        1,
+        2,
+        0
+      ]
+    ],
+    "violation_steps": {},
+    "events": {},
+    "min_lower": 17.713963519330637,
+    "replay_error": 1.4210854715202004e-14,
+    "main": {
+      "0": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "2": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "3": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "4": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "5": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "8": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      }
+    },
+    "exceptions": [
+      {
+        "n": 36,
+        "reason": "continue_rejected",
+        "ms": 2.0158000006631482,
+        "action": "minimum_risk",
+        "requested": {
+          "1": -4.0
+        },
+        "applied": [
+          {
+            "1": [
+              -4.0,
+              0.1,
+              false
+            ]
+          },
+          {
+            "1": [
+              -4.0,
+              0.1,
+              false
+            ]
+          }
+        ],
+        "verified": false,
+        "violations": [
+          [],
+          []
+        ],
+        "attempts": [
+          [
+            "return_stop",
+            "lateral_limits"
+          ],
+          [
+            "return_coast",
+            "lateral_limits"
+          ],
+          [
+            "continue0",
+            "order"
+          ],
+          [
+            "continue1",
+            "order"
+          ],
+          [
+            "continue2",
+            "order"
+          ]
+        ]
+      }
+    ],
+    "failure": "minimum_risk"
+  },
+  {
+    "name": "timeout",
+    "start": 20,
+    "end": 122,
+    "cycles": 51,
+    "reference": {
+      "pair": [
+        2,
+        0
+      ],
+      "end": 36,
+      "speed": 20.103469673506805,
+      "earliest": 20,
+      "initial_pair": [
+        2,
+        0
+      ],
+      "actual_at_launch_request": [
+        2,
+        0
+      ]
+    },
+    "ledger": {
+      "1": {
+        "entered": 20,
+        "grant": 20,
+        "launches": [
+          [
+            22,
+            2,
+            0
+          ]
+        ],
+        "complete": 52,
+        "line": 122,
+        "stopped_steps": 0,
+        "dual_steps": 9,
+        "first_dual": 33,
+        "last_dual": 41,
+        "status": "crossed",
+        "follow_incomplete": false,
+        "end_s": 270.90872253180663,
+        "end_v": 18.633671869685433,
+        "waiting_s": 3.2
+      }
+    },
+    "changes": [
+      [
+        20,
+        1,
+        2,
+        0
+      ]
+    ],
+    "violation_steps": {},
+    "events": {},
+    "min_lower": 14.08217946789937,
+    "replay_error": 2.842170943040401e-14,
+    "main": {
+      "0": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "2": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "3": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "4": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "5": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      }
+    },
+    "exceptions": [
+      {
+        "n": 20,
+        "reason": "timeout",
+        "ms": 2.696499999728985,
+        "action": "stop",
+        "requested": {
+          "1": -4.0
+        },
+        "applied": [
+          {
+            "1": [
+              -4.0,
+              0.1,
+              false
+            ]
+          },
+          {
+            "1": [
+              -4.0,
+              0.1,
+              false
+            ]
+          }
+        ],
+        "verified": true,
+        "violations": [
+          [],
+          []
+        ],
+        "attempts": [
+          [
+            "stop",
+            "ok"
+          ]
+        ]
+      },
+      {
+        "n": 26,
+        "reason": "timeout",
+        "ms": 1.9358999998075888,
+        "action": "old_rechecked",
+        "requested": {
+          "1": 3.832500000000001
+        },
+        "applied": [
+          {
+            "1": [
+              3.832500000000001,
+              0.1,
+              false
+            ]
+          },
+          {
+            "1": [
+              3.832500000000001,
+              0.1,
+              false
+            ]
+          }
+        ],
+        "verified": true,
+        "violations": [
+          [],
+          []
+        ],
+        "attempts": [
+          [
+            "old_rechecked",
+            "ok"
+          ]
+        ]
+      }
+    ],
+    "failure": null
+  },
+  {
+    "name": "cut_timeout",
+    "start": 20,
+    "end": 220,
+    "cycles": 100,
+    "reference": {
+      "pair": [
+        2,
+        0
+      ],
+      "end": 36,
+      "speed": 20.103469673506805,
+      "earliest": 20,
+      "initial_pair": [
+        2,
+        0
+      ],
+      "actual_at_launch_request": [
+        2,
+        0
+      ]
+    },
+    "ledger": {
+      "1": {
+        "entered": 20,
+        "grant": 20,
+        "launches": [
+          [
+            20,
+            2,
+            0
+          ]
+        ],
+        "complete": null,
+        "line": null,
+        "stopped_steps": 49,
+        "dual_steps": 0,
+        "first_dual": null,
+        "last_dual": null,
+        "status": "unmerged",
+        "follow_incomplete": false,
+        "end_s": 264.9783394755052,
+        "end_v": 0.0,
+        "waiting_s": 20.0
+      }
+    },
+    "changes": [
+      [
+        20,
+        1,
+        2,
+        0
+      ],
+      [
+        34,
+        1,
+        8,
+        0
+      ],
+      [
+        86,
+        1,
+        0,
+        3
+      ],
+      [
+        153,
+        1,
+        3,
+        null
+      ]
+    ],
+    "violation_steps": {},
+    "events": {},
+    "min_lower": 8.278072197872282,
+    "replay_error": 5.684341886080802e-14,
+    "main": {
+      "0": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "2": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "3": {
+        "displacement_loss": 0.0,
+        "brake_steps": 7,
+        "first_brake": 145
+      },
+      "4": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "5": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "8": {
+        "displacement_loss": 0.0,
+        "brake_steps": 6,
+        "first_brake": 141
+      }
+    },
+    "exceptions": [
+      {
+        "n": 24,
+        "reason": "timeout",
+        "ms": 3.0782000030740164,
+        "action": "return_stop",
+        "requested": {
+          "1": -4.0
+        },
+        "applied": [
+          {
+            "1": [
+              -4.0,
+              0.1,
+              false
+            ]
+          },
+          {
+            "1": [
+              -4.0,
+              0.1,
+              false
+            ]
+          }
+        ],
+        "verified": true,
+        "violations": [
+          [],
+          []
+        ],
+        "attempts": [
+          [
+            "old_rechecked",
+            "order"
+          ],
+          [
+            "return_stop",
+            "ok"
+          ]
+        ]
+      }
+    ],
+    "failure": null
+  },
+  {
+    "name": "solver_failure",
+    "start": 20,
+    "end": 122,
+    "cycles": 51,
+    "reference": {
+      "pair": [
+        2,
+        0
+      ],
+      "end": 36,
+      "speed": 20.103469673506805,
+      "earliest": 20,
+      "initial_pair": [
+        2,
+        0
+      ],
+      "actual_at_launch_request": [
+        2,
+        0
+      ]
+    },
+    "ledger": {
+      "1": {
+        "entered": 20,
+        "grant": 20,
+        "launches": [
+          [
+            22,
+            2,
+            0
+          ]
+        ],
+        "complete": 52,
+        "line": 122,
+        "stopped_steps": 0,
+        "dual_steps": 9,
+        "first_dual": 33,
+        "last_dual": 41,
+        "status": "crossed",
+        "follow_incomplete": false,
+        "end_s": 270.90872253180663,
+        "end_v": 18.633671869685433,
+        "waiting_s": 3.2
+      }
+    },
+    "changes": [
+      [
+        20,
+        1,
+        2,
+        0
+      ]
+    ],
+    "violation_steps": {},
+    "events": {},
+    "min_lower": 14.08217946789937,
+    "replay_error": 2.842170943040401e-14,
+    "main": {
+      "0": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "2": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "3": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "4": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "5": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      }
+    },
+    "exceptions": [
+      {
+        "n": 20,
+        "reason": "solver_error",
+        "ms": 1.72289999682107,
+        "action": "stop",
+        "requested": {
+          "1": -4.0
+        },
+        "applied": [
+          {
+            "1": [
+              -4.0,
+              0.1,
+              false
+            ]
+          },
+          {
+            "1": [
+              -4.0,
+              0.1,
+              false
+            ]
+          }
+        ],
+        "verified": true,
+        "violations": [
+          [],
+          []
+        ],
+        "attempts": [
+          [
+            "stop",
+            "ok"
+          ]
+        ]
+      }
+    ],
+    "failure": null
+  },
+  {
+    "name": "R0009",
+    "start": 0,
+    "end": 148,
+    "cycles": 74,
+    "reference": null,
+    "ledger": {
+      "1": {
+        "entered": 0,
+        "grant": 0,
+        "launches": [
+          [
+            44,
+            0,
+            3
+          ]
+        ],
+        "complete": 74,
+        "line": 148,
+        "stopped_steps": 0,
+        "dual_steps": 9,
+        "first_dual": 55,
+        "last_dual": 63,
+        "status": "crossed",
+        "follow_incomplete": false,
+        "end_s": 270.50000000000074,
+        "end_v": 18.0,
+        "waiting_s": 7.4
+      }
+    },
+    "changes": [
+      [
+        0,
+        1,
+        2,
+        0
+      ],
+      [
+        11,
+        1,
+        0,
+        3
+      ]
+    ],
+    "violation_steps": {},
+    "events": {},
+    "min_lower": 14.090000000000222,
+    "replay_error": 0.0,
+    "main": {
+      "0": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "2": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "3": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      }
+    },
+    "exceptions": [],
+    "failure": null
+  },
+  {
+    "name": "queue_0",
+    "start": 0,
+    "end": 200,
+    "cycles": 100,
+    "reference": null,
+    "ledger": {
+      "1": {
+        "entered": 0,
+        "grant": 0,
+        "launches": [
+          [
+            0,
+            2,
+            0
+          ]
+        ],
+        "complete": 30,
+        "line": 88,
+        "stopped_steps": 0,
+        "dual_steps": 9,
+        "first_dual": 11,
+        "last_dual": 19,
+        "status": "crossed",
+        "follow_incomplete": false,
+        "end_s": 495.0,
+        "end_v": 20.0,
+        "waiting_s": 3.0
+      },
+      "7": {
+        "entered": 0,
+        "grant": 30,
+        "launches": [
+          [
+            30,
+            0,
+            3
+          ]
+        ],
+        "complete": 60,
+        "line": 186,
+        "stopped_steps": 0,
+        "dual_steps": 9,
+        "first_dual": 41,
+        "last_dual": 49,
+        "status": "crossed",
+        "follow_incomplete": false,
+        "end_s": 290.87757047344354,
+        "end_v": 13.999999996204009,
+        "waiting_s": 6.0
+      }
+    },
+    "changes": [
+      [
+        0,
+        1,
+        2,
+        0
+      ],
+      [
+        0,
+        7,
+        0,
+        3
+      ]
+    ],
+    "violation_steps": {},
+    "events": {},
+    "min_lower": 24.99,
+    "replay_error": 5.684341886080802e-14,
+    "main": {
+      "0": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "2": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "3": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      }
+    },
+    "exceptions": [],
+    "failure": null
+  },
+  {
+    "name": "queue_1",
+    "start": 0,
+    "end": 200,
+    "cycles": 100,
+    "reference": null,
+    "ledger": {
+      "1": {
+        "entered": 0,
+        "grant": 0,
+        "launches": [
+          [
+            0,
+            2,
+            0
+          ]
+        ],
+        "complete": 30,
+        "line": 88,
+        "stopped_steps": 0,
+        "dual_steps": 9,
+        "first_dual": 11,
+        "last_dual": 19,
+        "status": "crossed",
+        "follow_incomplete": false,
+        "end_s": 495.0,
+        "end_v": 20.0,
+        "waiting_s": 3.0
+      },
+      "7": {
+        "entered": 0,
+        "grant": 30,
+        "launches": [
+          [
+            30,
+            0,
+            3
+          ]
+        ],
+        "complete": 60,
+        "line": 175,
+        "stopped_steps": 0,
+        "dual_steps": 9,
+        "first_dual": 41,
+        "last_dual": 49,
+        "status": "crossed",
+        "follow_incomplete": false,
+        "end_s": 306.3628349006745,
+        "end_v": 13.999999989700191,
+        "waiting_s": 6.0
+      }
+    },
+    "changes": [
+      [
+        0,
+        1,
+        2,
+        0
+      ],
+      [
+        0,
+        7,
+        0,
+        3
+      ]
+    ],
+    "violation_steps": {},
+    "events": {},
+    "min_lower": 24.99,
+    "replay_error": 5.684341886080802e-14,
+    "main": {
+      "0": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "2": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "3": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      }
+    },
+    "exceptions": [],
+    "failure": null
+  },
+  {
+    "name": "queue_pending",
+    "start": 0,
+    "end": 40,
+    "cycles": 20,
+    "reference": null,
+    "ledger": {
+      "1": {
+        "entered": 0,
+        "grant": 0,
+        "launches": [
+          [
+            0,
+            2,
+            0
+          ]
+        ],
+        "complete": 30,
+        "line": null,
+        "stopped_steps": 0,
+        "dual_steps": 9,
+        "first_dual": 11,
+        "last_dual": 19,
+        "status": "merged_not_crossed",
+        "follow_incomplete": false,
+        "end_s": 175.0,
+        "end_v": 20.0,
+        "waiting_s": 3.0
+      },
+      "7": {
+        "entered": null,
+        "status": "outside",
+        "scheduled": 0,
+        "gate": "closed_fixture",
+        "outside_wait_s": 4.0
+      }
+    },
+    "changes": [
+      [
+        0,
+        1,
+        2,
+        0
+      ]
+    ],
+    "violation_steps": {},
+    "events": {},
+    "min_lower": 24.99,
+    "replay_error": 0.0,
+    "main": {
+      "0": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "2": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "3": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      }
+    },
+    "exceptions": [],
+    "failure": null
+  },
+  {
+    "name": "blocked",
+    "start": 0,
+    "end": 200,
+    "cycles": 100,
+    "reference": null,
+    "ledger": {
+      "1": {
+        "entered": 0,
+        "grant": 0,
+        "launches": [],
+        "complete": null,
+        "line": null,
+        "stopped_steps": 71,
+        "dual_steps": 0,
+        "first_dual": null,
+        "last_dual": null,
+        "status": "unmerged",
+        "follow_incomplete": false,
+        "end_s": 264.99077457771386,
+        "end_v": 0.0,
+        "waiting_s": 20.0
+      }
+    },
+    "changes": [
+      [
+        0,
+        1,
+        0,
+        3
+      ],
+      [
+        118,
+        1,
+        3,
+        null
+      ]
+    ],
+    "violation_steps": {},
+    "events": {},
+    "min_lower": 15.99,
+    "replay_error": 5.684341886080802e-14,
+    "main": {
+      "0": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "2": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "3": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      }
+    },
+    "exceptions": [],
+    "failure": null
+  },
+  {
+    "name": "no_exit",
+    "start": 0,
+    "end": 2,
+    "cycles": 1,
+    "reference": null,
+    "ledger": {
+      "1": {
+        "entered": 0,
+        "grant": 0,
+        "launches": [],
+        "complete": null,
+        "line": null,
+        "stopped_steps": 0,
+        "dual_steps": 0,
+        "first_dual": null,
+        "last_dual": null,
+        "status": "unmerged",
+        "follow_incomplete": true,
+        "end_s": 255.99466666666666,
+        "end_v": 19.92,
+        "waiting_s": 0.2
+      }
+    },
+    "changes": [
+      [
+        0,
+        1,
+        2,
+        0
+      ]
+    ],
+    "violation_steps": {},
+    "events": {},
+    "min_lower": 74.99,
+    "replay_error": 0.0,
+    "main": {
+      "0": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      },
+      "2": {
+        "displacement_loss": 0.0,
+        "brake_steps": 0,
+        "first_brake": null
+      }
+    },
+    "exceptions": [
+      {
+        "n": 0,
+        "reason": "timeout",
+        "ms": 0.0962999984039925,
+        "action": "minimum_risk",
+        "requested": {
+          "1": -4.0
+        },
+        "applied": [
+          {
+            "1": [
+              -4.0,
+              0.1,
+              false
+            ]
+          },
+          {
+            "1": [
+              -4.0,
+              0.1,
+              false
+            ]
+          }
+        ],
+        "verified": false,
+        "violations": [
+          [],
+          []
+        ],
+        "attempts": [
+          [
+            "stop",
+            "road"
+          ]
+        ]
+      }
+    ],
+    "failure": "minimum_risk"
+  }
+]

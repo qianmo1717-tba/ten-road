@@ -1,0 +1,99 @@
+{
+  "cases": 91,
+  "vehicles": {
+    "crossed": 53,
+    "unmerged": 39,
+    "merged_not_crossed": 1,
+    "outside": 1
+  },
+  "groups": {
+    "other": {
+      "cases": 10,
+      "failed": 2,
+      "crossed": 5,
+      "cut": 3,
+      "no_verified_gap": 1,
+      "budget_or_solver": 1
+    },
+    "queue": {
+      "cases": 3,
+      "failed": 0,
+      "crossed": 2,
+      "merged_not_crossed": 1
+    },
+    "end": {
+      "cases": 36,
+      "failed": 12,
+      "dynamics": 8,
+      "crossed": 12,
+      "road": 16
+    },
+    "history": {
+      "cases": 6,
+      "failed": 0,
+      "no_verified_gap": 4,
+      "crossed": 2
+    },
+    "exit": {
+      "cases": 20,
+      "failed": 0,
+      "crossed": 20
+    },
+    "dev": {
+      "cases": 16,
+      "failed": 0,
+      "no_verified_gap": 6,
+      "crossed": 10
+    }
+  },
+  "actions": {
+    "launch0": 39,
+    "continue0": 511,
+    "follow": 1824,
+    "defer": 712,
+    "launch2": 5,
+    "continue2": 105,
+    "continue1": 166,
+    "return_stop": 2,
+    "stop": 1817,
+    "defer_short": 194,
+    "minimum_risk": 14,
+    "old_rechecked": 1,
+    "launch1": 13
+  },
+  "max_error": 5.684341886080802e-14,
+  "violations": {},
+  "events": {},
+  "timing": {
+    "n": 5403,
+    "mean_ms": 3.5929937627160884,
+    "p95_ms": 8.743949999552562,
+    "maximum_ms": 87.11299999777111,
+    "over200": 0,
+    "rate": 0.0
+  },
+  "noninjected": {
+    "n": 5398,
+    "mean_ms": 3.59455640977347,
+    "p95_ms": 8.74616499968397,
+    "maximum_ms": 87.11299999777111,
+    "over200": 0,
+    "rate": 0.0
+  },
+  "failed": [
+    "late_cut",
+    "no_exit",
+    "end_205_20_24_0",
+    "end_205_20_24_10",
+    "end_205_20_30_0",
+    "end_205_20_30_10",
+    "end_205_20_36_0",
+    "end_205_20_36_10",
+    "end_245_20_24_0",
+    "end_245_20_24_10",
+    "end_245_20_30_0",
+    "end_245_20_30_10",
+    "end_245_20_36_0",
+    "end_245_20_36_10"
+  ]
+}
