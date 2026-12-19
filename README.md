@@ -1,5 +1,11 @@
 # 十车道高速公路合流研究
 
+## 第七阶段 · 完整实验体系与开发验收
+
+[7.0 研究报告](stage7/README.md) · [实验登记](stage7/protocol.md) · [对照和复算](stage7/reproduce.md) · [逐种子差值](stage7/results/pairs.csv) · [延长清空](stage7/results/clear_pairs.csv)
+
+局部主动接近比被动多完成 47/256 次，冻结偏好更新未改变动作。持续到车开发扫描仍有安全违规，未启动独立联合确认。
+
 ## 第六阶段 · 轨迹规划与闭环控制
 
 [6.2 同权限开发对照与风险复核](stage6/rev62/README.md) · [第七阶段实验准备表](stage6/rev62/handoff.md) · [配对差值](stage6/rev62/results/pairs.csv) · [反例回放](stage6/rev62/results/minimum_risk.json)

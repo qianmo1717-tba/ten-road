@@ -11,3 +11,5 @@ stage4/*.docx binary
 stage4/results/*.png binary
 stage5/** -text
 stage6/** -text
+stage7/** -text
+stage7/results/*.zip binary

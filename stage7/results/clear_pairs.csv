@@ -1,0 +1,4 @@
+pair,comparison,left,right,reason,first_request,D_flow,D_M,D_R,D_delay,safety
+scan7500_61102,followup,NO_PRE62,DET0,,,0,0,0,0.0,failed
+scan8500_61101,followup,NO_PRE62,DET0,,960,-156,-26,0,2.816865882,failed
+scan8500_61102,followup,NO_PRE62,DET0,,514,-6,-6,5,0.143310588,failed

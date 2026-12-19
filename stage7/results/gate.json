@@ -1,0 +1,69 @@
+{
+  "formal_pairs": 0,
+  "formal_aliases_verified": false,
+  "development_seeds": [
+    61101,
+    61102
+  ],
+  "formal_safety": "not_evaluated",
+  "development_safety": "failed",
+  "candidates": [
+    7500,
+    8500
+  ],
+  "invalid_pairs": [
+    {
+      "pair": "scan7500_61102",
+      "comparison": "supplement",
+      "left": "NO_PRE62",
+      "right": "DET0",
+      "reason": "incomplete",
+      "first_request": null,
+      "D_flow": null,
+      "D_M": null,
+      "D_R": null,
+      "D_delay": null,
+      "safety": "failed"
+    },
+    {
+      "pair": "scan8500_61101",
+      "comparison": "supplement",
+      "left": "NO_PRE62",
+      "right": "DET0",
+      "reason": "incomplete",
+      "first_request": 960,
+      "D_flow": null,
+      "D_M": null,
+      "D_R": null,
+      "D_delay": null,
+      "safety": "failed"
+    },
+    {
+      "pair": "scan8500_61102",
+      "comparison": "supplement",
+      "left": "NO_PRE62",
+      "right": "DET0",
+      "reason": "incomplete",
+      "first_request": 514,
+      "D_flow": null,
+      "D_M": null,
+      "D_R": null,
+      "D_delay": null,
+      "safety": "failed"
+    }
+  ],
+  "admission": {
+    "status": "blocked",
+    "reasons": [
+      "development_safety",
+      "aliases",
+      "no_confirmatory_seeds"
+    ],
+    "intervals": "data_insufficient"
+  },
+  "confirmed": {
+    "total_flow": null,
+    "main_count": null,
+    "main_delay": null
+  }
+}

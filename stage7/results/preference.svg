@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="475" viewBox="0 0 880 475">
+<rect width="100%" height="100%" fill="#fafaf7"/><g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<text x="35" y="42" text-anchor="start" font-size="24" fill="#26354a">让行概率随偏好角的变化取决于可行条件</text>
+<text x="35" y="73" text-anchor="start" font-size="15" fill="#26354a">固定状态与动作 · 横轴为模型偏好角（度），纵轴为纵向让行预测概率</text>
+<text x="85" y="380.0" text-anchor="end" font-size="14" fill="#26354a">0</text>
+<path d="M96 375.0 H835" stroke="#dadedf"/>
+<text x="85" y="318.5" text-anchor="end" font-size="14" fill="#26354a">0.25</text>
+<path d="M96 313.5 H835" stroke="#dadedf"/>
+<text x="85" y="257.0" text-anchor="end" font-size="14" fill="#26354a">0.5</text>
+<path d="M96 252.0 H835" stroke="#dadedf"/>
+<text x="85" y="195.5" text-anchor="end" font-size="14" fill="#26354a">0.75</text>
+<path d="M96 190.5 H835" stroke="#dadedf"/>
+<text x="85" y="134.0" text-anchor="end" font-size="14" fill="#26354a">1</text>
+<path d="M96 129.0 H835" stroke="#dadedf"/>
+<text x="100" y="110" text-anchor="start" font-size="15" fill="#116b69">对方代价 × 0.5</text>
+<text x="102.0" y="401" text-anchor="middle" font-size="14" fill="#26354a">0</text>
+<circle cx="102.0" cy="228.55" r="4" fill="#116b69"/>
+<text x="162.0" y="401" text-anchor="middle" font-size="14" fill="#26354a">5</text>
+<text x="222.0" y="401" text-anchor="middle" font-size="14" fill="#26354a">10</text>
+<circle cx="222.0" cy="217.71" r="4" fill="#116b69"/>
+<text x="282.0" y="401" text-anchor="middle" font-size="14" fill="#26354a">15</text>
+<text x="342.0" y="401" text-anchor="middle" font-size="14" fill="#26354a">20</text>
+<circle cx="342.0" cy="206.36" r="4" fill="#116b69"/>
+<text x="402.0" y="401" text-anchor="middle" font-size="14" fill="#26354a">25</text>
+<text x="462.0" y="401" text-anchor="middle" font-size="14" fill="#26354a">30</text>
+<circle cx="462.0" cy="195.2" r="4" fill="#116b69"/>
+<text x="522.0" y="401" text-anchor="middle" font-size="14" fill="#26354a">35</text>
+<text x="582.0" y="401" text-anchor="middle" font-size="14" fill="#26354a">40</text>
+<circle cx="582.0" cy="184.83" r="4" fill="#116b69"/>
+<text x="642.0" y="401" text-anchor="middle" font-size="14" fill="#26354a">45</text>
+<text x="702.0" y="401" text-anchor="middle" font-size="14" fill="#26354a">50</text>
+<circle cx="702.0" cy="175.68" r="4" fill="#116b69"/>
+<text x="762.0" y="401" text-anchor="middle" font-size="14" fill="#26354a">55</text>
+<text x="822.0" y="401" text-anchor="middle" font-size="14" fill="#26354a">60</text>
+<circle cx="822.0" cy="167.97" r="4" fill="#116b69"/>
+<polyline points="102.0,228.55 162.0,223.24 222.0,217.71 282.0,212.05 342.0,206.36 402.0,200.72 462.0,195.2 522.0,189.89 582.0,184.83 642.0,180.09 702.0,175.68 762.0,171.64 822.0,167.97" stroke="#116b69" stroke-width="2.5" fill="none"/>
+<text x="283" y="110" text-anchor="start" font-size="15" fill="#c45430">基准代价</text>
+<circle cx="102.0" cy="228.55" r="4" fill="#c45430"/>
+<circle cx="222.0" cy="208.1" r="4" fill="#c45430"/>
+<circle cx="342.0" cy="189.47" r="4" fill="#c45430"/>
+<circle cx="462.0" cy="173.95" r="4" fill="#c45430"/>
+<circle cx="582.0" cy="161.99" r="4" fill="#c45430"/>
+<circle cx="702.0" cy="153.29" r="4" fill="#c45430"/>
+<circle cx="822.0" cy="147.23" r="4" fill="#c45430"/>
+<polyline points="102.0,228.55 162.0,218.21 222.0,208.1 282.0,198.46 342.0,189.47 402.0,181.27 462.0,173.95 522.0,167.53 582.0,161.99 642.0,157.27 702.0,153.29 762.0,149.97 822.0,147.23" stroke="#c45430" stroke-width="2.5" fill="none"/>
+<text x="466" y="110" text-anchor="start" font-size="15" fill="#5664a2">对方代价 × 2</text>
+<circle cx="102.0" cy="228.55" r="4" fill="#5664a2"/>
+<circle cx="222.0" cy="190.72" r="4" fill="#5664a2"/>
+<circle cx="342.0" cy="163.82" r="4" fill="#5664a2"/>
+<circle cx="462.0" cy="147.86" r="4" fill="#5664a2"/>
+<circle cx="582.0" cy="139.35" r="4" fill="#5664a2"/>
+<circle cx="702.0" cy="135.01" r="4" fill="#5664a2"/>
+<circle cx="822.0" cy="132.82" r="4" fill="#5664a2"/>
+<polyline points="102.0,228.55 162.0,208.55 222.0,190.72 282.0,175.76 342.0,163.82 402.0,154.67 462.0,147.86 522.0,142.91 582.0,139.35 642.0,136.81 702.0,135.01 762.0,133.73 822.0,132.82" stroke="#5664a2" stroke-width="2.5" fill="none"/>
+<text x="649" y="110" text-anchor="start" font-size="15" fill="#977122">受约束跟驰</text>
+<circle cx="102.0" cy="375.0" r="4" fill="#977122"/>
+<circle cx="222.0" cy="375.0" r="4" fill="#977122"/>
+<circle cx="342.0" cy="375.0" r="4" fill="#977122"/>
+<circle cx="462.0" cy="375.0" r="4" fill="#977122"/>
+<circle cx="582.0" cy="375.0" r="4" fill="#977122"/>
+<circle cx="702.0" cy="375.0" r="4" fill="#977122"/>
+<circle cx="822.0" cy="375.0" r="4" fill="#977122"/>
+<polyline points="102.0,375.0 162.0,375.0 222.0,375.0 282.0,375.0 342.0,375.0 402.0,375.0 462.0,375.0 522.0,375.0 582.0,375.0 642.0,375.0 702.0,375.0 762.0,375.0 822.0,375.0" stroke="#977122" stroke-width="2.5" fill="none"/>
+<text x="35" y="448" text-anchor="start" font-size="14" fill="#26354a">前三条曲线使用同一自由快照。受约束快照仅允许跟驰，任何角度下的让行概率都为零。</text>
+</g></svg>
