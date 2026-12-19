@@ -1,0 +1,125 @@
+{
+  "M1_M0": {
+    "first_divergence": {
+      "0.0": 1,
+      "None": 1023
+    },
+    "gain_s": {
+      "ci95": [
+        -0.008203124999999999,
+        0.0
+      ],
+      "mean": -0.002734375,
+      "negative": 1,
+      "positive": 0,
+      "zero": 1023
+    },
+    "lateral": 1,
+    "mainline_m": {
+      "ci95": [
+        0.0,
+        0.009545985306583904
+      ],
+      "mean": 0.0031819951021946347,
+      "negative": 0,
+      "positive": 1,
+      "zero": 1023
+    },
+    "n": 1024,
+    "prediction": 1023,
+    "prefix_changed": 1,
+    "ranking": 0,
+    "success": {
+      "ci95": [
+        -0.0029296875,
+        0.0
+      ],
+      "mean": -0.0009765625,
+      "negative": 1,
+      "positive": 0,
+      "zero": 1023
+    }
+  },
+  "M2_M1": {
+    "first_divergence": {
+      "None": 1024
+    },
+    "gain_s": {
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "mean": 0.0,
+      "negative": 0,
+      "positive": 0,
+      "zero": 1024
+    },
+    "lateral": 0,
+    "mainline_m": {
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "mean": 0.0,
+      "negative": 0,
+      "positive": 0,
+      "zero": 1024
+    },
+    "n": 1024,
+    "prediction": 721,
+    "prefix_changed": 0,
+    "ranking": 0,
+    "success": {
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "mean": 0.0,
+      "negative": 0,
+      "positive": 0,
+      "zero": 1024
+    }
+  },
+  "examples": {
+    "prediction_only": 510000
+  },
+  "log_sha256": "7810a1a87f6c979f54409b13d362d5dbf7242a5c7a5f5ea69354691bfa1e8e49",
+  "seeds": [
+    510000,
+    511023
+  ],
+  "split": "independent",
+  "status": {
+    "M0": {
+      "background_overlaps": 0,
+      "changed_pair_from_snapshot": 84,
+      "first_unknown": 208,
+      "first_updated": 0,
+      "merged": 433,
+      "stopped": 591,
+      "truck_events": 517
+    },
+    "M1": {
+      "background_overlaps": 0,
+      "changed_pair_from_snapshot": 83,
+      "first_unknown": 208,
+      "first_updated": 0,
+      "merged": 432,
+      "stopped": 592,
+      "truck_events": 517
+    },
+    "M2": {
+      "background_overlaps": 0,
+      "changed_pair_from_snapshot": 83,
+      "first_unknown": 208,
+      "first_updated": 800,
+      "merged": 432,
+      "stopped": 592,
+      "truck_events": 517
+    }
+  },
+  "weights": {
+    "rev41/fit.json": "a2ae658e39a0a5cf34c038c9da9c1a1f90ecab0792082737de411087f0d0ce87",
+    "weights.json": "432b42e71a5a1e0caabdbedfa83f22189a40d85e184cf623b3b4a329b61b1d53"
+  }
+}

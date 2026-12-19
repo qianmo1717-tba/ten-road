@@ -1,0 +1,15 @@
+{
+  "allow_execution": false,
+  "counts": {
+    "both_visible": 2458,
+    "bounded_with_next": 1885,
+    "different_pair": 244,
+    "id_zero_in_pair": 0,
+    "lost_boundary": 135,
+    "same_at_endpoints": 1506,
+    "snapshots": 2803,
+    "target_not_adjacent": 49,
+    "target_not_rear": 414
+  },
+  "source_sha256": "4ea3e1a2abacb350c0a188898340d39b4cb91af7b20a89bfd8e3602eb03e6c00"
+}

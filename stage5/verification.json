@@ -1,0 +1,12 @@
+{
+  "dev": {
+    "motion_steps": 25967,
+    "reservation_steps": 5968,
+    "runs": 768
+  },
+  "independent": {
+    "motion_steps": 105604,
+    "reservation_steps": 20752,
+    "runs": 3072
+  }
+}

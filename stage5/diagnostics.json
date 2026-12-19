@@ -1,0 +1,111 @@
+{
+  "audit": {
+    "dev": {
+      "counts": {
+        "any_rank_change": 0,
+        "common_second": 241,
+        "hold_checked": 241,
+        "multi_pair": 55,
+        "no_expected_window": 73,
+        "no_second_model": 15,
+        "py_fall": 75,
+        "py_rise": 68,
+        "score_changed": 116
+      },
+      "negative_M1_M0": [
+        87
+      ]
+    },
+    "independent": {
+      "counts": {
+        "any_rank_change": 0,
+        "common_second": 979,
+        "hold_checked": 979,
+        "multi_pair": 235,
+        "no_expected_window": 301,
+        "no_second_model": 45,
+        "py_fall": 306,
+        "py_rise": 282,
+        "score_changed": 496
+      },
+      "negative_M1_M0": [
+        510314
+      ]
+    }
+  },
+  "controls": {
+    "defer_fixed_available": 52,
+    "defer_fixed_changed": 55,
+    "defer_n": 256,
+    "defer_pY": 13.885742186791465,
+    "defer_reactive_available": 59,
+    "defer_reactive_changed": 75,
+    "defer_response_changed": 51,
+    "gentle_fixed_available": 59,
+    "gentle_fixed_changed": 52,
+    "gentle_n": 256,
+    "gentle_pY": 34.27715209331555,
+    "gentle_reactive_available": 63,
+    "gentle_reactive_changed": 58,
+    "gentle_response_changed": 35,
+    "hold_fixed_available": 49,
+    "hold_fixed_changed": 0,
+    "hold_n": 256,
+    "hold_pY": 27.479147581875196,
+    "hold_reactive_available": 58,
+    "hold_reactive_changed": 0,
+    "hold_response_changed": 0,
+    "wait_fixed_available": 41,
+    "wait_fixed_changed": 75,
+    "wait_n": 256,
+    "wait_pY": 0.0,
+    "wait_reactive_available": 51,
+    "wait_reactive_changed": 90,
+    "wait_response_changed": 106
+  },
+  "erasure_boundary": {
+    "first_diff_s": null,
+    "gain_s": 0.0,
+    "lateral": false,
+    "mainline_m": 0.0,
+    "prediction": false,
+    "prefix_changed": false,
+    "ranking": false,
+    "seed": 11252,
+    "success": 0
+  },
+  "threshold": [
+    {
+      "AB": 0.36,
+      "BC": 0.6,
+      "control_benefit": null,
+      "first": "BC",
+      "p": 0.3,
+      "pre_action": "approach"
+    },
+    {
+      "AB": 0.535,
+      "BC": 0.6,
+      "control_benefit": null,
+      "first": "BC",
+      "p": 0.55,
+      "pre_action": "approach"
+    },
+    {
+      "AB": 0.6,
+      "BC": 0.6,
+      "control_benefit": null,
+      "first": "tie",
+      "p": 0.6428571428571429,
+      "pre_action": "approach"
+    },
+    {
+      "AB": 0.675,
+      "BC": 0.6,
+      "control_benefit": null,
+      "first": "AB",
+      "p": 0.75,
+      "pre_action": "approach"
+    }
+  ]
+}

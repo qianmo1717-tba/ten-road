@@ -1,0 +1,125 @@
+{
+  "M1_M0": {
+    "first_divergence": {
+      "0.0": 1,
+      "None": 255
+    },
+    "gain_s": {
+      "ci95": [
+        -0.032812499999999994,
+        0.0
+      ],
+      "mean": -0.0109375,
+      "negative": 1,
+      "positive": 0,
+      "zero": 255
+    },
+    "lateral": 1,
+    "mainline_m": {
+      "ci95": [
+        0.0,
+        0.04289618283901364
+      ],
+      "mean": 0.014298727613004547,
+      "negative": 0,
+      "positive": 1,
+      "zero": 255
+    },
+    "n": 256,
+    "prediction": 255,
+    "prefix_changed": 1,
+    "ranking": 0,
+    "success": {
+      "ci95": [
+        -0.01171875,
+        0.0
+      ],
+      "mean": -0.00390625,
+      "negative": 1,
+      "positive": 0,
+      "zero": 255
+    }
+  },
+  "M2_M1": {
+    "first_divergence": {
+      "None": 256
+    },
+    "gain_s": {
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "mean": 0.0,
+      "negative": 0,
+      "positive": 0,
+      "zero": 256
+    },
+    "lateral": 0,
+    "mainline_m": {
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "mean": 0.0,
+      "negative": 0,
+      "positive": 0,
+      "zero": 256
+    },
+    "n": 256,
+    "prediction": 177,
+    "prefix_changed": 0,
+    "ranking": 0,
+    "success": {
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "mean": 0.0,
+      "negative": 0,
+      "positive": 0,
+      "zero": 256
+    }
+  },
+  "examples": {
+    "prediction_only": 2
+  },
+  "log_sha256": "ed3cbbc27148716bd91d5b012147efc94e0b48cdd2df472f868a3ad576c00ded",
+  "seeds": [
+    0,
+    255
+  ],
+  "split": "dev",
+  "status": {
+    "M0": {
+      "background_overlaps": 0,
+      "changed_pair_from_snapshot": 31,
+      "first_unknown": 55,
+      "first_updated": 0,
+      "merged": 125,
+      "stopped": 131,
+      "truck_events": 112
+    },
+    "M1": {
+      "background_overlaps": 0,
+      "changed_pair_from_snapshot": 30,
+      "first_unknown": 55,
+      "first_updated": 0,
+      "merged": 124,
+      "stopped": 132,
+      "truck_events": 112
+    },
+    "M2": {
+      "background_overlaps": 0,
+      "changed_pair_from_snapshot": 30,
+      "first_unknown": 55,
+      "first_updated": 197,
+      "merged": 124,
+      "stopped": 132,
+      "truck_events": 112
+    }
+  },
+  "weights": {
+    "rev41/fit.json": "a2ae658e39a0a5cf34c038c9da9c1a1f90ecab0792082737de411087f0d0ce87",
+    "weights.json": "432b42e71a5a1e0caabdbedfa83f22189a40d85e184cf623b3b4a329b61b1d53"
+  }
+}
