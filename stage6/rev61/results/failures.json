@@ -1,0 +1,1159 @@
+{
+  "no_exit": {
+    "code": "minimum_risk",
+    "state": {
+      "n": 0,
+      "vehicles": [
+        [
+          0,
+          212,
+          20,
+          0.0,
+          5.0,
+          2.0,
+          0.0,
+          0,
+          [
+            1
+          ]
+        ],
+        [
+          1,
+          252,
+          20,
+          -3.75,
+          5.0,
+          2.0,
+          0.0,
+          0,
+          [
+            0
+          ]
+        ],
+        [
+          2,
+          292,
+          20,
+          0.0,
+          5.0,
+          2.0,
+          0.0,
+          0,
+          [
+            1
+          ]
+        ]
+      ],
+      "applied": {},
+      "violations": [],
+      "lower": 74.99,
+      "nose_room": {
+        "1": 13.0
+      },
+      "lateral": null,
+      "queue": [
+        1
+      ]
+    },
+    "cycle": {
+      "step": 0,
+      "head": 1,
+      "pair": [
+        2,
+        0
+      ],
+      "room": -52.78120349702381,
+      "reason": "timeout",
+      "risk": [],
+      "veto": [],
+      "delayed_room": -56.80105595238166,
+      "last_brake_s": 199.2187965029762,
+      "trials": [
+        {
+          "name": "stop",
+          "reject": "road",
+          "at": 7,
+          "ids": [
+            1
+          ]
+        }
+      ],
+      "chosen": "minimum_risk",
+      "issued": {
+        "1": -4.0
+      },
+      "failed": true,
+      "ms": 0.23490000239689834,
+      "fault": "timeout",
+      "epoch": 1
+    }
+  },
+  "end_205_20_24_0": {
+    "code": "minimum_risk",
+    "state": {
+      "n": 0,
+      "vehicles": [
+        [
+          0,
+          165,
+          20,
+          0.0,
+          5.0,
+          2.0,
+          0.0,
+          0,
+          [
+            1
+          ]
+        ],
+        [
+          1,
+          205,
+          20,
+          -3.75,
+          5.0,
+          2.0,
+          0.0,
+          0,
+          [
+            0
+          ]
+        ],
+        [
+          2,
+          245,
+          20,
+          0.0,
+          5.0,
+          2.0,
+          0.0,
+          0,
+          [
+            1
+          ]
+        ]
+      ],
+      "applied": {},
+      "violations": [],
+      "lower": 74.99,
+      "nose_room": {
+        "1": 60.0
+      },
+      "lateral": null,
+      "queue": [
+        1
+      ]
+    },
+    "cycle": {
+      "step": 0,
+      "head": 1,
+      "pair": [
+        2,
+        0
+      ],
+      "room": -5.78120349702381,
+      "reason": "no_stop",
+      "risk": [],
+      "veto": [],
+      "delayed_room": -9.801055952381319,
+      "last_brake_s": 199.2187965029762,
+      "trials": [
+        {
+          "name": "stop",
+          "reject": "road",
+          "at": 44,
+          "ids": [
+            1
+          ]
+        }
+      ],
+      "chosen": "minimum_risk",
+      "issued": {
+        "1": -4.0
+      },
+      "failed": true,
+      "ms": 0.8548000005248468,
+      "fault": null,
+      "epoch": 1
+    }
+  },
+  "end_205_20_24_10": {
+    "code": "minimum_risk",
+    "state": {
+      "n": 0,
+      "vehicles": [
+        [
+          0,
+          165,
+          20,
+          0.0,
+          5.0,
+          2.0,
+          0.0,
+          0,
+          [
+            1
+          ]
+        ],
+        [
+          1,
+          205,
+          20,
+          -3.75,
+          5.0,
+          2.0,
+          0.0,
+          0,
+          [
+            0
+          ]
+        ],
+        [
+          2,
+          245,
+          20,
+          0.0,
+          5.0,
+          2.0,
+          0.0,
+          0,
+          [
+            1
+          ]
+        ]
+      ],
+      "applied": {},
+      "violations": [],
+      "lower": 74.99,
+      "nose_room": {
+        "1": 60.0
+      },
+      "lateral": null,
+      "queue": [
+        1
+      ]
+    },
+    "cycle": {
+      "step": 0,
+      "head": 1,
+      "pair": [
+        2,
+        0
+      ],
+      "room": -5.78120349702381,
+      "reason": "no_stop",
+      "risk": [],
+      "veto": [],
+      "delayed_room": -9.801055952381319,
+      "last_brake_s": 199.2187965029762,
+      "trials": [
+        {
+          "name": "stop",
+          "reject": "road",
+          "at": 44,
+          "ids": [
+            1
+          ]
+        }
+      ],
+      "chosen": "minimum_risk",
+      "issued": {
+        "1": -4.0
+      },
+      "failed": true,
+      "ms": 1.079600002412917,
+      "fault": null,
+      "epoch": 1
+    }
+  },
+  "end_205_20_30_0": {
+    "code": "minimum_risk",
+    "state": {
+      "n": 0,
+      "vehicles": [
+        [
+          0,
+          165,
+          20,
+          0.0,
+          5.0,
+          2.0,
+          0.0,
+          0,
+          [
+            1
+          ]
+        ],
+        [
+          1,
+          205,
+          20,
+          -3.75,
+          5.0,
+          2.0,
+          0.0,
+          0,
+          [
+            0
+          ]
+        ],
+        [
+          2,
+          245,
+          20,
+          0.0,
+          5.0,
+          2.0,
+          0.0,
+          0,
+          [
+            1
+          ]
+        ]
+      ],
+      "applied": {},
+      "violations": [],
+      "lower": 74.99,
+      "nose_room": {
+        "1": 60.0
+      },
+      "lateral": null,
+      "queue": [
+        1
+      ]
+    },
+    "cycle": {
+      "step": 0,
+      "head": 1,
+      "pair": [
+        2,
+        0
+      ],
+      "room": -5.78120349702381,
+      "reason": "no_stop",
+      "risk": [],
+      "veto": [],
+      "delayed_room": -9.801055952381319,
+      "last_brake_s": 199.2187965029762,
+      "trials": [
+        {
+          "name": "stop",
+          "reject": "road",
+          "at": 44,
+          "ids": [
+            1
+          ]
+        }
+      ],
+      "chosen": "minimum_risk",
+      "issued": {
+        "1": -4.0
+      },
+      "failed": true,
+      "ms": 0.5090000013296958,
+      "fault": null,
+      "epoch": 1
+    }
+  },
+  "end_205_20_30_10": {
+    "code": "minimum_risk",
+    "state": {
+      "n": 0,
+      "vehicles": [
+        [
+          0,
+          165,
+          20,
+          0.0,
+          5.0,
+          2.0,
+          0.0,
+          0,
+          [
+            1
+          ]
+        ],
+        [
+          1,
+          205,
+          20,
+          -3.75,
+          5.0,
+          2.0,
+          0.0,
+          0,
+          [
+            0
+          ]
+        ],
+        [
+          2,
+          245,
+          20,
+          0.0,
+          5.0,
+          2.0,
+          0.0,
+          0,
+          [
+            1
+          ]
+        ]
+      ],
+      "applied": {},
+      "violations": [],
+      "lower": 74.99,
+      "nose_room": {
+        "1": 60.0
+      },
+      "lateral": null,
+      "queue": [
+        1
+      ]
+    },
+    "cycle": {
+      "step": 0,
+      "head": 1,
+      "pair": [
+        2,
+        0
+      ],
+      "room": -5.78120349702381,
+      "reason": "no_stop",
+      "risk": [],
+      "veto": [],
+      "delayed_room": -9.801055952381319,
+      "last_brake_s": 199.2187965029762,
+      "trials": [
+        {
+          "name": "stop",
+          "reject": "road",
+          "at": 44,
+          "ids": [
+            1
+          ]
+        }
+      ],
+      "chosen": "minimum_risk",
+      "issued": {
+        "1": -4.0
+      },
+      "failed": true,
+      "ms": 1.044299999193754,
+      "fault": null,
+      "epoch": 1
+    }
+  },
+  "end_205_20_36_0": {
+    "code": "minimum_risk",
+    "state": {
+      "n": 0,
+      "vehicles": [
+        [
+          0,
+          165,
+          20,
+          0.0,
+          5.0,
+          2.0,
+          0.0,
+          0,
+          [
+            1
+          ]
+        ],
+        [
+          1,
+          205,
+          20,
+          -3.75,
+          5.0,
+          2.0,
+          0.0,
+          0,
+          [
+            0
+          ]
+        ],
+        [
+          2,
+          245,
+          20,
+          0.0,
+          5.0,
+          2.0,
+          0.0,
+          0,
+          [
+            1
+          ]
+        ]
+      ],
+      "applied": {},
+      "violations": [],
+      "lower": 74.99,
+      "nose_room": {
+        "1": 60.0
+      },
+      "lateral": null,
+      "queue": [
+        1
+      ]
+    },
+    "cycle": {
+      "step": 0,
+      "head": 1,
+      "pair": [
+        2,
+        0
+      ],
+      "room": -5.78120349702381,
+      "reason": "no_stop",
+      "risk": [],
+      "veto": [],
+      "delayed_room": -9.801055952381319,
+      "last_brake_s": 199.2187965029762,
+      "trials": [
+        {
+          "name": "stop",
+          "reject": "road",
+          "at": 44,
+          "ids": [
+            1
+          ]
+        }
+      ],
+      "chosen": "minimum_risk",
+      "issued": {
+        "1": -4.0
+      },
+      "failed": true,
+      "ms": 0.791499998740619,
+      "fault": null,
+      "epoch": 1
+    }
+  },
+  "end_205_20_36_10": {
+    "code": "minimum_risk",
+    "state": {
+      "n": 0,
+      "vehicles": [
+        [
+          0,
+          165,
+          20,
+          0.0,
+          5.0,
+          2.0,
+          0.0,
+          0,
+          [
+            1
+          ]
+        ],
+        [
+          1,
+          205,
+          20,
+          -3.75,
+          5.0,
+          2.0,
+          0.0,
+          0,
+          [
+            0
+          ]
+        ],
+        [
+          2,
+          245,
+          20,
+          0.0,
+          5.0,
+          2.0,
+          0.0,
+          0,
+          [
+            1
+          ]
+        ]
+      ],
+      "applied": {},
+      "violations": [],
+      "lower": 74.99,
+      "nose_room": {
+        "1": 60.0
+      },
+      "lateral": null,
+      "queue": [
+        1
+      ]
+    },
+    "cycle": {
+      "step": 0,
+      "head": 1,
+      "pair": [
+        2,
+        0
+      ],
+      "room": -5.78120349702381,
+      "reason": "no_stop",
+      "risk": [],
+      "veto": [],
+      "delayed_room": -9.801055952381319,
+      "last_brake_s": 199.2187965029762,
+      "trials": [
+        {
+          "name": "stop",
+          "reject": "road",
+          "at": 44,
+          "ids": [
+            1
+          ]
+        }
+      ],
+      "chosen": "minimum_risk",
+      "issued": {
+        "1": -4.0
+      },
+      "failed": true,
+      "ms": 0.7088999991538003,
+      "fault": null,
+      "epoch": 1
+    }
+  },
+  "end_245_20_24_0": {
+    "code": "minimum_risk",
+    "state": {
+      "n": 0,
+      "vehicles": [
+        [
+          0,
+          205,
+          20,
+          0.0,
+          5.0,
+          2.0,
+          0.0,
+          0,
+          [
+            1
+          ]
+        ],
+        [
+          1,
+          245,
+          20,
+          -3.75,
+          5.0,
+          2.0,
+          0.0,
+          0,
+          [
+            0
+          ]
+        ],
+        [
+          2,
+          285,
+          20,
+          0.0,
+          5.0,
+          2.0,
+          0.0,
+          0,
+          [
+            1
+          ]
+        ]
+      ],
+      "applied": {},
+      "violations": [],
+      "lower": 74.99,
+      "nose_room": {
+        "1": 20.0
+      },
+      "lateral": null,
+      "queue": [
+        1
+      ]
+    },
+    "cycle": {
+      "step": 0,
+      "head": 1,
+      "pair": [
+        2,
+        0
+      ],
+      "room": -45.78120349702381,
+      "reason": "no_stop",
+      "risk": [],
+      "veto": [],
+      "delayed_room": -49.80105595238177,
+      "last_brake_s": 199.2187965029762,
+      "trials": [
+        {
+          "name": "stop",
+          "reject": "road",
+          "at": 11,
+          "ids": [
+            1
+          ]
+        }
+      ],
+      "chosen": "minimum_risk",
+      "issued": {
+        "1": -4.0
+      },
+      "failed": true,
+      "ms": 0.7196999977168161,
+      "fault": null,
+      "epoch": 1
+    }
+  },
+  "end_245_20_24_10": {
+    "code": "minimum_risk",
+    "state": {
+      "n": 0,
+      "vehicles": [
+        [
+          0,
+          205,
+          20,
+          0.0,
+          5.0,
+          2.0,
+          0.0,
+          0,
+          [
+            1
+          ]
+        ],
+        [
+          1,
+          245,
+          20,
+          -3.75,
+          5.0,
+          2.0,
+          0.0,
+          0,
+          [
+            0
+          ]
+        ],
+        [
+          2,
+          285,
+          20,
+          0.0,
+          5.0,
+          2.0,
+          0.0,
+          0,
+          [
+            1
+          ]
+        ]
+      ],
+      "applied": {},
+      "violations": [],
+      "lower": 74.99,
+      "nose_room": {
+        "1": 20.0
+      },
+      "lateral": null,
+      "queue": [
+        1
+      ]
+    },
+    "cycle": {
+      "step": 0,
+      "head": 1,
+      "pair": [
+        2,
+        0
+      ],
+      "room": -45.78120349702381,
+      "reason": "no_stop",
+      "risk": [],
+      "veto": [],
+      "delayed_room": -49.80105595238177,
+      "last_brake_s": 199.2187965029762,
+      "trials": [
+        {
+          "name": "stop",
+          "reject": "road",
+          "at": 11,
+          "ids": [
+            1
+          ]
+        }
+      ],
+      "chosen": "minimum_risk",
+      "issued": {
+        "1": -4.0
+      },
+      "failed": true,
+      "ms": 0.3632000007200986,
+      "fault": null,
+      "epoch": 1
+    }
+  },
+  "end_245_20_30_0": {
+    "code": "minimum_risk",
+    "state": {
+      "n": 0,
+      "vehicles": [
+        [
+          0,
+          205,
+          20,
+          0.0,
+          5.0,
+          2.0,
+          0.0,
+          0,
+          [
+            1
+          ]
+        ],
+        [
+          1,
+          245,
+          20,
+          -3.75,
+          5.0,
+          2.0,
+          0.0,
+          0,
+          [
+            0
+          ]
+        ],
+        [
+          2,
+          285,
+          20,
+          0.0,
+          5.0,
+          2.0,
+          0.0,
+          0,
+          [
+            1
+          ]
+        ]
+      ],
+      "applied": {},
+      "violations": [],
+      "lower": 74.99,
+      "nose_room": {
+        "1": 20.0
+      },
+      "lateral": null,
+      "queue": [
+        1
+      ]
+    },
+    "cycle": {
+      "step": 0,
+      "head": 1,
+      "pair": [
+        2,
+        0
+      ],
+      "room": -45.78120349702381,
+      "reason": "no_stop",
+      "risk": [],
+      "veto": [],
+      "delayed_room": -49.80105595238177,
+      "last_brake_s": 199.2187965029762,
+      "trials": [
+        {
+          "name": "stop",
+          "reject": "road",
+          "at": 11,
+          "ids": [
+            1
+          ]
+        }
+      ],
+      "chosen": "minimum_risk",
+      "issued": {
+        "1": -4.0
+      },
+      "failed": true,
+      "ms": 0.42329999996582046,
+      "fault": null,
+      "epoch": 1
+    }
+  },
+  "end_245_20_30_10": {
+    "code": "minimum_risk",
+    "state": {
+      "n": 0,
+      "vehicles": [
+        [
+          0,
+          205,
+          20,
+          0.0,
+          5.0,
+          2.0,
+          0.0,
+          0,
+          [
+            1
+          ]
+        ],
+        [
+          1,
+          245,
+          20,
+          -3.75,
+          5.0,
+          2.0,
+          0.0,
+          0,
+          [
+            0
+          ]
+        ],
+        [
+          2,
+          285,
+          20,
+          0.0,
+          5.0,
+          2.0,
+          0.0,
+          0,
+          [
+            1
+          ]
+        ]
+      ],
+      "applied": {},
+      "violations": [],
+      "lower": 74.99,
+      "nose_room": {
+        "1": 20.0
+      },
+      "lateral": null,
+      "queue": [
+        1
+      ]
+    },
+    "cycle": {
+      "step": 0,
+      "head": 1,
+      "pair": [
+        2,
+        0
+      ],
+      "room": -45.78120349702381,
+      "reason": "no_stop",
+      "risk": [],
+      "veto": [],
+      "delayed_room": -49.80105595238177,
+      "last_brake_s": 199.2187965029762,
+      "trials": [
+        {
+          "name": "stop",
+          "reject": "road",
+          "at": 11,
+          "ids": [
+            1
+          ]
+        }
+      ],
+      "chosen": "minimum_risk",
+      "issued": {
+        "1": -4.0
+      },
+      "failed": true,
+      "ms": 0.35370000114198774,
+      "fault": null,
+      "epoch": 1
+    }
+  },
+  "end_245_20_36_0": {
+    "code": "minimum_risk",
+    "state": {
+      "n": 0,
+      "vehicles": [
+        [
+          0,
+          205,
+          20,
+          0.0,
+          5.0,
+          2.0,
+          0.0,
+          0,
+          [
+            1
+          ]
+        ],
+        [
+          1,
+          245,
+          20,
+          -3.75,
+          5.0,
+          2.0,
+          0.0,
+          0,
+          [
+            0
+          ]
+        ],
+        [
+          2,
+          285,
+          20,
+          0.0,
+          5.0,
+          2.0,
+          0.0,
+          0,
+          [
+            1
+          ]
+        ]
+      ],
+      "applied": {},
+      "violations": [],
+      "lower": 74.99,
+      "nose_room": {
+        "1": 20.0
+      },
+      "lateral": null,
+      "queue": [
+        1
+      ]
+    },
+    "cycle": {
+      "step": 0,
+      "head": 1,
+      "pair": [
+        2,
+        0
+      ],
+      "room": -45.78120349702381,
+      "reason": "no_stop",
+      "risk": [],
+      "veto": [],
+      "delayed_room": -49.80105595238177,
+      "last_brake_s": 199.2187965029762,
+      "trials": [
+        {
+          "name": "stop",
+          "reject": "road",
+          "at": 11,
+          "ids": [
+            1
+          ]
+        }
+      ],
+      "chosen": "minimum_risk",
+      "issued": {
+        "1": -4.0
+      },
+      "failed": true,
+      "ms": 0.36099999852012843,
+      "fault": null,
+      "epoch": 1
+    }
+  },
+  "end_245_20_36_10": {
+    "code": "minimum_risk",
+    "state": {
+      "n": 0,
+      "vehicles": [
+        [
+          0,
+          205,
+          20,
+          0.0,
+          5.0,
+          2.0,
+          0.0,
+          0,
+          [
+            1
+          ]
+        ],
+        [
+          1,
+          245,
+          20,
+          -3.75,
+          5.0,
+          2.0,
+          0.0,
+          0,
+          [
+            0
+          ]
+        ],
+        [
+          2,
+          285,
+          20,
+          0.0,
+          5.0,
+          2.0,
+          0.0,
+          0,
+          [
+            1
+          ]
+        ]
+      ],
+      "applied": {},
+      "violations": [],
+      "lower": 74.99,
+      "nose_room": {
+        "1": 20.0
+      },
+      "lateral": null,
+      "queue": [
+        1
+      ]
+    },
+    "cycle": {
+      "step": 0,
+      "head": 1,
+      "pair": [
+        2,
+        0
+      ],
+      "room": -45.78120349702381,
+      "reason": "no_stop",
+      "risk": [],
+      "veto": [],
+      "delayed_room": -49.80105595238177,
+      "last_brake_s": 199.2187965029762,
+      "trials": [
+        {
+          "name": "stop",
+          "reject": "road",
+          "at": 11,
+          "ids": [
+            1
+          ]
+        }
+      ],
+      "chosen": "minimum_risk",
+      "issued": {
+        "1": -4.0
+      },
+      "failed": true,
+      "ms": 0.3834999988612253,
+      "fault": null,
+      "epoch": 1
+    }
+  }
+}

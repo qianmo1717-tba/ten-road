@@ -2,6 +2,10 @@
 
 ## 第六阶段 · 轨迹规划与闭环控制
 
+[6.1 针对性优化与交接](stage6/rev61/README.md) · [局部配对](stage6/rev61/results/paired.csv) · [双向十车道持续到车](stage6/rev61/results/network.csv) · [异常车辆](stage6/rev61/results/static.csv)
+
+6.1 在原 91 个场景中保留 53 辆过线，最小风险处置由 14 个降至 13 个。SUMO 六组开发对照仍有 22 次动态净距不足、2 辆静止横移。正式性能验收暂停。下列 6.0 文件原样封存。
+
 [6.0 局部闭环与验收报告](stage6/README.md) · [控制模型与权限](stage6/model.md) · [逐车台账](stage6/results/vehicles.csv) · [失败快照](stage6/results/failures.json)
 
 91 个场景完成两轮复跑，14 个场景进入最小风险处置。保留未通过结论，仅供局部回归与第七阶段实验设计。

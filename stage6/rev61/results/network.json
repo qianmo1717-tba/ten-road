@@ -1,0 +1,595 @@
+{
+  "normal3000_61101_native": {
+    "config": {
+      "run.sumocfg": "79dfaf9bdecad8baff4fe5647e86c5c4444642457d0f62e45637785d08403bc1",
+      "road.net.xml": "8208f00ecda4dc305ac19bce97fc74fc5e02555d2125e6fc81129d4fa6a4254a",
+      "flow.rou.xml": "bde7a3cb7aa9d36c42d50724a33a70d9519eacc340ecaf33290bf9416f48c089",
+      "det.add.xml": "598c33d357bf9cd77bec991ac0bc8a539dfa3de9f607369afcb3ee6850aae8a2",
+      "demand.csv": "cc894390eb9814ae0acdd7ee5151b1909bbf2b29b5bc940e12697795a9c44e9d"
+    },
+    "fcd_rows_sha256": "58e1c1c3e1dce7e30485c3672311fa8e876ad8a5369db74254cdb205f09d56cb",
+    "first": {
+      "dynamic": {
+        "tick": 411,
+        "rear": "R0008",
+        "front": "M0039",
+        "gap": 7.548,
+        "bound": 7.8079,
+        "rear_v": 16.133,
+        "front_v": 21.404
+      }
+    },
+    "timing": null,
+    "first_fail": null,
+    "first_short": null
+  },
+  "normal3000_61101_legacy": {
+    "config": {
+      "run.sumocfg": "79dfaf9bdecad8baff4fe5647e86c5c4444642457d0f62e45637785d08403bc1",
+      "road.net.xml": "8208f00ecda4dc305ac19bce97fc74fc5e02555d2125e6fc81129d4fa6a4254a",
+      "flow.rou.xml": "bde7a3cb7aa9d36c42d50724a33a70d9519eacc340ecaf33290bf9416f48c089",
+      "det.add.xml": "598c33d357bf9cd77bec991ac0bc8a539dfa3de9f607369afcb3ee6850aae8a2",
+      "demand.csv": "cc894390eb9814ae0acdd7ee5151b1909bbf2b29b5bc940e12697795a9c44e9d"
+    },
+    "fcd_rows_sha256": "9d2adebcf5f2ae26b56548040d253e18b585adaedf8d98739aae4a5e30dbaa12",
+    "first": {
+      "dynamic": {
+        "tick": 337,
+        "rear": "R0005",
+        "front": "M0023",
+        "gap": 9.237,
+        "bound": 9.7486,
+        "rear_v": 21.524,
+        "front_v": 24.408
+      }
+    },
+    "timing": {
+      "n": 495,
+      "mean_ms": 0.6632050505861042,
+      "p95_ms": 3.5307699999975646,
+      "max_ms": 10.667700000340119,
+      "over200": 0
+    },
+    "first_fail": null,
+    "first_short": null
+  },
+  "normal3000_61101_guard": {
+    "config": {
+      "run.sumocfg": "79dfaf9bdecad8baff4fe5647e86c5c4444642457d0f62e45637785d08403bc1",
+      "road.net.xml": "8208f00ecda4dc305ac19bce97fc74fc5e02555d2125e6fc81129d4fa6a4254a",
+      "flow.rou.xml": "bde7a3cb7aa9d36c42d50724a33a70d9519eacc340ecaf33290bf9416f48c089",
+      "det.add.xml": "598c33d357bf9cd77bec991ac0bc8a539dfa3de9f607369afcb3ee6850aae8a2",
+      "demand.csv": "cc894390eb9814ae0acdd7ee5151b1909bbf2b29b5bc940e12697795a9c44e9d"
+    },
+    "fcd_rows_sha256": "9d2adebcf5f2ae26b56548040d253e18b585adaedf8d98739aae4a5e30dbaa12",
+    "first": {
+      "dynamic": {
+        "tick": 337,
+        "rear": "R0005",
+        "front": "M0023",
+        "gap": 9.237,
+        "bound": 9.7486,
+        "rear_v": 21.524,
+        "front_v": 24.408
+      }
+    },
+    "timing": {
+      "n": 495,
+      "mean_ms": 0.6947656564759631,
+      "p95_ms": 4.039390000980326,
+      "max_ms": 11.055200000555487,
+      "over200": 0
+    },
+    "first_fail": null,
+    "first_short": null
+  },
+  "normal3000_61102_native": {
+    "config": {
+      "run.sumocfg": "f73b68b32f0f004fb0a4831e8857a4851585b7cd5703230868cb4746a9abc7bf",
+      "road.net.xml": "8208f00ecda4dc305ac19bce97fc74fc5e02555d2125e6fc81129d4fa6a4254a",
+      "flow.rou.xml": "5c7288e2995c2e90d1abe64da5e3299e3cb54e442608d1f23e188275282a770f",
+      "det.add.xml": "598c33d357bf9cd77bec991ac0bc8a539dfa3de9f607369afcb3ee6850aae8a2",
+      "demand.csv": "86de949eb780e236ffaf943400d10cc6c44c4507047b267094c2daaa86aebf92"
+    },
+    "fcd_rows_sha256": "614448aa8e9e1eeedc92266aaf86163c13f55f3263f1508672b004830ae5b6e2",
+    "first": {
+      "dynamic": {
+        "tick": 237,
+        "rear": "R0003",
+        "front": "M0010",
+        "gap": 8.776,
+        "bound": 9.3404,
+        "rear_v": 20.39,
+        "front_v": 24.848
+      }
+    },
+    "timing": null,
+    "first_fail": null,
+    "first_short": null
+  },
+  "normal3000_61102_legacy": {
+    "config": {
+      "run.sumocfg": "f73b68b32f0f004fb0a4831e8857a4851585b7cd5703230868cb4746a9abc7bf",
+      "road.net.xml": "8208f00ecda4dc305ac19bce97fc74fc5e02555d2125e6fc81129d4fa6a4254a",
+      "flow.rou.xml": "5c7288e2995c2e90d1abe64da5e3299e3cb54e442608d1f23e188275282a770f",
+      "det.add.xml": "598c33d357bf9cd77bec991ac0bc8a539dfa3de9f607369afcb3ee6850aae8a2",
+      "demand.csv": "86de949eb780e236ffaf943400d10cc6c44c4507047b267094c2daaa86aebf92"
+    },
+    "fcd_rows_sha256": "2168bb5e2976af28bba532e9036c556e571df4efacf7dcf0daa2e21ab6352448",
+    "first": {
+      "dynamic": {
+        "tick": 2328,
+        "rear": "R0062",
+        "front": "R0061",
+        "gap": 4.302,
+        "bound": 5.4956,
+        "rear_v": 9.71,
+        "front_v": 16.28
+      }
+    },
+    "timing": {
+      "n": 456,
+      "mean_ms": 1.1470767543662013,
+      "p95_ms": 5.6474750008419505,
+      "max_ms": 13.307900000654627,
+      "over200": 0
+    },
+    "first_fail": null,
+    "first_short": null
+  },
+  "normal3000_61102_guard": {
+    "config": {
+      "run.sumocfg": "f73b68b32f0f004fb0a4831e8857a4851585b7cd5703230868cb4746a9abc7bf",
+      "road.net.xml": "8208f00ecda4dc305ac19bce97fc74fc5e02555d2125e6fc81129d4fa6a4254a",
+      "flow.rou.xml": "5c7288e2995c2e90d1abe64da5e3299e3cb54e442608d1f23e188275282a770f",
+      "det.add.xml": "598c33d357bf9cd77bec991ac0bc8a539dfa3de9f607369afcb3ee6850aae8a2",
+      "demand.csv": "86de949eb780e236ffaf943400d10cc6c44c4507047b267094c2daaa86aebf92"
+    },
+    "fcd_rows_sha256": "2168bb5e2976af28bba532e9036c556e571df4efacf7dcf0daa2e21ab6352448",
+    "first": {
+      "dynamic": {
+        "tick": 2328,
+        "rear": "R0062",
+        "front": "R0061",
+        "gap": 4.302,
+        "bound": 5.4956,
+        "rear_v": 9.71,
+        "front_v": 16.28
+      }
+    },
+    "timing": {
+      "n": 456,
+      "mean_ms": 1.1527537280288238,
+      "p95_ms": 5.9703249999074615,
+      "max_ms": 12.380000000121072,
+      "over200": 0
+    },
+    "first_fail": null,
+    "first_short": null
+  },
+  "high4000_61101_native": {
+    "config": {
+      "run.sumocfg": "79dfaf9bdecad8baff4fe5647e86c5c4444642457d0f62e45637785d08403bc1",
+      "road.net.xml": "8208f00ecda4dc305ac19bce97fc74fc5e02555d2125e6fc81129d4fa6a4254a",
+      "flow.rou.xml": "c24216d101c72ab6a4721103ce851a54660f6e1196db093ea8797fe1aa7836c2",
+      "det.add.xml": "598c33d357bf9cd77bec991ac0bc8a539dfa3de9f607369afcb3ee6850aae8a2",
+      "demand.csv": "3ecd6abb8e17b009c6da43f320ee98c0b5ed7d5c261caa85d4b57710a92782b4"
+    },
+    "fcd_rows_sha256": "e3455e26c12780414faa43bdbe460f1ce69a8985b798075bf62cdfcba2b06d09",
+    "first": {
+      "dynamic": {
+        "tick": 403,
+        "rear": "M0050",
+        "front": "R0007",
+        "gap": 7.22,
+        "bound": 7.2474,
+        "rear_v": 14.576,
+        "front_v": 20.135
+      }
+    },
+    "timing": null,
+    "first_fail": null,
+    "first_short": null
+  },
+  "high4000_61101_legacy": {
+    "config": {
+      "run.sumocfg": "79dfaf9bdecad8baff4fe5647e86c5c4444642457d0f62e45637785d08403bc1",
+      "road.net.xml": "8208f00ecda4dc305ac19bce97fc74fc5e02555d2125e6fc81129d4fa6a4254a",
+      "flow.rou.xml": "c24216d101c72ab6a4721103ce851a54660f6e1196db093ea8797fe1aa7836c2",
+      "det.add.xml": "598c33d357bf9cd77bec991ac0bc8a539dfa3de9f607369afcb3ee6850aae8a2",
+      "demand.csv": "3ecd6abb8e17b009c6da43f320ee98c0b5ed7d5c261caa85d4b57710a92782b4"
+    },
+    "fcd_rows_sha256": "5ff98618e178d9bacbcda0fba1ecaeb88cf5eca7b79172df5398d129c86899e2",
+    "first": {
+      "dynamic": {
+        "tick": 1754,
+        "rear": "R0042",
+        "front": "M0343",
+        "gap": 8.298,
+        "bound": 9.4603,
+        "rear_v": 20.723,
+        "front_v": 24.996
+      }
+    },
+    "timing": {
+      "n": 601,
+      "mean_ms": 1.4254831946774067,
+      "p95_ms": 5.47770000048331,
+      "max_ms": 13.15230000182055,
+      "over200": 0
+    },
+    "first_fail": null,
+    "first_short": null
+  },
+  "high4000_61101_guard": {
+    "config": {
+      "run.sumocfg": "79dfaf9bdecad8baff4fe5647e86c5c4444642457d0f62e45637785d08403bc1",
+      "road.net.xml": "8208f00ecda4dc305ac19bce97fc74fc5e02555d2125e6fc81129d4fa6a4254a",
+      "flow.rou.xml": "c24216d101c72ab6a4721103ce851a54660f6e1196db093ea8797fe1aa7836c2",
+      "det.add.xml": "598c33d357bf9cd77bec991ac0bc8a539dfa3de9f607369afcb3ee6850aae8a2",
+      "demand.csv": "3ecd6abb8e17b009c6da43f320ee98c0b5ed7d5c261caa85d4b57710a92782b4"
+    },
+    "fcd_rows_sha256": "5ff98618e178d9bacbcda0fba1ecaeb88cf5eca7b79172df5398d129c86899e2",
+    "first": {
+      "dynamic": {
+        "tick": 1754,
+        "rear": "R0042",
+        "front": "M0343",
+        "gap": 8.298,
+        "bound": 9.4603,
+        "rear_v": 20.723,
+        "front_v": 24.996
+      }
+    },
+    "timing": {
+      "n": 601,
+      "mean_ms": 1.4392813643890092,
+      "p95_ms": 5.455500002426561,
+      "max_ms": 12.807499999325955,
+      "over200": 0
+    },
+    "first_fail": null,
+    "first_short": null
+  },
+  "high4000_61102_native": {
+    "config": {
+      "run.sumocfg": "f73b68b32f0f004fb0a4831e8857a4851585b7cd5703230868cb4746a9abc7bf",
+      "road.net.xml": "8208f00ecda4dc305ac19bce97fc74fc5e02555d2125e6fc81129d4fa6a4254a",
+      "flow.rou.xml": "3e45ddae870684c520cc6ced726ab34f62b3142e7eca0f86101501ffb00c91f1",
+      "det.add.xml": "598c33d357bf9cd77bec991ac0bc8a539dfa3de9f607369afcb3ee6850aae8a2",
+      "demand.csv": "6a0f56d423cf39d8c0459710c4f658be8842b88103812e341e47c466dd502e70"
+    },
+    "fcd_rows_sha256": "5459da29d924a94e1403889d3c3bf1ed2ea144b3fde2b683b049288af61aa71d",
+    "first": {
+      "dynamic": {
+        "tick": 557,
+        "rear": "R0009",
+        "front": "M0070",
+        "gap": 8.646,
+        "bound": 9.4142,
+        "rear_v": 20.595,
+        "front_v": 24.89
+      }
+    },
+    "timing": null,
+    "first_fail": null,
+    "first_short": null
+  },
+  "high4000_61102_legacy": {
+    "config": {
+      "run.sumocfg": "f73b68b32f0f004fb0a4831e8857a4851585b7cd5703230868cb4746a9abc7bf",
+      "road.net.xml": "8208f00ecda4dc305ac19bce97fc74fc5e02555d2125e6fc81129d4fa6a4254a",
+      "flow.rou.xml": "3e45ddae870684c520cc6ced726ab34f62b3142e7eca0f86101501ffb00c91f1",
+      "det.add.xml": "598c33d357bf9cd77bec991ac0bc8a539dfa3de9f607369afcb3ee6850aae8a2",
+      "demand.csv": "6a0f56d423cf39d8c0459710c4f658be8842b88103812e341e47c466dd502e70"
+    },
+    "fcd_rows_sha256": "1b58df0e7501c3bf808ddbac8554b38eafb9318b1dba855938f3f47fe2aa8d06",
+    "first": {
+      "dynamic": {
+        "tick": 555,
+        "rear": "R0009",
+        "front": "M0070",
+        "gap": 8.982,
+        "bound": 9.4372,
+        "rear_v": 20.659,
+        "front_v": 24.891
+      }
+    },
+    "timing": {
+      "n": 435,
+      "mean_ms": 1.9903935631452765,
+      "p95_ms": 6.204320002143494,
+      "max_ms": 13.99449999735225,
+      "over200": 0
+    },
+    "first_fail": null,
+    "first_short": {
+      "n": 2160,
+      "id": "R0053",
+      "lane": "A_0",
+      "x": 227.16204426480795,
+      "v": 15.806414205302389,
+      "a": -1.2000000000683286,
+      "action": "brake",
+      "target": 15.486414205288725,
+      "launch": 0,
+      "room": -2.657466215748491,
+      "feedback": -4.547029425993719,
+      "reason": "reserve",
+      "insufficient": true,
+      "feedback_short": true,
+      "jerk": -4.0,
+      "controller_ms": 0.44859999979962595,
+      "actual": 15.486414205288725,
+      "next_lane": "A_0",
+      "next_y": -3.745000000000001
+    }
+  },
+  "high4000_61102_guard": {
+    "config": {
+      "run.sumocfg": "f73b68b32f0f004fb0a4831e8857a4851585b7cd5703230868cb4746a9abc7bf",
+      "road.net.xml": "8208f00ecda4dc305ac19bce97fc74fc5e02555d2125e6fc81129d4fa6a4254a",
+      "flow.rou.xml": "3e45ddae870684c520cc6ced726ab34f62b3142e7eca0f86101501ffb00c91f1",
+      "det.add.xml": "598c33d357bf9cd77bec991ac0bc8a539dfa3de9f607369afcb3ee6850aae8a2",
+      "demand.csv": "6a0f56d423cf39d8c0459710c4f658be8842b88103812e341e47c466dd502e70"
+    },
+    "fcd_rows_sha256": "f0ef0b4892ac20f6b6f3092be945cc52a6692e1e0c9fdd2e13eed8bfec03541a",
+    "first": {
+      "dynamic": {
+        "tick": 555,
+        "rear": "R0009",
+        "front": "M0070",
+        "gap": 8.982,
+        "bound": 9.4372,
+        "rear_v": 20.659,
+        "front_v": 24.891
+      }
+    },
+    "timing": {
+      "n": 504,
+      "mean_ms": 2.1714140873103003,
+      "p95_ms": 6.11782499745459,
+      "max_ms": 14.790099998208461,
+      "over200": 0
+    },
+    "first_fail": null,
+    "first_short": {
+      "n": 3488,
+      "id": "R0088",
+      "lane": "A_0",
+      "x": 263.4033570141194,
+      "v": 6.175143806487769,
+      "a": -2.469638154150622,
+      "action": "brake",
+      "target": 5.601216175657646,
+      "launch": 0,
+      "room": -4.263294984385743,
+      "feedback": -4.355761978715043,
+      "reason": "reserve",
+      "insufficient": true,
+      "feedback_short": true,
+      "jerk": -4.0,
+      "controller_ms": 0.38810000114608556,
+      "actual": 5.281985471639474,
+      "next_lane": "A_0",
+      "next_y": -3.745000000000001
+    }
+  },
+  "stress5400_61101_native": {
+    "config": {
+      "run.sumocfg": "79dfaf9bdecad8baff4fe5647e86c5c4444642457d0f62e45637785d08403bc1",
+      "road.net.xml": "8208f00ecda4dc305ac19bce97fc74fc5e02555d2125e6fc81129d4fa6a4254a",
+      "flow.rou.xml": "5da09898a3e13fcaa609c2b79e1b599d5348c19a4cf099da67ed6fe832f16683",
+      "det.add.xml": "598c33d357bf9cd77bec991ac0bc8a539dfa3de9f607369afcb3ee6850aae8a2",
+      "demand.csv": "f4b2bccfa35dfbcf0f5ec4b2ee0bcf89f7ab34d6655da8fd3cfa2af352567dc1"
+    },
+    "fcd_rows_sha256": "a5c308166ceb9b933b0fcd8aec8892227ea45fad4aafa4269157e7a28e112266",
+    "first": {
+      "dynamic": {
+        "tick": 1094,
+        "rear": "R0024",
+        "front": "M0256",
+        "gap": 8.966,
+        "bound": 9.4498,
+        "rear_v": 20.694,
+        "front_v": 24.915
+      }
+    },
+    "timing": null,
+    "first_fail": null,
+    "first_short": null
+  },
+  "stress5400_61101_legacy": {
+    "config": {
+      "run.sumocfg": "79dfaf9bdecad8baff4fe5647e86c5c4444642457d0f62e45637785d08403bc1",
+      "road.net.xml": "8208f00ecda4dc305ac19bce97fc74fc5e02555d2125e6fc81129d4fa6a4254a",
+      "flow.rou.xml": "5da09898a3e13fcaa609c2b79e1b599d5348c19a4cf099da67ed6fe832f16683",
+      "det.add.xml": "598c33d357bf9cd77bec991ac0bc8a539dfa3de9f607369afcb3ee6850aae8a2",
+      "demand.csv": "f4b2bccfa35dfbcf0f5ec4b2ee0bcf89f7ab34d6655da8fd3cfa2af352567dc1"
+    },
+    "fcd_rows_sha256": "674c7d8a8110d8793fa878eacaecf750b734fb7c935d0e47c80c532cf5103190",
+    "first": {
+      "dynamic": {
+        "tick": 241,
+        "rear": "M0015",
+        "front": "R0003",
+        "gap": 6.215,
+        "bound": 6.3474,
+        "rear_v": 12.076,
+        "front_v": 16.626
+      }
+    },
+    "timing": {
+      "n": 708,
+      "mean_ms": 2.606008050907665,
+      "p95_ms": 6.565909998062122,
+      "max_ms": 26.077999998960877,
+      "over200": 0
+    },
+    "first_fail": null,
+    "first_short": null
+  },
+  "stress5400_61101_guard": {
+    "config": {
+      "run.sumocfg": "79dfaf9bdecad8baff4fe5647e86c5c4444642457d0f62e45637785d08403bc1",
+      "road.net.xml": "8208f00ecda4dc305ac19bce97fc74fc5e02555d2125e6fc81129d4fa6a4254a",
+      "flow.rou.xml": "5da09898a3e13fcaa609c2b79e1b599d5348c19a4cf099da67ed6fe832f16683",
+      "det.add.xml": "598c33d357bf9cd77bec991ac0bc8a539dfa3de9f607369afcb3ee6850aae8a2",
+      "demand.csv": "f4b2bccfa35dfbcf0f5ec4b2ee0bcf89f7ab34d6655da8fd3cfa2af352567dc1"
+    },
+    "fcd_rows_sha256": "674c7d8a8110d8793fa878eacaecf750b734fb7c935d0e47c80c532cf5103190",
+    "first": {
+      "dynamic": {
+        "tick": 241,
+        "rear": "M0015",
+        "front": "R0003",
+        "gap": 6.215,
+        "bound": 6.3474,
+        "rear_v": 12.076,
+        "front_v": 16.626
+      }
+    },
+    "timing": {
+      "n": 708,
+      "mean_ms": 2.587715536704355,
+      "p95_ms": 6.591760000264911,
+      "max_ms": 14.346500000101514,
+      "over200": 0
+    },
+    "first_fail": null,
+    "first_short": null
+  },
+  "stress5400_61102_native": {
+    "config": {
+      "run.sumocfg": "f73b68b32f0f004fb0a4831e8857a4851585b7cd5703230868cb4746a9abc7bf",
+      "road.net.xml": "8208f00ecda4dc305ac19bce97fc74fc5e02555d2125e6fc81129d4fa6a4254a",
+      "flow.rou.xml": "f3e1e4bf08b53ef9ff77787cb439486758677d6edebc20d95e1cba877fc011c7",
+      "det.add.xml": "598c33d357bf9cd77bec991ac0bc8a539dfa3de9f607369afcb3ee6850aae8a2",
+      "demand.csv": "8ecc30d29a59e799bb738885e73f34e1ae71e8d35a00e0bd460d1fcd0945880f"
+    },
+    "fcd_rows_sha256": "51d81a75acab713948e2900fc260847df0a88192552324925a37283b7c333c13",
+    "first": {
+      "dynamic": {
+        "tick": 1273,
+        "rear": "R0031",
+        "front": "M0322",
+        "gap": 7.837,
+        "bound": 8.1736,
+        "rear_v": 17.149,
+        "front_v": 20.862
+      }
+    },
+    "timing": null,
+    "first_fail": null,
+    "first_short": null
+  },
+  "stress5400_61102_legacy": {
+    "config": {
+      "run.sumocfg": "f73b68b32f0f004fb0a4831e8857a4851585b7cd5703230868cb4746a9abc7bf",
+      "road.net.xml": "8208f00ecda4dc305ac19bce97fc74fc5e02555d2125e6fc81129d4fa6a4254a",
+      "flow.rou.xml": "f3e1e4bf08b53ef9ff77787cb439486758677d6edebc20d95e1cba877fc011c7",
+      "det.add.xml": "598c33d357bf9cd77bec991ac0bc8a539dfa3de9f607369afcb3ee6850aae8a2",
+      "demand.csv": "8ecc30d29a59e799bb738885e73f34e1ae71e8d35a00e0bd460d1fcd0945880f"
+    },
+    "fcd_rows_sha256": "8bc4c870fbc4d1761bb95e7053a77336e4397fbf008ba5cb5442f3338c1170db",
+    "first": {
+      "dynamic": {
+        "tick": 1167,
+        "rear": "M0261",
+        "front": "R0026",
+        "gap": 11.97,
+        "bound": 12.2664,
+        "rear_v": 6.581,
+        "front_v": 0.0
+      }
+    },
+    "timing": {
+      "n": 724,
+      "mean_ms": 4.1890658840051636,
+      "p95_ms": 8.089449999533826,
+      "max_ms": 23.075399996741908,
+      "over200": 0
+    },
+    "first_fail": {
+      "n": 3673,
+      "id": "R0093",
+      "lane": "A_0",
+      "x": 249.09179748296526,
+      "v": 8.516163694936596,
+      "a": -3.484870978907244,
+      "action": "native",
+      "target": null,
+      "launch": 0,
+      "room": 5.688756032060178,
+      "feedback": 5.678379666552781,
+      "pair": [
+        "M0950",
+        "M0954"
+      ],
+      "proposal": "minimum_risk",
+      "reason": "no_stop",
+      "alerts": [
+        [
+          "M1037",
+          2.7948,
+          -31.7881
+        ]
+      ],
+      "veto": [],
+      "failed": true,
+      "ms": 0.9209999989252537,
+      "controller_ms": 1.2259000031917822
+    },
+    "first_short": {
+      "n": 726,
+      "id": "R0015",
+      "lane": "A_0",
+      "x": 227.00361076170276,
+      "v": 15.788137535705175,
+      "a": -1.2000000002990419,
+      "action": "brake",
+      "target": 15.468137535645369,
+      "launch": 0,
+      "room": -2.410666184752904,
+      "feedback": -4.299040240674776,
+      "reason": "reserve",
+      "insufficient": true,
+      "feedback_short": true,
+      "jerk": -4.0,
+      "controller_ms": 0.5350999999791384,
+      "actual": 15.468137535645369,
+      "next_lane": "A_0",
+      "next_y": -3.745000000000001
+    }
+  },
+  "stress5400_61102_guard": {
+    "config": {
+      "run.sumocfg": "f73b68b32f0f004fb0a4831e8857a4851585b7cd5703230868cb4746a9abc7bf",
+      "road.net.xml": "8208f00ecda4dc305ac19bce97fc74fc5e02555d2125e6fc81129d4fa6a4254a",
+      "flow.rou.xml": "f3e1e4bf08b53ef9ff77787cb439486758677d6edebc20d95e1cba877fc011c7",
+      "det.add.xml": "598c33d357bf9cd77bec991ac0bc8a539dfa3de9f607369afcb3ee6850aae8a2",
+      "demand.csv": "8ecc30d29a59e799bb738885e73f34e1ae71e8d35a00e0bd460d1fcd0945880f"
+    },
+    "fcd_rows_sha256": "141b39d24396408093842eca4936abf034eac0cedc8bd95c30d712e57469f379",
+    "first": {
+      "dynamic": {
+        "tick": 1521,
+        "rear": "M0404",
+        "front": "R0037",
+        "gap": 5.073,
+        "bound": 5.7271,
+        "rear_v": 10.353,
+        "front_v": 11.607
+      }
+    },
+    "timing": {
+      "n": 690,
+      "mean_ms": 4.657978550771393,
+      "p95_ms": 8.877464998840878,
+      "max_ms": 15.191099999356084,
+      "over200": 0
+    },
+    "first_fail": null,
+    "first_short": null
+  }
+}
