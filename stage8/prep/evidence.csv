@@ -1,0 +1,11 @@
+key,question,analysis_unit,version,source,script,comparison,decision
+F1,主动接近完成率,1024个配对初态,7.2,stage7/rev72/results/effects.csv,stage7/rev72/analysis72.py,new post-passive,局部开发支持
+F2,目标车响应是否贡献额外增益,相同1024初态,7.2,stage7/rev72/results/effects.csv,stage7/rev72/mechanism.py,new post-post_replay,区间跨零
+F3,在线偏好能否改变最优动作,981个可重规划初态,7.2,stage7/rev72/results/bounds.csv,stage7/rev72/mechanism.py,new one_gain,四动作下未观察到反超
+F4,知道个体与知道群体规律的区别,相同1024初态,7.2,stage7/rev72/results/law.zip,stage7/rev72/law.py,new truth-law,事后诊断未见完成差异
+F5,竞争切入与误报,追加128个聚类初态,7.2,stage7/rev72/results/contrasts.csv,stage7/rev72/adaptive.py,extra retain-mean,无稳定优势
+F6,录段泛化,19及12个录段,7.2,stage7/rev72/results/recordings.csv,stage7/rev72/recordings.py,online-fixed,已看数据未独立确认
+F7,安全和权限,3档各2个同源开发种子,7.2,stage7/rev72/results/native.csv,stage7/rev72/native.py,原生背景参照,安全未通过
+F8,主路流率及延误,6个开发组合,7.1,stage7/rev71/results/pairs.csv,stage7/rev71/report71.py,POST71-NO_PRE62,只报告分档差值
+F9,原始竞争与扩大前距对照,32个重复初态,7.0,stage7/results/roomy.csv,stage7/competition7.py,分层对照,补测须与原组并列
+F10,全路网正式联合验收,0个确认对,7.2,stage7/rev72/results/gate.json,stage7/confirm7.py,FULL_AP-P3_AP,尚无可用结果

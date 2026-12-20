@@ -1,0 +1,49 @@
+{
+  "version": "7.2",
+  "study": "development_only",
+  "preserved_versions": [
+    "7.0",
+    "7.1"
+  ],
+  "formal_stage8_started": false,
+  "stage8_preparation": true,
+  "local_development_ranges": [
+    [
+      710000,
+      711023
+    ],
+    [
+      720000,
+      721023
+    ],
+    [
+      722000,
+      722127
+    ]
+  ],
+  "network_development": [
+    61101,
+    61102
+  ],
+  "new_confirmation_seeds": [],
+  "locked_demand": null,
+  "verified_aliases": {},
+  "safety_pass": false,
+  "joint_pass": false,
+  "confirmation_intervals": null,
+  "evidence": {
+    "active_local": "supported_in_simulation",
+    "response_increment": "uncertain",
+    "online_preference_gain": "unsupported",
+    "competition_superiority": "unsupported",
+    "generalization": "not_independently_verified"
+  },
+  "blocking": [
+    "independent validation and strong planner comparison",
+    "dynamic clearance and static movement",
+    "unverified failure recovery",
+    "full same-authority mapping",
+    "entry capacity confounding",
+    "unrun independent confirmation"
+  ]
+}

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="510" viewBox="0 0 1060 510">
+<title>样本内配对完成率差与初态重抽样区间</title>
+<rect width="1060" height="510" fill="#ffffff"/>
+<g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" fill="#162e44">
+<text x="35" y="45" font-size="26" fill="#162e44" text-anchor="start">主动接近的完成率增益主要保留在固定运动回放中</text>
+<text x="35" y="80" font-size="17" fill="#516273" text-anchor="start">局部合成开发组  ·  同一批 1,024 个初态  ·  完成率差及描述性 95% 区间（百分点）</text>
+<line x1="355" y1="118" x2="355" y2="391" stroke="#75859a" stroke-width="1.5"/>
+<text x="355" y="412" font-size="15" fill="#516273" text-anchor="middle">0</text>
+<line x1="445" y1="118" x2="445" y2="391" stroke="#e4ebf1" stroke-width="1.5"/>
+<text x="445" y="412" font-size="15" fill="#516273" text-anchor="middle">5</text>
+<line x1="535" y1="118" x2="535" y2="391" stroke="#e4ebf1" stroke-width="1.5"/>
+<text x="535" y="412" font-size="15" fill="#516273" text-anchor="middle">10</text>
+<line x1="625" y1="118" x2="625" y2="391" stroke="#e4ebf1" stroke-width="1.5"/>
+<text x="625" y="412" font-size="15" fill="#516273" text-anchor="middle">15</text>
+<line x1="715" y1="118" x2="715" y2="391" stroke="#e4ebf1" stroke-width="1.5"/>
+<text x="715" y="412" font-size="15" fill="#516273" text-anchor="middle">20</text>
+<text x="35" y="151" font-size="17" fill="#162e44" text-anchor="start">主动 − 被动</text>
+<line x1="657.34375" y1="145" x2="746.9921875" y2="145" stroke="#087569" stroke-width="4"/>
+<line x1="657.34375" y1="139" x2="657.34375" y2="151" stroke="#087569" stroke-width="2"/>
+<line x1="746.9921875" y1="139" x2="746.9921875" y2="151" stroke="#087569" stroke-width="2"/>
+<circle cx="701.2890625" cy="145" r="6" fill="#087569"/>
+<text x="812" y="151" font-size="17" fill="#087569" text-anchor="start">+19.24  [16.80, 21.78]</text>
+<text x="35" y="206" font-size="17" fill="#162e44" text-anchor="start">固定目标车运动的主动 − 被动</text>
+<line x1="650.3125" y1="200" x2="738.203125" y2="200" stroke="#087569" stroke-width="4"/>
+<line x1="650.3125" y1="194" x2="650.3125" y2="206" stroke="#087569" stroke-width="2"/>
+<line x1="738.203125" y1="194" x2="738.203125" y2="206" stroke="#087569" stroke-width="2"/>
+<circle cx="694.2578125" cy="200" r="6" fill="#087569"/>
+<text x="812" y="206" font-size="17" fill="#087569" text-anchor="start">+18.85  [16.41, 21.29]</text>
+<text x="35" y="261" font-size="17" fill="#162e44" text-anchor="start">开放响应 − 固定目标车运动</text>
+<line x1="349.7265625" y1="255" x2="374.3359375" y2="255" stroke="#a54a17" stroke-width="4"/>
+<line x1="349.7265625" y1="249" x2="349.7265625" y2="261" stroke="#a54a17" stroke-width="2"/>
+<line x1="374.3359375" y1="249" x2="374.3359375" y2="261" stroke="#a54a17" stroke-width="2"/>
+<circle cx="362.03125" cy="255" r="6" fill="#a54a17"/>
+<text x="812" y="261" font-size="17" fill="#a54a17" text-anchor="start">+0.39  [-0.29, 1.07]</text>
+<text x="35" y="316" font-size="17" fill="#162e44" text-anchor="start">在线更新 − 固定先验</text>
+<line x1="355.0" y1="310" x2="355.0" y2="310" stroke="#a54a17" stroke-width="4"/>
+<line x1="355.0" y1="304" x2="355.0" y2="316" stroke="#a54a17" stroke-width="2"/>
+<circle cx="355.0" cy="310" r="6" fill="#a54a17"/>
+<text x="812" y="316" font-size="17" fill="#a54a17" text-anchor="start">0.00   无完成差异</text>
+<text x="35" y="371" font-size="17" fill="#162e44" text-anchor="start">主动 − 运动外推</text>
+<line x1="398.9453125" y1="365" x2="442.890625" y2="365" stroke="#087569" stroke-width="4"/>
+<line x1="398.9453125" y1="359" x2="398.9453125" y2="371" stroke="#087569" stroke-width="2"/>
+<line x1="442.890625" y1="359" x2="442.890625" y2="371" stroke="#087569" stroke-width="2"/>
+<circle cx="420.0390625" cy="365" r="6" fill="#087569"/>
+<text x="812" y="371" font-size="17" fill="#087569" text-anchor="start">+3.61  [2.44, 4.88]</text>
+<text x="35" y="456" font-size="16" fill="#516273" text-anchor="start">每行是一次单独比较。固定运动回放把目标车前两秒轨迹设为被动组记录，匝道车仍重规划。</text>
+<text x="35" y="484" font-size="16" fill="#516273" text-anchor="start">区间来自按初态配对重抽样 10,000 次。无分歧不证明等效。结果不能外推为真实驾驶人因果效应。</text>
+</g></svg>

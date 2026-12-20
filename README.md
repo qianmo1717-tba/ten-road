@@ -1,5 +1,11 @@
 # 十车道高速公路合流研究
 
+## 第七阶段 · 7.2 核心机制专项研究
+
+[7.2 研究报告](stage7/rev72/README.md) · [技术路线调整](stage7/rev72/roadmap.md) · [复算方法](stage7/rev72/reproduce.md) · [第八阶段前置资料](stage8/prep/README.md)
+
+新增 1,024 个局部开发初态中，主动接近相对被动多完成 197 次，固定目标车运动回放后仍多完成 193 次。在线更新与冻结先验均完成 429 次。正式系统安全和独立联合验收尚未通过，暂缓论文主体定稿。
+
 ## 第七阶段 · 完整实验体系与开发验收
 
 [7.1 针对性优化报告](stage7/rev71/README.md) · [实现核验和复算](stage7/rev71/reproduce.md) · [同条件配对](stage7/rev71/results/pairs.csv) · [确认状态](stage7/rev71/results/gate.json)
