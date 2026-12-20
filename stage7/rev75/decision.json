@@ -1,0 +1,122 @@
+{
+  "phase": "development",
+  "online_geo": {
+    "n": 512,
+    "plus": 15,
+    "minus": 5,
+    "mean": 0.01953125,
+    "interval": [
+      0.00390625,
+      0.037109375
+    ]
+  },
+  "online_fixed": {
+    "n": 512,
+    "plus": 0,
+    "minus": 0,
+    "mean": 0.0,
+    "interval": [
+      0.0,
+      0.0
+    ]
+  },
+  "switches": 52,
+  "external_tracks": 653,
+  "branch": {
+    "4": {
+      "joint": {
+        "cv": 10,
+        "equal": 19,
+        "robust": 19,
+        "tree": 19
+      },
+      "miss": {
+        "cv": 10,
+        "equal": 19,
+        "robust": 17,
+        "tree": 16
+      },
+      "tree_equal": {
+        "n": 128,
+        "plus": 0,
+        "minus": 0,
+        "mean": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "miss_equal": {
+        "n": 128,
+        "plus": 0,
+        "minus": 3,
+        "mean": -0.0234375,
+        "interval": [
+          -0.0546875,
+          0.0
+        ]
+      },
+      "equal_cv": {
+        "n": 128,
+        "plus": 9,
+        "minus": 0,
+        "mean": 0.0703125,
+        "interval": [
+          0.03125,
+          0.1171875
+        ]
+      }
+    },
+    "9": {
+      "joint": {
+        "cv": 10,
+        "equal": 19,
+        "robust": 19,
+        "tree": 19
+      },
+      "miss": {
+        "cv": 10,
+        "equal": 19,
+        "robust": 17,
+        "tree": 16
+      },
+      "tree_equal": {
+        "n": 128,
+        "plus": 0,
+        "minus": 0,
+        "mean": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "miss_equal": {
+        "n": 128,
+        "plus": 0,
+        "minus": 3,
+        "mean": -0.0234375,
+        "interval": [
+          -0.0546875,
+          0.0
+        ]
+      },
+      "equal_cv": {
+        "n": 128,
+        "plus": 9,
+        "minus": 0,
+        "mean": 0.0703125,
+        "interval": [
+          0.03125,
+          0.1171875
+        ]
+      }
+    }
+  },
+  "screen_candidates": [],
+  "safety_pass": false,
+  "formal_implementations_verified": false,
+  "locked_demand": null,
+  "confirmation_seeds": [],
+  "joint_pass": false,
+  "stage8_started": false
+}

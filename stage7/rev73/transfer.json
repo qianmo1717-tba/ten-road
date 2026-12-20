@@ -1,0 +1,150 @@
+{
+  "order": [
+    "noSVO",
+    "fixed",
+    "online",
+    "donor"
+  ],
+  "metrics": [
+    "NLL",
+    "Brier_Y"
+  ],
+  "trajectories-0750am-0805am": {
+    "counts": {
+      "windows": 1311,
+      "updated": 554,
+      "scored": 665,
+      "Y": 176,
+      "changed_prior": 418,
+      "masked_label": 2,
+      "insufficient": 741,
+      "K": 473,
+      "A": 16,
+      "failure": 8,
+      "no_information": 6,
+      "unsupported": 2
+    },
+    "tracks": 229,
+    "scored_tracks": 195,
+    "labels": {
+      "extra_decel_opening": 176,
+      "ambiguous": 566,
+      "following": 371,
+      "ahead": 16,
+      "transition": 13,
+      "other_left": 2,
+      "constrained_other": 45,
+      "constrained": 108,
+      "competing_entry": 14
+    },
+    "scores": [
+      2.812425646210928,
+      2.716054102580822,
+      2.6913383087393536,
+      2.680141076282212,
+      0.19277592131034213,
+      0.19236910474398444,
+      0.19237798259270095,
+      0.19294993188168671
+    ]
+  },
+  "trajectories-0805am-0820am": {
+    "counts": {
+      "windows": 1576,
+      "insufficient": 815,
+      "updated": 738,
+      "scored": 883,
+      "Y": 181,
+      "changed_prior": 609,
+      "masked_label": 4,
+      "K": 688,
+      "A": 11,
+      "no_information": 8,
+      "unsupported": 4,
+      "L": 3,
+      "failure": 11
+    },
+    "tracks": 235,
+    "scored_tracks": 209,
+    "labels": {
+      "ambiguous": 621,
+      "extra_decel_opening": 181,
+      "following": 559,
+      "constrained": 136,
+      "ahead": 11,
+      "vacated": 3,
+      "constrained_other": 42,
+      "transition": 15,
+      "competing_entry": 8
+    },
+    "scores": [
+      2.5078324194426025,
+      2.398265636885172,
+      2.3655663847182358,
+      2.408649360756045,
+      0.1271650553755176,
+      0.1270531747473198,
+      0.12713170148230193,
+      0.1271894529982997
+    ]
+  },
+  "trajectories-0820am-0835am": {
+    "counts": {
+      "windows": 1848,
+      "insufficient": 947,
+      "scored": 1066,
+      "K": 807,
+      "changed_prior": 732,
+      "masked_label": 9,
+      "updated": 861,
+      "Y": 240,
+      "A": 18,
+      "no_information": 12,
+      "unsupported": 9,
+      "failure": 19,
+      "L": 1
+    },
+    "tracks": 274,
+    "scored_tracks": 249,
+    "labels": {
+      "ambiguous": 699,
+      "constrained": 190,
+      "extra_decel_opening": 241,
+      "following": 631,
+      "constrained_other": 54,
+      "competing_entry": 9,
+      "ahead": 18,
+      "transition": 4,
+      "vacated": 1,
+      "other_left": 1
+    },
+    "scores": [
+      1.9773302737088265,
+      1.874632536912124,
+      1.8402994815641216,
+      1.8450924454057926,
+      0.1325525303607356,
+      0.13184260846852416,
+      0.13239296952740306,
+      0.13143415325811153
+    ]
+  },
+  "pooled": [
+    2.396501094683205,
+    2.2934939813221775,
+    2.262555766492726,
+    2.274828859386048,
+    0.14881222249436926,
+    0.14838422428166823,
+    0.14862187079280437,
+    0.14844553836882596
+  ],
+  "online_fixed_0": [
+    -0.036531708901907406,
+    -0.02552777804444341
+  ],
+  "online_fixed_4": [
+    -0.00022220148422386396,
+    0.0007358311308071529
+  ]
+}

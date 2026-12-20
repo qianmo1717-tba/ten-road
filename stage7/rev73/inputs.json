@@ -1,0 +1,12 @@
+{
+  "rule": "US101 10 Hz, feet to metres, front to centre. Each second, lane 7 or 6 after 7 to lane 5 never yet on 7. Speeds >1 m/s. Closest signed ramp minus target in [-8,100] m, one per target. Left 4. No lane offset available, centred, no lateral velocity. Flag other 4 to 5 entries within 60 m. Preserve 4.1 label and speed proxy. Compare pre-update no-SVO/fixed/online and shuffled history. Report all coverage, KYLA NLL floor 1e-9 and Y Brier per track then mean. No fitting.",
+  "sha256": {
+    "trajectories-0750am-0805am.txt": "6676066e5b3e7249b7b003a906b28585202623f5d274938b579b4b836f0668c8",
+    "trajectories-0805am-0820am.txt": "3bae26348f6d8c10ab76df85f52746ee85dea77f65a5d27f19fdfdb2e4d8cc45",
+    "trajectories-0820am-0835am.txt": "409531bfa3c9cde7bdfeb06009bdea14ec1594e1ff8587f043e444c40306c4dc",
+    "model.py": "43e1a1025a5d6f8d3904ca5e7b961b0c81f4340971c7417a176097081eea1465",
+    "weights.json": "432b42e71a5a1e0caabdbedfa83f22189a40d85e184cf623b3b4a329b61b1d53",
+    "response.py": "abeb3ecc2b233235cf92d6fdb16ee478241de20b8fa5c22cecb410a6812eaee5",
+    "fit.json": "a2ae658e39a0a5cf34c038c9da9c1a1f90ecab0792082737de411087f0d0ce87"
+  }
+}

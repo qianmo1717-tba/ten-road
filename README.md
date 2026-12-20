@@ -1,5 +1,11 @@
 # 十车道高速公路合流研究
 
+## 第七阶段 · 7.3 至 7.5 技术验证
+
+[7.3 信息与动作](stage7/rev73/README.md) · [7.4 竞争与安全](stage7/rev74/README.md) · [7.5 准入审核及技术优先级](stage7/rev75/README.md) · [复核与复跑](stage7/rev75/reproduce.md)
+
+完成开发实验和准入审核，独立确认保持关闭。外部轨迹上的四分类预测有改善，在线个体更新尚未产生额外汇入。优先修正入口安全与静止横移，继续验证竞争窗口。第八阶段正式写作暂停。
+
 ## 第七阶段 · 7.2 核心机制专项研究
 
 [7.2 研究报告](stage7/rev72/README.md) · [技术路线调整](stage7/rev72/roadmap.md) · [复算方法](stage7/rev72/reproduce.md) · [第八阶段前置资料](stage8/prep/README.md)
