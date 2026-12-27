@@ -4,6 +4,8 @@
 
 **可以开始第三阶段离线验证。INFO 与 LAYER 仍为 0 / 210，尚未放行全量闭环或正式独立验证。** 不重跑已完成的第二阶段。旧索引、冻结快照和计划模板中的“尚未运行”、NOT_RUN、PLANNED 只描述生成时状态。先读本页、[执行方案第 9 节](work/plan76b/实验执行方案.md)、[2.2 报告](v22/tables/report.md)、[第三阶段运行号](v22/tables/stage3_grid.csv)和[总表](work/plan76b/runs.csv)。
 
+同步查阅 [Harness 审阅材料](../../harness/README.md)，尤其是第二阶段 2.1 的查验与选题建议。逐项对照冻结证据记录采用理由。演示和提案不作为实验结果。
+
 ## 交给新窗口
 
 > 从 https://github.com/qianmo1717-tba/ten-road 的 main 读取 stage7/rev76/START_STAGE3.md，记录实际起点提交并检查后续是否已有第三阶段结果。按交接文件开始第三阶段，先实际执行只读核验、T05 离线单测、时标与身份测试、同状态 C2/C3/C4 动作传导检查，汇报证据和阻塞。保留前两阶段和负结果。未通过前置检查前不要启动 210 次全量运行，禁止使用正式种子。新代码、运行台账、异常与结论另存到 stage7/rev76/stage3，提交到本仓库并回读核验。
@@ -21,6 +23,17 @@ python -B verify_handoff.py --restore
 [文件索引](archive/manifest.json)覆盖本次公开复核副本。源码、冻结权重、关键主表可单独读取。archive 分卷含补充表、逐车记录、图表、历史试跑和异常材料，同内容文件按索引复原。[公开副本处理记录](publication_edits.json)列出删除个人路径、署名之前的摘要。第一阶段的执行索引和各版 README 记录当时工作环境。请在独立工作副本重建，勿把历史打包脚本直接用于新实验。
 
 **归档边界**　公开复核副本不等同于全部原始轨迹。原始文件清单在恢复后的 work/manifest_*.csv、v21/results/files.csv 和 v22/tables/inventory.csv。SHA-256 只能校验文件，不能重建轨迹。[Releases](https://github.com/qianmo1717-tba/ten-road/releases) 只按已发布、摘要吻合的具体分卷认定可用。未取得原始状态时从冻结程序生成独立的开发回放并标明来源，不能声称复核了缺失的原始逐帧记录。第三方原始数据、问卷和凭据不随公开副本提供。
+
+## 按需恢复原始数据
+
+原始状态按 SHA-256 去重。先运行上面的复核副本恢复命令，再把所需的已发布 ZIP 下载到 downloads 目录。[recover_raw.py](recover_raw.py) 依据 8 份实验清单查找同一内容，支持原始工作区或以哈希命名的分卷。只安装标准 Python 即可。
+
+```powershell
+python -B recover_raw.py --match work/raw/ORG-3000-1761001- --suffix states.bin --zip-dir downloads
+python -B recover_raw.py --match work/raw/ORG-3000-1761001- --suffix states.bin --zip-dir downloads --out recovered
+```
+
+第一条仅检查，第二条才写出。也可用 --source 指向已有数据副本。恢复目录应与仓库和源数据分开。缺件返回状态 2，相同文件跳过，已有内容不同立即停止。请按所需运行号筛选，完整展开会占用大量磁盘。仅有清单时无法恢复原始内容。实验运行号、对照关系和统计分母不随去重改变。
 
 ## 前两阶段证据
 
