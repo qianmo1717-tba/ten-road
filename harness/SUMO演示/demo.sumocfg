@@ -1,0 +1,24 @@
+<configuration>
+    <input>
+        <net-file value="road.net.xml"/>
+        <route-files value="flow.rou.xml"/>
+    </input>
+    <time>
+        <begin value="0"/>
+        <end value="240"/>
+        <step-length value="0.2"/>
+        <step-method.ballistic value="true"/>
+    </time>
+    <processing>
+        <time-to-teleport value="-1"/>
+        <time-to-teleport.highways value="-1"/>
+        <collision.action value="warn"/>
+        <lanechange.duration value="3"/>
+    </processing>
+    <report>
+        <no-step-log value="true"/>
+    </report>
+    <random_number>
+        <seed value="61101"/>
+    </random_number>
+</configuration>

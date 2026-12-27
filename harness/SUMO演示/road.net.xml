@@ -1,0 +1,76 @@
+<?xml version='1.0' encoding='utf8'?>
+<net xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="1.20" limitTurnSpeed="5.50" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/net_file.xsd">
+
+    <location netOffset="0.00,0.00" convBoundary="0.00,-18.75,2110.00,18.75" origBoundary="0.00,-18.75,2110.00,18.75" projParameter="!" />
+
+    <edge from="bu" to="bo" priority="-1" length="2110.00" id="B"><lane id="B_0" index="0" allow="passenger truck" speed="27.78" length="2110.00" width="3.75" shape="2110.00,16.875 0.00,16.875" /><lane id="B_1" index="1" allow="passenger truck" speed="27.78" length="2110.00" width="3.75" shape="2110.00,13.125 0.00,13.125" /><lane id="B_2" index="2" allow="passenger truck" speed="27.78" length="2110.00" width="3.75" shape="2110.00,9.375 0.00,9.375" /><lane id="B_3" index="3" allow="passenger" speed="33.33" length="2110.00" width="3.75" shape="2110.00,5.625 0.00,5.625" /><lane id="B_4" index="4" allow="passenger" speed="33.33" length="2110.00" width="3.75" shape="2110.00,1.875 0.00,1.875" /></edge><edge id="A" from="j" to="a" priority="-1" length="270.00">
+        <lane id="A_0" index="0" allow="passenger truck" speed="27.78" length="270.00" width="3.75" acceleration="1" shape="801.50,-20.62 1066.00,-20.62" />
+        <lane id="A_1" index="1" allow="passenger truck" speed="27.78" length="270.00" width="3.75" shape="801.50,-16.88 1066.00,-16.88" />
+        <lane id="A_2" index="2" allow="passenger truck" speed="27.78" length="270.00" width="3.75" shape="801.50,-13.12 1066.00,-13.12" />
+        <lane id="A_3" index="3" allow="passenger truck" speed="27.78" length="270.00" width="3.75" shape="801.50,-9.38 1066.00,-9.38" />
+        <lane id="A_4" index="4" allow="passenger" speed="33.33" length="270.00" width="3.75" shape="801.50,-5.62 1066.00,-5.62" />
+        <lane id="A_5" index="5" allow="passenger" speed="33.33" length="270.00" width="3.75" shape="801.50,-1.88 1066.00,-1.88" />
+    </edge>
+    <edge id="D" from="b" to="k" priority="-1" length="700.00">
+        <lane id="D_0" index="0" allow="passenger truck" speed="27.78" length="700.00" width="3.75" shape="1160.00,-16.88 1860.00,-16.88" />
+        <lane id="D_1" index="1" allow="passenger truck" speed="27.78" length="700.00" width="3.75" shape="1160.00,-13.12 1860.00,-13.12" />
+        <lane id="D_2" index="2" allow="passenger truck" speed="27.78" length="700.00" width="3.75" shape="1160.00,-9.38 1860.00,-9.38" />
+        <lane id="D_3" index="3" allow="passenger" speed="33.33" length="700.00" width="3.75" shape="1160.00,-5.62 1860.00,-5.62" />
+        <lane id="D_4" index="4" allow="passenger" speed="33.33" length="700.00" width="3.75" shape="1160.00,-1.88 1860.00,-1.88" />
+    </edge>
+    <edge id="K" from="k" to="o" priority="-1" length="250.00">
+        <lane id="K_0" index="0" allow="passenger truck" speed="27.78" length="250.00" width="3.75" shape="1860.00,-16.88 2110.00,-16.88" />
+        <lane id="K_1" index="1" allow="passenger truck" speed="27.78" length="250.00" width="3.75" shape="1860.00,-13.12 2110.00,-13.12" />
+        <lane id="K_2" index="2" allow="passenger truck" speed="27.78" length="250.00" width="3.75" shape="1860.00,-9.38 2110.00,-9.38" />
+        <lane id="K_3" index="3" allow="passenger" speed="33.33" length="250.00" width="3.75" shape="1860.00,-5.62 2110.00,-5.62" />
+        <lane id="K_4" index="4" allow="passenger" speed="33.33" length="250.00" width="3.75" shape="1860.00,-1.88 2110.00,-1.88" />
+    </edge>
+    <edge id="R" from="r" to="j" priority="-1" length="300.00" shape="500.00,-18.75 800.00,-18.75">
+        <lane id="R_0" index="0" allow="passenger truck" speed="16.67" length="300.00" width="3.75" shape="500.00,-20.62 798.50,-20.62" />
+    </edge>
+    <edge id="T" from="a" to="b" priority="-1" length="90.00">
+        <lane id="T_0" index="0" allow="passenger truck" speed="27.78" length="90.00" width="3.75" shape="1074.00,-16.88 1160.00,-16.88" />
+        <lane id="T_1" index="1" allow="passenger truck" speed="27.78" length="90.00" width="3.75" shape="1074.00,-13.12 1160.00,-13.12" />
+        <lane id="T_2" index="2" allow="passenger truck" speed="27.78" length="90.00" width="3.75" shape="1074.00,-9.38 1160.00,-9.38" />
+        <lane id="T_3" index="3" allow="passenger" speed="33.33" length="90.00" width="3.75" shape="1074.00,-5.62 1160.00,-5.62" />
+        <lane id="T_4" index="4" allow="passenger" speed="33.33" length="90.00" width="3.75" shape="1074.00,-1.88 1160.00,-1.88" />
+    </edge>
+    <edge id="U" from="u" to="j" priority="-1" length="800.00">
+        <lane id="U_0" index="0" allow="passenger truck" speed="27.78" length="800.00" width="3.75" shape="0.00,-16.88 798.50,-16.88" />
+        <lane id="U_1" index="1" allow="passenger truck" speed="27.78" length="800.00" width="3.75" shape="0.00,-13.12 798.50,-13.12" />
+        <lane id="U_2" index="2" allow="passenger truck" speed="27.78" length="800.00" width="3.75" shape="0.00,-9.38 798.50,-9.38" />
+        <lane id="U_3" index="3" allow="passenger" speed="33.33" length="800.00" width="3.75" shape="0.00,-5.62 798.50,-5.62" />
+        <lane id="U_4" index="4" allow="passenger" speed="33.33" length="800.00" width="3.75" shape="0.00,-1.88 798.50,-1.88" />
+    </edge>
+
+    <junction id="a" type="unregulated" x="1070.00" y="0.00" incLanes="A_0 A_1 A_2 A_3 A_4 A_5" intLanes="" shape="1074.00,0.00 1074.00,-18.75 1066.00,-22.50 1066.00,0.00" />
+    <junction id="b" type="unregulated" x="1160.00" y="0.00" incLanes="T_0 T_1 T_2 T_3 T_4" intLanes="" shape="1160.00,0.00 1160.00,-18.75 1160.00,0.00" />
+    <junction id="j" type="unregulated" x="800.00" y="0.00" incLanes="U_0 U_1 U_2 U_3 U_4 R_0" intLanes="" shape="801.50,0.00 801.50,-22.50 798.50,-22.50 798.50,0.00" />
+    <junction id="k" type="unregulated" x="1860.00" y="0.00" incLanes="D_0 D_1 D_2 D_3 D_4" intLanes="" shape="1860.00,0.00 1860.00,-18.75 1860.00,0.00" />
+    <junction id="o" type="dead_end" x="2110.00" y="0.00" incLanes="K_0 K_1 K_2 K_3 K_4" intLanes="" shape="2110.00,-18.75 2110.00,0.00" />
+    <junction id="r" type="dead_end" x="500.00" y="-18.75" incLanes="" intLanes="" shape="500.00,-18.75 500.00,-22.50" />
+    <junction id="u" type="dead_end" x="0.00" y="0.00" incLanes="" intLanes="" shape="0.00,0.00 0.00,-18.75" />
+
+    <junction id="bu" type="dead_end" x="2110" y="0" incLanes="" intLanes="" shape="2110,0 2110,18.75" /><junction id="bo" type="dead_end" x="0" y="0" incLanes="B_0 B_1 B_2 B_3 B_4" intLanes="" shape="0,0 0,18.75" /><connection from="A" to="T" fromLane="1" toLane="0" dir="s" state="M" />
+    <connection from="A" to="T" fromLane="2" toLane="1" dir="s" state="M" />
+    <connection from="A" to="T" fromLane="3" toLane="2" dir="s" state="M" />
+    <connection from="A" to="T" fromLane="4" toLane="3" dir="s" state="M" />
+    <connection from="A" to="T" fromLane="5" toLane="4" dir="s" state="M" />
+    <connection from="D" to="K" fromLane="0" toLane="0" dir="s" state="M" />
+    <connection from="D" to="K" fromLane="1" toLane="1" dir="s" state="M" />
+    <connection from="D" to="K" fromLane="2" toLane="2" dir="s" state="M" />
+    <connection from="D" to="K" fromLane="3" toLane="3" dir="s" state="M" />
+    <connection from="D" to="K" fromLane="4" toLane="4" dir="s" state="M" />
+    <connection from="R" to="A" fromLane="0" toLane="0" dir="s" state="M" />
+    <connection from="T" to="D" fromLane="0" toLane="0" dir="s" state="M" />
+    <connection from="T" to="D" fromLane="1" toLane="1" dir="s" state="M" />
+    <connection from="T" to="D" fromLane="2" toLane="2" dir="s" state="M" />
+    <connection from="T" to="D" fromLane="3" toLane="3" dir="s" state="M" />
+    <connection from="T" to="D" fromLane="4" toLane="4" dir="s" state="M" />
+    <connection from="U" to="A" fromLane="0" toLane="1" dir="s" state="M" />
+    <connection from="U" to="A" fromLane="1" toLane="2" dir="s" state="M" />
+    <connection from="U" to="A" fromLane="2" toLane="3" dir="s" state="M" />
+    <connection from="U" to="A" fromLane="3" toLane="4" dir="s" state="M" />
+    <connection from="U" to="A" fromLane="4" toLane="5" dir="s" state="M" />
+
+</net>
