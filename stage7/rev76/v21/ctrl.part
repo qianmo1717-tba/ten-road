@@ -1,0 +1,71 @@
+ static string method;
+ static StreamWriter actual,plans;
+ static string Id(Car a){return a==null?"":a.id;}
+ class Choice{
+  public int slot,j,v;
+  public string rear,front;
+  public double t,gap,cost;
+  public bool ok;
+ }
+ static bool Better(Choice x,Choice y){
+  if(!x.ok)return false;
+  if(y==null)return true;
+  if(method=="LARGEST"&&x.gap!=y.gap)return x.gap>y.gap;
+  if(method=="MPC"&&x.cost!=y.cost)return x.cost<y.cost;
+  if(x.t!=y.t)return x.t<y.t;
+  int c=String.CompareOrdinal(x.rear,y.rear);if(c!=0)return c<0;
+  c=String.CompareOrdinal(x.front,y.front);if(c!=0)return c<0;
+  if(x.cost!=y.cost)return x.cost<y.cost;
+  return x.j<y.j;
+ }
+ static double Alternate(Car a,Car b,Car f,double cap,System.Diagnostics.Stopwatch sw){
+  Car rear=null;if(b!=null){Car temp;Pair(b,1,out rear,out temp);}
+  Choice winner=null;int fit=0;
+  List<Choice> list=new List<Choice>();
+  for(int slot=0;slot<(b==null?1:2);slot++){
+   Car lead=slot==0?f:b,back=slot==0?b:rear;
+   for(int j=-1;j<=1;j++){
+    Choice best=null;
+    for(int v=-1;v<=1;v++){
+     // Frozen two-second approach, then up to eight seconds at projected speed.
+     double speed=Clip(a.v+j+v,0,a.limit);
+     double x=a.x+a.v*2+1.5*j+.5*v;
+     if(x+speed*speed/6+3>202&&a.x<185)continue;
+     double t=Clip((65-x)/Math.Max(3,speed),0,8),xm=x+t*speed;
+     double front=lead==null?150:lead.x+lead.v*(2+t)-lead.len-xm;
+     double behind=back==null?150:xm-a.len-back.x-back.v*(2+t);
+     double g1=lead==null?150:front-Need(speed,lead.v);
+     double g2=back==null?150:behind-Need(back.v,speed);
+     double risk=Math.Max(0,10-Math.Min(g1,g2));
+     double cost=1.6*t+.04*risk*risk+.25*Math.Abs(v)+.18*Math.Abs(j)+.1*Math.Max(0,10-speed);
+     bool ok=xm>=a.len&&xm+3.2*speed+10<=230&&speed>=1.6&&g1>0&&g2>0;
+     Choice item=new Choice{slot=slot,j=j,v=v,t=2+t,gap=front+behind,cost=cost,ok=ok,rear=Id(back),front=Id(lead)};
+     if(Better(item,best))best=item;
+    }
+    if(best!=null){
+     fit++;list.Add(best);if(Better(best,winner))winner=best;
+    }
+    options.WriteLine("{0},{1},{2},{3},{4},0,{5:F6}",now,a.id,slot,j,best==null?0:1,best==null?1e9:best.cost);
+   }
+  }
+  sw.Stop();double ms=sw.Elapsed.TotalMilliseconds;if(ms>peak)peak=ms;
+  bool late=ms>200;if(late)timeouts++;
+  double choose=late?-1:winner==null?0:winner.j;
+  double ret=Math.Min(cap,choose);
+  foreach(var z in list)plans.WriteLine("{0},{1},{2},{3},{4},{5},{6},{7},{8},{9},1,{10}",now,a.id,method,z.slot,z.rear,z.front,z.j,z.t,z.gap,z.cost,!late&&z==winner?1:0);
+  dec.WriteLine("{0},{1},{2},{3},{4},{5},{6},0,{7:F3},{8:F6},{9:F4},{10:F4}",now,a.id,Id(b),Id(f),fit,winner==null?-1:winner.slot,choose,winner==null?1e8:winner.cost,ms,ret,a.v);
+  return ret;
+ }
+ public static void Test(){
+  Choice a=new Choice{ok=true,t=3,gap=40,cost=5,rear="M1",front="M2"};
+  Choice b=new Choice{ok=true,t=4,gap=75,cost=6,rear="M0",front="M1"};
+  Choice c=new Choice{ok=true,t=6,gap=60,cost=2,rear="M3",front="M4"};
+  Choice invalid=new Choice{ok=false,t=1,gap=100,cost=0};
+  foreach(string s in new string[]{"FIRST","LARGEST","MPC"}){
+   method=s;Choice best=null;
+   foreach(Choice x in new Choice[]{invalid,b,c,a,invalid})if(Better(x,best))best=x;
+   if(best!=(s=="FIRST"?a:s=="LARGEST"?b:c))throw new Exception("ranking");
+  }
+  method="FIRST";b.t=a.t;if(!Better(b,a))throw new Exception("tie break");
+  Console.WriteLine("FIRST/LARGEST/MPC distinct optimum, rejection and ties: OK");
+ }

@@ -1,0 +1,17 @@
+{
+  "study": "十车道 2.2",
+  "version": "P3.Link2 single-request 2.2",
+  "phase": "DEV",
+  "baseline": "111",
+  "independent_test": false,
+  "INFO_executed": 0,
+  "LAYER_executed": 0,
+  "primary_runs": 180,
+  "pairs": 120,
+  "extra_runs": 51,
+  "protocol": "2fcf558010cdfe7dfdb2c9f6b8165d86bfe676fddb79ddfa6d57bfef6c1de507",
+  "policy": "0958701e04865a7f58aa30196d6fc1f6b993c6cd056462642a9e5cbb86f12c8b",
+  "frozen": "f8cedc393eb52142ca640bba3cae58ebcda94c1c7022d329807a74880991eea9",
+  "python": "3.12.7 | packaged by Anaconda, Inc. | (main, Oct  4 2024, 13:17:27) [MSC v.1929 64 bit (AMD64)]",
+  "timestamp": "2026-12-27"
+}

@@ -1,0 +1,82 @@
+ static StreamWriter ranks;
+ class Bid{
+  public Car owner,target;
+  public int to;
+  public string scheme,key,action;
+  public double value,left;
+ }
+ static List<Bid> bids=new List<Bid>();
+ static double scaleL,scaleW,scaleE;
+ static void QueueBid(Car r,Car b,int to,string s){
+  Car back,front;Pair(b,to,out back,out front);
+  bool lateral=Try(b,to,s,false);
+  string act=lateral?"lateral":s=="S3"&&b.l==1&&b.to<0&&b.requestA>90&&b.v>3?"speed":"blocked";
+  // A speed proposal is only eligible with a safe closing rear under a two-tick deceleration.
+  if(act=="speed"){
+   Car prev,next;Pair(b,b.l,out prev,out next);
+   if(prev!=null){
+    double dist=Gap(prev,b)+.2*(b.v-prev.v)-.01;
+    if(dist<Need(prev.v,b.v-.1)||dist<2+prev.v*prev.v/(prev.truck?5:7)-(b.v-.1)*(b.v-.1)/(b.truck?5:7))act="unsafe";
+   }
+  }
+  if(act=="blocked"||act=="unsafe"){
+   ranks.WriteLine("{0},{1},{2},{3},,,,-1,{4}",now,s,r.id,b.id,act);
+   if(s=="S3"||n%N==0)actions.WriteLine("{0},{1},{2},{3},2,{4},{5},{6}",now,s,b.id,s=="S3"?r.id:"",act,b.l,to);
+   return;
+  }
+  double left=Math.Max(0,(s=="S1"?(r.l>=4?3280:3890):230-3.2*r.v-10)-r.x)/Math.Max(.1,r.v);
+  double benefit=0,delayCost=0,exitBenefit=0,comfort=0;
+  if(s=="S3"){
+   double eta=Clip((65-r.x)/Math.Max(3,r.v),.2,10);
+   double slack=Gap(b,r)+(r.v-b.v)*eta-Need(b.v,r.v);
+   double relief=lateral?Math.Max(0,-slack):.1*(eta-.1);
+   benefit=Math.Min(Math.Max(0,-slack),relief)/Math.Max(1,r.v);
+   delayCost=lateral?0:relief/Math.Max(1,b.v);
+   comfort=lateral?1:.5/(b.truck?2.5:3.5);
+  }else{
+   exitBenefit=1/Math.Max(1,left);
+   delayCost=back==null?0:Math.Max(0,IDM(back,front)-IDM(back,b))*.5/Math.Max(1,back.v);
+   comfort=1;
+  }
+  double val=.30*benefit/scaleL-.25*delayCost/scaleW+.25*exitBenefit/scaleE-.10*comfort-.10;
+  string key=act=="speed"?"A/"+b.id:"L"+to+"/"+(back==null?"-":back.id)+"/"+(front==null?"-":front.id);
+  bids.Add(new Bid{owner=r,target=b,to=to,scheme=s,key=key,action=act,value=val,left=left});
+ }
+ static int Priority(Bid a,Bid b){
+  int k=b.value.CompareTo(a.value);if(k!=0)return k;
+  k=a.left.CompareTo(b.left);if(k!=0)return k;
+  return String.CompareOrdinal(a.owner.id,b.owner.id);
+ }
+ static void Resolve(){
+  if(bids.Count==0)return;
+  bids.Sort(Priority);var used=new HashSet<string>();var spaces=new HashSet<string>();int i=0;
+  foreach(Bid z in bids){
+   Car a=z.target;
+   string outcome=used.Contains(a.id)?"busy":spaces.Contains(z.key)?"space":z.action;
+   if(outcome=="lateral"&&!Try(a,z.to,z.scheme))outcome="recheck";
+   if(outcome=="speed")a.requestA=-.5;
+   if(outcome=="lateral"||outcome=="speed"){used.Add(a.id);spaces.Add(z.key);}
+   ranks.WriteLine("{0},{1},{2},{3},{4},{5:R},{6:R},{7},{8}",now,z.scheme,z.owner.id,a.id,z.key,z.value,z.left,i++,outcome);
+   if(z.scheme=="S3"||n%N==0||outcome=="lateral")actions.WriteLine("{0},{1},{2},{3},2,{4},{5},{6}",now,z.scheme,a.id,z.scheme=="S3"?z.owner.id:"",outcome,a.l,z.to);
+  }
+  bids.Clear();
+ }
+ static double Backup(Car a,double cap,double ms,double selected){
+  if(ms<=200)return selected;
+  timeouts++;
+  double fallback=Math.Min(cap,-1);
+  rollback.WriteLine("{0},{1},{2},{3},{4},{5},{6}",now,a.id,ms,selected,fallback,a.x,a.v);
+  return fallback;
+ }
+ static StreamWriter rollback;
+ public static void Unit(){
+  Car r=new Car("0,0,R00001,R,D,AP,A,1,1,0,0,0,-1,23");
+  Car f=new Car("0,0,R00002,R,D,AP,A,1,1,0,0,0,-1,23");
+  Bid a=new Bid{value=.1,left=5,owner=r},b=new Bid{value=.2,left=9,owner=f};
+  if(Priority(a,b)<=0)throw new Exception("benefit");
+  b.value=.1;if(Priority(a,b)>=0)throw new Exception("time");
+  b.left=5;if(Priority(a,b)>=0)throw new Exception("id");
+  rollback=new StreamWriter(Stream.Null);
+  if(Backup(r,-2,200,1)!=1||Backup(r,-2,201,1)!=-2||Backup(r,1,201,1)!=-1||timeouts!=2)throw new Exception("deadline");
+  Console.WriteLine("priority and deadline unit OK");
+ }

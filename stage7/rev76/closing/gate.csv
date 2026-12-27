@@ -1,0 +1,9 @@
+﻿gate_id,version,test_id,expected,observed,evidence_path,reviewer,verdict,rerun_from
+A01,7.6-P3,输入与版本,18 个运行号，两个开发种子,18 份哈希匹配，未使用正式种子,expected.csv,computed,PASS,A01
+A02,7.6-P3,路网及预约,逐车记录和同源配对,65973 条，所有 39237 个窗内样本可查,summary/P3/cars_all.csv,computed,PASS_SYNTHETIC,A02
+A03,7.6-P3,局部回放,双步长六项,12/12，R0009 为重构，0.05 秒插值,regressions.csv,computed,PASS_LOCAL,A03
+A03,7.6-P3,独立安全审计,无碰撞、净距、停车横移及越限,18 次全部为零,summary/P3/safety.csv,computed,PASS,A03
+A04,7.6-P3,离线训练,隔离冲突和整车切分,14 条隔离，重训 84 行，未取得真实 T07 回执,offline.csv,computed,PASS_DEV_T07_SCENARIO,A04
+A05,7.6-P3,历史与身份,无未来数据用作当期输入,双步长未来扰动一致，历史错配检查通过,matched.csv,computed,PASS_DEV,A05
+A06,7.6-P3,PILOT,18 行，零未决，重放一致,18/18，36/36，0 未决，527 错过,checkP3.log,computed,PASS_DEV,A06
+A06,7.6-P3,组织策略效果,不以试跑证明效果,5400 有入口错过率高，L3 未在原工况触发,summary/P3/groups.csv,computed,REVIEW,A06

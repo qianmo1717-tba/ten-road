@@ -1,0 +1,43 @@
+{
+  "version": "7.6-P3.Link1",
+  "base": "7.6-P3",
+  "purpose": "PILOT replay and B01 switch test only",
+  "status": "development",
+  "ORG_executed": 0,
+  "formal_enabled": false,
+  "experimental_excluded": [
+    "P4A",
+    "P4B"
+  ],
+  "checksums": {
+    "step.cs": "e0e56c2d1f69d91290ddcedc81341fd236b36798fd8bee7982d241ab6f1031d2",
+    "variant_A.cs": "a53972d2ee8ec0f9860d43934bff7f3089db4e995c5d7c4906ea0ac3232b3668",
+    "variant_B.cs": "7b07223cfda6f7d7080fa042be2fb2d0d9f3e35c804189ec011818523992f1f7",
+    "instrument.py": "cd77fb03514249e2430763c426db557d25de6769627ad6a4d0fc58c24793b12f",
+    "variant.py": "9f64c3a75033ee5b3566712ea1d56717e53330624ad1e819ae2f5a058c1d9b96",
+    "switch.py": "1dc52dca22b0daf427e0df1390893e35c2ac1c5a6c9dc8db2b52ec84285acaf5",
+    "probe.py": "1d584f9d0adaa820d2125c4f91f19cc15d10efbff69f32b7d3cf79060a0da839",
+    "diagnose.py": "ef6a7f05e6ac5ee83d6441d3c79ce45f7126ee383b458486b27f8f806d18fb0d",
+    "compare.py": "1fe84328339aff7b171d6735d2ccedf3b1b7697f627a0e4bbc9cf78afd6abbcf",
+    "smoke.py": "26dadc6a99b5c86ef187255eeb32dcb91ea7410f89870130c46349dd0eb432ca",
+    "handoff.py": "11a676cda8ac0e62dbcd9a323ea5aaebebd83fa56108a9847312f678d989eafd",
+    "compile.py": "dd24ce8f3e0fe9ca4facd2a25a29b1d6915f0e2576d5d3e94db876c2d43d39e2",
+    "start.py": "56b151d47b9f77d04a415ef613cd5df1ef355ba53e9c62186f1244655809b08a",
+    "check.cs": "06e398fc386e3e96f0e6efe8bc88347e902d1a23c5ac7ad3d4a5b0170cffff06",
+    "deep.py": "9226a1c3cb410dc50a01aaf02f466f3a12b0321b8fa5955a5d4492bc12dcfa56",
+    "batch.py": "6ca6baef8c14a2869e69a11a7f43bfc67ddf1a897509a0e766802923932425b6",
+    "summarize.py": "e876ab38aba1ca0f1b78940b89cff2089369b9b2a0c690812a3f3e7faf892df1",
+    "road.py": "542c102cf347323f4ff94441e026d9c21caa4409b3b86b48df36ffabb5f54c6a",
+    "sweep.py": "0d2c0ee62e9449b85af4b997e5097c3b039876d716afff0b6006919d4f466d57",
+    "fit.py": "5f950944883746eda796b9e44529cc0a9935bd82936c3b4b8f9d613b0cd0c8c2",
+    "engine.py": "4913ea0c43a681cade8006e5c8532c6d02b0cf3eaef31c249693741c2d5007ad",
+    "prepare.py": "a8963e307bd3d360c2beb19438ab1ebd03429bf6534381620703af9beaec3ded",
+    "stage2_340.csv": "9f220f28ba7dd2dbf44fc64e32016802e215ca3be9c324b8ef18511d0951e1b5",
+    "expected.csv": "9d0f8999282fda7397a7201353407e24884026fb06c4d38ac50c6a0f64af5d5b",
+    "scale.csv": "fa9e6efd9be0e341265cb65197f6621e3b3db6fe8be154266be4acff30a214ff",
+    "weights/0_T04SVO_Transformer_11.pt": "5724d5bd761292cb2c8abc0bc639c4e5fbcec29665283bd6813fa33b50a05e5d",
+    "weights/0_scale.npz": "8aebf4c700d7cba4bf2a73e121a467d76989b37c7b7649efde0c3cd3b5eba163",
+    "plan76b/check_plan.py": "9fbb7527297cecda79090048abafec962668e6243fe5dce2ebd3350d08c7beec",
+    "plan76b/runs.csv": "1a6b5cdbd7ed53f4c433329df0251098cdd51bfac3c9f911b5c0ef5a23f3ca30"
+  }
+}

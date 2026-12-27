@@ -1,0 +1,47 @@
+{
+  "version": "7.6-P3",
+  "scope": "development PILOT replay only",
+  "frozen": true,
+  "formal_enabled": false,
+  "org_launched": false,
+  "primary": "independent IDM/MOBIL/quintic",
+  "historical_reference": "SUMO pilot01 only",
+  "synthetic": true,
+  "seeds": [
+    760101,
+    760102
+  ],
+  "dt": 0.1,
+  "clock": [
+    600,
+    2400,
+    3000
+  ],
+  "horizon": 600,
+  "predictor": "fold 0, T04 SVO Transformer, seed 11, uniform 46-point C2; analytic fallback",
+  "excluded": "quarantine.csv",
+  "timing": "200 ms Tree, cancel on overrun",
+  "L3": "60 s, 300 s hold, 2 consecutive, 5%, projection proxy",
+  "rng": "road.py and step.cs",
+  "scales": "scale.csv; L3 fixed proxy in source, L W E recorded for later use",
+  "checksums": {
+    "step.cs": "382f13779241b2a085400c12822ad7d7fe9ecc4d373062ad99c4a446618e8f06",
+    "engine.py": "4913ea0c43a681cade8006e5c8532c6d02b0cf3eaef31c249693741c2d5007ad",
+    "fit.py": "5f950944883746eda796b9e44529cc0a9935bd82936c3b4b8f9d613b0cd0c8c2",
+    "start.py": "56b151d47b9f77d04a415ef613cd5df1ef355ba53e9c62186f1244655809b08a",
+    "check.cs": "06e398fc386e3e96f0e6efe8bc88347e902d1a23c5ac7ad3d4a5b0170cffff06",
+    "deep.py": "9226a1c3cb410dc50a01aaf02f466f3a12b0321b8fa5955a5d4492bc12dcfa56",
+    "road.py": "542c102cf347323f4ff94441e026d9c21caa4409b3b86b48df36ffabb5f54c6a",
+    "batch.py": "6ca6baef8c14a2869e69a11a7f43bfc67ddf1a897509a0e766802923932425b6",
+    "verify.cs": "8ae9b7bbe36e0ae2ad3dfbf6a3c5d83e083d902287354fa8a9e2b5bac4faf154",
+    "summarize.py": "e876ab38aba1ca0f1b78940b89cff2089369b9b2a0c690812a3f3e7faf892df1",
+    "qa.py": "b800b64ac878dfcb086164ca67bdebda55c04739ac5088f7a3cfb4a71afcd4b1",
+    "weights/0_T04SVO_Transformer_11.pt": "5724d5bd761292cb2c8abc0bc639c4e5fbcec29665283bd6813fa33b50a05e5d",
+    "weights/0_scale.npz": "8aebf4c700d7cba4bf2a73e121a467d76989b37c7b7649efde0c3cd3b5eba163",
+    "scale.csv": "fa9e6efd9be0e341265cb65197f6621e3b3db6fe8be154266be4acff30a214ff",
+    "expected.csv": "9d0f8999282fda7397a7201353407e24884026fb06c4d38ac50c6a0f64af5d5b",
+    "plan76b/design.json": "63a444f5dc2d4394ab5c009c523880532cf0971fdca8d35d4b8b76537fdf99fd",
+    "plan76b/runs.csv": "1a6b5cdbd7ed53f4c433329df0251098cdd51bfac3c9f911b5c0ef5a23f3ca30",
+    "plan76b/check_plan.py": "9fbb7527297cecda79090048abafec962668e6243fe5dce2ebd3350d08c7beec"
+  }
+}

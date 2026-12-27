@@ -1,0 +1,59 @@
+ static string method;
+ static StreamWriter sets,choices,veto,actual;
+ static string Id(Car a){return a==null?"":a.id;}
+ class Item{public int slot,j,v;public string back,front;public double t,gap,c0,ce,p;}
+ static bool Better(Item a,Item b,string policy){
+  if(b==null)return true;
+  if(policy=="LARGEST"&&a.gap!=b.gap)return a.gap>b.gap;
+  if(policy=="MPC"&&a.c0!=b.c0)return a.c0<b.c0;
+  if(policy=="TREE"&&a.ce!=b.ce)return a.ce<b.ce;
+  if(a.t!=b.t)return a.t<b.t;
+  int c=String.CompareOrdinal(a.back,b.back);if(c!=0)return c<0;
+  c=String.CompareOrdinal(a.front,b.front);if(c!=0)return c<0;
+  if(a.c0!=b.c0)return a.c0<b.c0;
+  if(a.j!=b.j)return a.j<b.j;
+  return a.v<b.v;
+ }
+ static string Key(Item z){return z==null?"none":z.slot+"/"+z.j+"/"+z.v;}
+ static bool Attempt(Car a){
+  bool yes=Try(a,1,"merge");
+  if(a.ap)veto.WriteLine("{0},{1},{2},{3},{4}",now,a.id,a.x,a.v,yes?1:0);
+  return yes;
+ }
+ static double Tree(Car a,Car b,Car f,double cap){
+  var sw=System.Diagnostics.Stopwatch.StartNew();Predict(a,b,f);
+  Car rear=null;if(b!=null){Car temp;Pair(b,1,out rear,out temp);}
+  Item tree=null,mpc=null,first=null,largest=null;int count=0;
+  for(int slot=0;slot<(b==null?1:2);slot++){
+   Car lead=slot==0?f:b,back=slot==0?b:rear;
+   for(int j=-1;j<=1;j++){
+    double p=Likelihood(a,back,j);
+    for(int v=-1;v<=1;v++){
+     double speed=Clip(a.v+j+v,0,a.limit),x=a.x+a.v*2+1.5*j+.5*v;
+     if(x+speed*speed/6+3>202&&a.x<185)continue;
+     double t=Clip((65-x)/Math.Max(3,speed),0,8),xm=x+t*speed;
+     double fg=lead==null?150:lead.x+lead.v*(2+t)-lead.len-xm;
+     double bg=back==null?150:xm-a.len-back.x-back.v*(2+t);
+     double g1=lead==null?150:fg-Need(speed,lead.v);
+     double g2=back==null?150:bg-Need(back.v,speed);
+     double gY=back==null?150:bg+1+t-Need(Math.Max(0,back.v-1),speed);
+     if(xm<a.len||xm+3.2*speed+10>230||speed<1.6||Math.Min(g1,Math.Min(g2,gY))<=0)continue;
+     double u=1.6*t+.25*Math.Abs(v)+.18*Math.Abs(j)+.1*Math.Max(0,10-speed);
+     double c0=u+.04*Math.Pow(Math.Max(0,10-Math.Min(g1,g2)),2);
+     double cy=u+.04*Math.Pow(Math.Max(0,10-Math.Min(g1,gY)),2);
+     var z=new Item{slot=slot,j=j,v=v,back=Id(back),front=Id(lead),t=t+2,gap=fg+bg,c0=c0,ce=c0+p*(cy-c0),p=p};
+     if(Better(z,tree,"TREE"))tree=z;if(Better(z,mpc,"MPC"))mpc=z;
+     if(Better(z,first,"FIRST"))first=z;if(Better(z,largest,"LARGEST"))largest=z;
+     count++;
+     sets.WriteLine("{0},{1},{2},{3},{4},{5:R},{6:R},{7:R},{8:R},{9:R}",now,a.id,Key(z),z.back,z.front,z.t,z.gap,z.c0,z.ce,z.p);
+    }
+   }
+  }
+  Item best=method=="TREE"?tree:method=="MPC"?mpc:method=="FIRST"?first:largest;
+  sw.Stop();double ms=sw.Elapsed.TotalMilliseconds;if(ms>peak)peak=ms;
+  double choice=Backup(a,cap,ms,best==null?0:best.j);
+  double ret=Math.Min(cap,choice);
+  choices.WriteLine("{0},{1},{2},{3},{4},{5},{6},{7},{8},{9},{10},{11},{12},{13},{14},{15}",now,a.id,method,count,Key(tree),Key(mpc),Key(first),Key(largest),Key(best),best==null?"":best.back,best==null?"":best.front,cap,a.x,ms,tree==null?0:tree.j,mpc==null?0:mpc.j);
+  dec.WriteLine("{0},{1},{2},{3},{4},{5},{6},{7:F6},{8:F3},{9:F6},{10:F4},{11:F4}",now,a.id,Id(b),Id(f),count,best==null?-1:best.slot,choice,best==null?0:best.p,best==null?1e8:method=="TREE"?best.ce:best.c0,ms,ret,a.v);
+  return ret;
+ }

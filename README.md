@@ -1,5 +1,11 @@
 # 十车道高速公路合流研究
 
+## 7.6 · 十车道第三阶段实验入口
+
+[新窗口交接与复核步骤](stage7/rev76/START_STAGE3.md) · [第一阶段](stage7/rev76/reports/第一阶段_最终验收与第二阶段放行报告.md) · [第二阶段收尾](stage7/rev76/v22/tables/report.md) · [第三阶段配对表](stage7/rev76/v22/tables/stage3_grid.csv)
+
+第一阶段保留 P3 与 P3.Link1，第二阶段完成 340＋280＋180 次开发主运行。第三阶段先做同车信息离线核验，210 个运行号尚未启动。正式独立验证仍关闭。
+
 ## 第七阶段 · 7.3 至 7.5 技术验证
 
 [7.3 信息与动作](stage7/rev73/README.md) · [7.4 竞争与安全](stage7/rev74/README.md) · [7.5 准入审核及技术优先级](stage7/rev75/README.md) · [复核与复跑](stage7/rev75/reproduce.md)

@@ -1,0 +1,76 @@
+ static string rule,scenario;
+ static double threshold;
+ static StreamWriter gaplog;
+ static void GapLog(){
+  int gaps=0; double mean=0,min=1e9; Car prev=null;
+  foreach(Car a in lane[1])if(a.x>=-1000&&a.x<=5200){
+   if(prev!=null){double g=Gap(prev,a);min=Math.Min(min,g);mean+=g;gaps++;}
+   prev=a;
+  }
+  gaplog.WriteLine("{0},{1},{2},{3}",now,gaps,gaps==0?"":(mean/gaps).ToString("F5"),gaps==0?"":min.ToString("F5"));
+ }
+ static string Transition(double rel,bool protect,double observed,int freight,int pendingLC,bool link){
+  if(rule=="PASS"||rule=="MIX")return "fixed";
+  if(!link){hit=0;mode=mode==2?0:mode;return "disconnected";}
+  string why="keep";
+  if(mode!=2){
+   bool want=rule=="SHARE"?(observed>=0&&(mode==0?observed<.35:observed>=.45)):rel>threshold;
+   why=!protect?"protection":!want?(rule=="SHARE"?"share_hold":"gain"):now-hold<300?"hold":"confirmation";
+   hit=want&&protect?hit+1:0;
+   if(now-hold>=300&&hit>=2){
+    if(mode==0){mode=2;clearStart=now;why="closing";}
+    else{mode=0;hold=now;why="open";}
+    hit=0;
+   }
+  }
+  if(mode==2){
+   if(freight+pendingLC==0){mode=1;hold=now;why="passenger";}
+   else if(now-clearStart>=300){mode=0;hold=now;why="expired";}
+   else why="closing";
+  }
+  return why;
+ }
+ static void Review(){
+  double p=0,t=0,slow=0,exit=0,r=0;int hv=0,pt=0,main=0,truck=0;
+  for(int i=cursor-1;i>=0&&demand[i].req>now-300;i--){
+   Car a=demand[i]; if(!a.ramp){main++;if(a.truck)truck++;}
+  }
+  double share=main==0?-1:(double)truck/main;
+  foreach(Car a in active){
+   if(a.truck&&(a.l==3||a.to==3))hv++;
+   if(a.to>=0&&(a.l==3||a.to==3))pt++;
+   if(a.x< -1000)continue;
+   if(a.l==0){r++;continue;}if(a.truck)t++;else p++;
+   if(a.v<14&&a.l<=3)slow++;
+   if(a.visible&&a.exit&&a.x<4200)exit++;
+  }
+  double ym=Cost(true,p,t,slow,r,exit),yp=Cost(false,p,t,slow,r,exit);
+  double cur=mode==1?yp:ym,alt=(mode==1?ym:yp)+.004,rel=(cur-alt)/Math.Max(.001,cur);
+  int pre=mode;double held=now-hold;
+  bool protect=mode==1||(slow<3&&t*1.6/2<65&&exit<45);
+  string why=Transition(rel,protect,share,hv,pt,true);
+  l3.WriteLine("{0},{1},{2:F8},{3:F9},{4:F9},{5:F9},{6},{7},{8},1,{9},{10},{11},{12},{13},{14},{15},{16},{17}",now,pre,share,cur,alt,rel,held,hv,pt,mode,why,scenario,rule,threshold,protect?1:0,hit,pre==2||mode==2||why=="passenger"?now-clearStart:0,main);
+ }
+ static void Must(bool check){if(!check)throw new Exception("L3 test failed");}
+ public static void Test(){
+  foreach(double v in new double[]{.02,.05,.10}){
+   mode=0;hold=0;hit=0;now=300;threshold=v;rule="OPT";
+   Must(Transition(v,true,.2,1,0,true)=="gain");
+   Must(Transition(v+.001,false,.2,1,0,true)=="protection");
+   Must(Transition(v+.001,true,.2,1,0,true)=="confirmation");
+   now+=60;Must(Transition(v+.001,true,.2,1,0,true)=="closing"&&mode==2);
+   now+=60;Must(Transition(0,true,.2,0,1,true)=="closing");
+   now+=240;Must(Transition(0,true,.2,1,0,true)=="expired"&&mode==0);
+  }
+  rule="SHARE";now=900;hold=0;hit=0;
+  Must(Transition(0,true,-1,0,0,true)=="share_hold");
+  Must(Transition(0,true,.35,0,0,true)=="share_hold");
+  Transition(0,true,.349,1,0,true);now+=60;Transition(0,true,.349,1,0,true);
+  Must(mode==2);now+=60;Must(Transition(0,true,.3,0,0,true)=="passenger"&&mode==1);
+  now+=60;Must(Transition(0,true,.45,0,0,true)=="hold");
+  now+=60;Must(Transition(0,true,.45,0,0,false)=="disconnected"&&mode==1);
+  now+=180;Must(Transition(0,true,.45,0,0,true)=="confirmation");
+  now+=60;Must(Transition(0,true,.45,0,0,true)=="open"&&mode==0);
+  rule="PASS";mode=1;Must(Transition(.9,true,.8,0,0,true)=="fixed"&&mode==1);
+  Console.WriteLine("L3 transitions / boundaries / clearance / protection / hold / sign: OK");
+ }
