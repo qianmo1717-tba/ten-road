@@ -32,6 +32,16 @@ python -B verify_handoff.py --restore
 
 [第二阶段去重记录](archive/duplicate_paths.csv.xz)含 13,562 行，按原相对路径、首次去重时保留的副本、字节数、SHA-256 记录。xz 数据的 SHA-256 为 `5f6c0452f4d9b2deeacf5bfc5cace1199d80cb6e4784411c1cce506cae75ac0e`。这是一份历史操作记录，后续已发布的内容可能只在 Releases。以上表格只列已核验的批次，不能据此认定所有轨迹已经上线。
 
+## 按路径查找分卷
+
+截至 2026 年 12 月 28 日，已确认公开的原始轨迹仅为上表 B01 首块。其余 267 卷为传输计划，合计 16,508 份不同内容，压缩前约 155.25 GB。[分卷索引](archive/volume_index.csv.xz) 含首块和计划卷共 34,664 条路径。请在 [Releases](https://github.com/qianmo1717-tba/ten-road/releases) 查找实际附件，草稿、索引和本地打包测试均不算已上传。没有对应附件时须保留本地原件。原日志中的本机路径不公开，[370 项深度检查](archive/deep_checks.csv)保留相对路径、原日志摘要和四个数值，字段顺序见 [deep.cs](work/deep.cs)。
+
+在本目录运行 [recover_volume.py](recover_volume.py)。只传 `--match` 会列出卷名。下载对应 ZIP 后，再加 `--zip-dir` 校验原始内容，用 `--out` 恢复至独立目录。下例会写到 recovered/dev 下。缺卷、摘要不符或已有同名不同内容时，命令返回非零状态。第一阶段以 pilot 为根，第二阶段以 dev 为根。
+
+```powershell
+python -B recover_volume.py --match dev/work/raw/ORG-3000-1761001-UNIF-BASE-S000-MIX-C2-C2-TREE/attempt_01/states.bin --zip-dir downloads --out recovered
+```
+
 ## 按需恢复原始数据
 
 原始状态按 SHA-256 去重。先运行上面的复核副本恢复命令，再把所需的已发布 ZIP 下载到 downloads 目录。[recover_raw.py](recover_raw.py) 依据 8 份实验清单查找同一内容，支持原始工作区或以哈希命名的分卷。只安装标准 Python 即可。
