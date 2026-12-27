@@ -1,0 +1,1312 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="京哈高速十车道先入后出技术方案交互式解读：五车道、六模块、SVO响应、三项策略、两阶段汇入控制与验收。">
+<title>京哈高速十车道 · 先入后出技术方案图解</title>
+<style>
+:root{
+  --ink:#112a3a; --muted:#5c7080; --paper:#f4f0e6; --paper-2:#fbf8ef; --card:#fffdf8;
+  --navy:#0b2233; --navy-2:#113547; --teal:#0d817b; --teal-2:#18a69d; --mint:#c9f0df;
+  --amber:#e38835; --amber-2:#f5b365; --red:#c45743; --line:#d8d4c7; --line-2:#e9e4d8;
+  --shadow:0 20px 60px rgba(16,40,54,.12); --radius:20px;
+  --sans:"Segoe UI","Microsoft YaHei","PingFang SC","Noto Sans SC",sans-serif;
+  --serif:"Noto Serif SC","Source Han Serif SC","STZhongsong","Songti SC","SimSun",serif;
+  --mono:"Cascadia Code","Consolas","SFMono-Regular",monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth; scroll-padding-top:74px}
+body{margin:0;color:var(--ink);background:var(--paper);font-family:var(--sans);line-height:1.8;-webkit-font-smoothing:antialiased}
+button{font:inherit;color:inherit}
+a{color:inherit}
+::selection{background:var(--mint);color:var(--navy)}
+#readbar{position:fixed;left:0;top:0;height:3px;background:linear-gradient(90deg,var(--teal),var(--amber));z-index:100;width:0}
+.topnav{position:fixed;z-index:90;left:0;right:0;top:0;height:62px;display:flex;align-items:center;gap:20px;padding:0 max(18px,calc((100vw - 1180px)/2));background:rgba(11,34,51,.93);border-bottom:1px solid rgba(255,255,255,.11);backdrop-filter:blur(14px);color:#fff}
+.brand{font-weight:800;font-size:14px;letter-spacing:.12em;white-space:nowrap;color:#fff;text-decoration:none}
+.brand i{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:7px;background:var(--teal-2);color:#062126;font-style:normal;margin-right:8px;vertical-align:middle;font-size:14px;letter-spacing:0}
+.topnav nav{display:flex;gap:3px;flex:1;justify-content:flex-end;overflow-x:auto;scrollbar-width:none}
+.topnav nav::-webkit-scrollbar{display:none}
+.nav-link{padding:7px 10px;border-radius:99px;text-decoration:none;color:#c6d7dd;font-size:13px;white-space:nowrap;transition:.25s}
+.nav-link:hover{background:rgba(255,255,255,.08);color:#fff}
+.nav-link.active{background:var(--mint);color:#0b3a3a;font-weight:700}
+.hero{position:relative;overflow:hidden;background:radial-gradient(circle at 75% 25%,rgba(23,140,132,.25),transparent 36%),radial-gradient(circle at 8% 85%,rgba(227,136,53,.18),transparent 35%),linear-gradient(125deg,#071a29 0%,#0c2d3f 55%,#0c383e 100%);color:#eff9f5;padding:122px 24px 0}
+.hero:before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.26;background-image:linear-gradient(rgba(255,255,255,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.07) 1px,transparent 1px);background-size:56px 56px;mask-image:linear-gradient(100deg,transparent 0%,#000 62%,#000 100%)}
+.hero-grid{position:relative;max-width:1180px;margin:auto;display:grid;grid-template-columns:1.02fr .98fr;gap:36px;align-items:center}
+.hero-kicker{display:inline-flex;align-items:center;gap:10px;font-size:12px;letter-spacing:.15em;color:#8edbd0;text-transform:uppercase;margin-bottom:22px}
+.hero-kicker:before{content:"";width:28px;height:1px;background:#57bdb0}
+.hero-title-overline{font-size:12px;color:#8eb7bb;letter-spacing:.03em;margin:0 0 10px;max-width:620px;line-height:1.65}
+.hero h1{font-family:var(--serif);font-weight:900;font-size:clamp(42px,5.55vw,77px);letter-spacing:-.04em;line-height:1.13;margin:0 0 24px}
+.hero h1 em{font-style:normal;color:var(--amber-2)}
+.hero-lead{font-size:18px;color:#c6dddd;max-width:600px;margin:0 0 22px}
+.hero-lead strong{color:#fff}
+.hero-quote{margin:0 0 28px;padding:14px 18px;border-left:2px solid var(--amber-2);background:rgba(255,255,255,.055);max-width:590px;color:#e9f5ef;font-family:var(--serif);font-size:17px;border-radius:0 12px 12px 0}
+.hero-actions{display:flex;gap:11px;flex-wrap:wrap;align-items:center}
+.btn{display:inline-flex;align-items:center;gap:9px;padding:11px 17px;border-radius:99px;text-decoration:none;border:1px solid transparent;font-weight:700;font-size:14px;transition:.25s;cursor:pointer}
+.btn-primary{background:var(--amber);color:#24190d}
+.btn-primary:hover{background:#ffb666;transform:translateY(-2px)}
+.btn-ghost{border-color:rgba(193,232,224,.35);color:#d8efea;background:rgba(255,255,255,.04)}
+.btn-ghost:hover{background:rgba(255,255,255,.1)}
+.hero-meta{margin-top:24px;font-size:12px;color:#85a8b1;letter-spacing:.04em}
+.hero-visual{position:relative;padding:10px 0 12px}
+.road-frame{background:rgba(4,19,29,.52);border:1px solid rgba(142,220,207,.24);border-radius:24px;box-shadow:0 24px 70px rgba(0,0,0,.2);padding:14px 8px 8px;position:relative;overflow:hidden}
+.road-frame:after{content:"动画示意";position:absolute;right:17px;top:15px;font-size:10px;letter-spacing:.14em;color:#7ea5af}
+.hero-road{width:100%;height:auto;display:block}
+.hero-road text{font-family:var(--sans)}
+.road-legend{display:flex;flex-wrap:wrap;gap:14px;font-size:12px;color:#9dc0c4;margin:10px 6px 0}
+.road-legend span{display:inline-flex;gap:6px;align-items:center}
+.road-legend i{width:18px;height:4px;border-radius:10px;display:inline-block}
+.road-tools{display:flex;gap:10px;align-items:center;margin:12px 6px 0;flex-wrap:wrap}
+.mini-btn{border:1px solid rgba(171,226,215,.35);background:rgba(11,34,51,.65);color:#d6efeb;font-size:12px;padding:6px 10px;border-radius:99px;cursor:pointer}
+.mini-btn:hover{background:rgba(255,255,255,.1)}
+.hero-stats{position:relative;max-width:1180px;margin:30px auto 0;display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid rgba(208,243,236,.2)}
+.stat{padding:18px 18px 24px 0}
+.stat + .stat{padding-left:24px;border-left:1px solid rgba(208,243,236,.13)}
+.stat b{display:block;color:#fff;font-weight:800;font-size:27px;letter-spacing:-.02em;line-height:1.2}
+.stat b small{font-size:14px;font-weight:600;color:#8fd9d0;letter-spacing:0}
+.stat span{display:block;font-size:12px;color:#94b5bc;margin-top:5px}
+.scroll-cue{display:flex;justify-content:center;gap:8px;color:#7ea5af;font-size:12px;padding:4px 0 25px;letter-spacing:.08em}
+.wrap{max-width:1180px;margin:0 auto}
+.section{padding:96px 24px}
+.section.alt{background:linear-gradient(180deg,rgba(255,253,248,.68),rgba(255,253,248,.38))}
+.section.dark{background:var(--navy);color:#e6f2ee}
+.section.dark .lead{color:#b8d0d2}
+.section.dark .kicker{color:#88d7cc}
+.section.dark .section-num{color:#85b8bc;border-color:rgba(178,233,223,.28);background:rgba(255,255,255,.04)}
+.sec-head{display:grid;grid-template-columns:64px 1fr;gap:20px;margin-bottom:34px}
+.section-num{display:grid;place-items:center;align-self:start;border:1px solid var(--line);border-radius:50%;width:52px;height:52px;color:var(--teal);font-weight:800;font-size:14px;background:rgba(255,255,255,.25);margin-top:5px}
+.kicker{font-size:12px;letter-spacing:.14em;color:var(--teal);font-weight:700;margin:0 0 7px}
+h2{font-family:var(--serif);font-size:clamp(29px,3.2vw,45px);line-height:1.28;letter-spacing:-.02em;margin:0 0 14px}
+h3{font-size:20px;line-height:1.45;margin:0 0 8px}
+.lead{font-size:18px;color:#344e5c;max-width:900px;margin:0}
+.small{font-size:13px;color:var(--muted);line-height:1.72}
+.tiny{font-size:12px;color:var(--muted);line-height:1.65}
+.kw{color:var(--teal);font-weight:750}
+.kw-amber{color:#b46524;font-weight:750}
+.callout{display:flex;gap:14px;align-items:flex-start;border:1px solid #d8d3c3;background:rgba(255,253,247,.7);border-radius:16px;padding:16px 18px;margin-top:22px}
+.callout .mark{flex:none;background:var(--amber);color:#2d1e0b;border-radius:50%;width:26px;height:26px;display:grid;place-items:center;font-weight:800;font-size:13px;margin-top:2px}
+.callout.teal{border-color:#b7d7ce;background:#eef8f3}
+.callout.teal .mark{background:var(--teal);color:#f3fffc}
+.callout.darknote{border-color:rgba(170,226,217,.25);background:rgba(255,255,255,.06);color:#d3e6e1}
+.callout.darknote .mark{background:#1b897f;color:#effffb}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.grid4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line-2);border-radius:var(--radius);padding:22px;box-shadow:0 8px 30px rgba(21,44,56,.045);position:relative}
+.card.soft{background:rgba(255,253,247,.58)}
+.section.dark .card{background:rgba(255,255,255,.055);border-color:rgba(153,219,211,.19);box-shadow:none}
+.tag{display:inline-flex;align-items:center;gap:6px;border-radius:99px;padding:3px 9px;font-size:11px;letter-spacing:.06em;font-weight:750;border:1px solid #bfd7d0;color:#136c65;background:#e9f7f2;text-transform:uppercase}
+.tag.amber{border-color:#e6c69d;color:#9b551b;background:#fff4e5}
+.tag.red{border-color:#e0b8af;color:#9c3e2e;background:#fff1ee}
+.tag.navy{border-color:rgba(165,224,216,.35);color:#a5e3da;background:rgba(255,255,255,.06)}
+.tags{display:flex;gap:7px;flex-wrap:wrap}
+.kv{display:flex;flex-wrap:wrap;gap:8px 20px;margin:14px 0 0}
+.kv span{font-size:13px;color:var(--muted)}
+.kv b{color:var(--ink);font-weight:700}
+hr.soft{border:0;border-top:1px solid var(--line-2);margin:28px 0}
+.reveal{transition:opacity .72s cubic-bezier(.2,.7,.2,1),transform .72s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s)}
+.js .reveal{opacity:0;transform:translateY(22px)}
+.js .reveal.in{opacity:1;transform:none}
+/* journey */
+.journey{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin:28px 0 0;position:relative}
+.journey:before{content:"";position:absolute;left:4%;right:4%;top:26px;height:2px;background:linear-gradient(90deg,var(--teal),var(--amber));opacity:.45}
+.j-stage{position:relative;padding-top:52px}
+.j-stage:before{content:"";position:absolute;top:19px;left:15px;width:16px;height:16px;border-radius:50%;background:var(--paper);border:3px solid var(--teal);box-shadow:0 0 0 4px var(--paper);transition:.3s}
+.j-stage:after{content:"";position:absolute;top:29px;left:34px;right:-4px;height:1px;background:var(--line-2)}
+.j-stage:last-child:after{display:none}
+.j-stage:nth-child(2):before{border-color:#1a9188}
+.j-stage:nth-child(4):before{border-color:var(--amber)}
+.j-stage .jime{position:absolute;top:0;left:15px;font-family:var(--mono);font-size:12px;font-weight:700;color:var(--teal);white-space:nowrap}
+.j-stage:nth-child(4) .jime{color:#b15d20}
+.j-card{background:var(--card);border:1px solid var(--line-2);border-radius:14px;padding:15px 14px;min-height:167px}
+.j-card h3{font-size:16px;margin-bottom:4px}
+.j-card p{margin:0;color:var(--muted);font-size:13px;line-height:1.68}
+.j-card .len{font-family:var(--mono);font-size:11px;color:#927c5c}
+.j-stage:hover:before{transform:scale(1.25);background:var(--teal)}
+.j-stat{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:22px}
+.fact{border-top:2px solid var(--teal);padding:14px 4px 2px}
+.fact b{display:block;font-family:var(--serif);font-size:21px}
+.fact span{font-size:13px;color:var(--muted)}
+/* lane stack */
+.lane-wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:26px;align-items:center}
+.lane-stack{--lane-bg:#e3e9e8;background:#163c49;border-radius:22px;padding:18px;box-shadow:inset 0 0 0 1px rgba(255,255,255,.07);position:relative;overflow:hidden}
+.lane-stack:before{content:"内侧 / 中央分隔带";position:absolute;left:20px;top:6px;font-size:10px;letter-spacing:.1em;color:#9dc0c5}
+.lane-stack:after{content:"外侧 / 入口匝道";position:absolute;left:20px;bottom:5px;font-size:10px;letter-spacing:.1em;color:#9dc0c5}
+.lanes{margin:22px 0 17px;display:grid;gap:6px}
+.lane{height:57px;border-radius:9px;display:flex;align-items:center;gap:12px;padding:0 16px;color:#15313c;background:var(--lane-bg);position:relative;overflow:hidden;transition:background .4s,transform .4s}
+.lane:nth-child(odd){background:#d8e4e3}
+.lane b{font-family:var(--mono);font-size:18px;min-width:31px}
+.lane .role{font-weight:700;font-size:14px}
+.lane .mini{margin-left:auto;display:flex;gap:5px}
+.lane .veh{font-size:11px;padding:2px 8px;border-radius:20px;background:#fffaf0;border:1px solid rgba(16,45,55,.12);white-space:nowrap}
+.lane .veh.truck{background:#e8e1d0}
+.lane.l3{background:linear-gradient(90deg,#7bd1bd,#a6e5d1);border:1px solid #298779;box-shadow:0 0 0 2px rgba(41,135,121,.12)}
+.lane.l3[data-mode="passenger"]{background:linear-gradient(90deg,#ffd09a,#ffe1b8);border-color:#cf7e34;box-shadow:0 0 0 2px rgba(207,126,52,.18)}
+.lane.l3 .role{font-size:13px}
+.lane.l3 .veh{background:#fffef7}
+.lane.l3[data-mode="passenger"] .veh.truck{display:none}
+.lane.l3 .veh.truck{display:inline-block}
+.seg{display:inline-flex;background:#ebe5d6;padding:4px;border-radius:99px;gap:2px;margin-top:16px}
+.seg button{border:0;background:transparent;border-radius:99px;padding:7px 12px;font-size:12px;cursor:pointer;color:#5c655f}
+.seg button[aria-pressed="true"]{background:var(--navy);color:#fff;box-shadow:0 4px 12px rgba(11,34,51,.18)}
+.l3-note{min-height:57px;margin-top:12px;font-size:13px;color:var(--muted)}
+.l3-note strong{color:var(--ink)}
+.lane-stack .l3-note{color:#bcdddf}
+.lane-stack .l3-note strong{color:#f4fcf8}
+.side-panel h3{font-family:var(--serif);font-size:29px}
+.stack-list{display:grid;gap:9px;margin:16px 0 0}
+.stack-item{display:flex;gap:11px;align-items:flex-start;padding:12px 14px;background:rgba(255,253,247,.5);border:1px solid var(--line-2);border-radius:12px}
+.stack-item b{font-family:var(--mono);color:var(--teal);font-size:12px;white-space:nowrap;padding-top:2px}
+.stack-item span{font-size:13px;color:#354f5d}
+/* preview table */
+.section-split{margin-top:52px;padding-top:40px;border-top:1px solid var(--line)}
+.table-wrap{overflow-x:auto;border:1px solid var(--line-2);border-radius:14px;background:rgba(255,253,248,.72)}
+table{border-collapse:collapse;width:100%;font-size:13px;line-height:1.65}
+th,td{padding:11px 13px;text-align:left;vertical-align:top;border-bottom:1px solid #e7e1d4}
+th{background:#e9f1ed;color:#145f5b;font-size:12px;letter-spacing:.02em;white-space:nowrap}
+tr:last-child td{border-bottom:0}
+td:first-child{font-weight:700;color:#22424e}
+.table-narrow{min-width:760px}
+.road-timeline{margin-top:32px;padding:24px 25px 22px;border-radius:20px;background:#102b3f;color:#e8f2ed;overflow:hidden;position:relative}
+.timeline-head{display:flex;justify-content:space-between;gap:15px;align-items:center;margin-bottom:22px}
+.timeline-head h3{margin:0;font-family:var(--serif);font-size:22px}
+.timeline-head span{font-size:11px;color:#8bb4b9;letter-spacing:.08em}
+.tl-rail{position:relative;display:grid;grid-template-columns:repeat(5,1fr);gap:10px}
+.tl-rail:before{content:"";position:absolute;top:21px;left:4%;right:4%;height:2px;background:linear-gradient(90deg,#1ea69e,#e79545);opacity:.7}
+.tl-point{position:relative;padding-top:45px;text-align:center}
+.tl-point:before{content:"";position:absolute;left:50%;top:13px;transform:translateX(-50%);width:17px;height:17px;border-radius:50%;background:#102b3f;border:4px solid #2cb7ac;box-sizing:content-box;z-index:1}
+.tl-point:nth-child(4):before,.tl-point:nth-child(5):before{border-color:#e79545}
+.tl-point b{display:block;font-family:var(--mono);font-size:15px;color:#fff}
+.tl-point span{display:block;font-size:12px;color:#a8c9cb;line-height:1.5;margin-top:3px}
+.tl-point .m{font-size:10px;color:#7aadb1;font-family:var(--mono);display:block;margin-top:6px}
+.tl-caption{margin:14px 0 0;font-size:12px;color:#bdd6d5}
+/* module rail */
+.module-layout{display:grid;grid-template-columns:1.12fr .88fr;gap:24px;align-items:start}
+.module-rail{display:grid;grid-template-columns:repeat(3,1fr);gap:9px}
+.module-btn{background:rgba(255,255,255,.06);border:1px solid rgba(155,221,212,.22);border-radius:15px;padding:15px 14px 14px;color:#d7e9e5;text-align:left;cursor:pointer;transition:.25s;position:relative}
+.module-btn:hover{background:rgba(255,255,255,.11)}
+.module-btn b{font-family:var(--mono);font-size:12px;color:#7ad4c6;display:block;margin-bottom:5px;letter-spacing:.06em}
+.module-btn strong{display:block;font-size:16px}
+.module-btn span{display:block;font-size:11px;color:#94b7bd;margin-top:4px}
+.module-btn[aria-selected="true"]{background:var(--mint);border-color:var(--mint);color:#0e2f35;box-shadow:0 8px 28px rgba(0,0,0,.16);transform:translateY(-2px)}
+.module-btn[aria-selected="true"] b{color:#0a7c74}.module-btn[aria-selected="true"] span{color:#446b66}
+.module-panel{min-height:270px;background:rgba(7,22,33,.52);border:1px solid rgba(169,226,217,.23);border-radius:20px;padding:24px;position:relative;overflow:hidden}
+.module-panel:before{content:attr(data-watermark);position:absolute;right:18px;bottom:-23px;font-family:var(--mono);font-weight:800;font-size:112px;color:rgba(255,255,255,.045);letter-spacing:-.07em}
+.module-panel .mtop{display:flex;align-items:center;gap:9px;margin-bottom:11px}
+.module-panel .mtop b{font-family:var(--mono);color:#87dace;font-size:13px}
+.module-panel h3{font-family:var(--serif);font-size:29px;position:relative}
+.module-panel p{position:relative;color:#bfd7d7;font-size:14px;line-height:1.82;margin:0 0 17px}
+.meta-pair{display:grid;grid-template-columns:1fr 1fr;gap:12px;position:relative}
+.meta-box{padding:12px 13px;border-radius:12px;background:rgba(255,255,255,.055);border:1px solid rgba(176,226,220,.15)}
+.meta-box small{display:block;color:#7fabb0;font-size:10px;letter-spacing:.08em;margin-bottom:3px}
+.meta-box span{font-size:13px;color:#e6f2ed}
+.module-flow{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin-top:18px;color:#a5c6c8;font-size:12px}
+.module-flow i{font-style:normal;color:#5bb3aa}
+.module-foot{margin-top:19px;font-size:12px;color:#a9c7c8}
+/* yield section */
+.split-label{display:flex;align-items:center;gap:10px;margin-bottom:12px}
+.split-label b{font-family:var(--mono);color:var(--teal);font-size:13px}
+.yield-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:20px}
+.scenario{padding:19px;border-radius:16px;border:1px solid var(--line-2);background:rgba(255,253,248,.58);position:relative;overflow:hidden}
+.scenario h3{font-size:18px;margin-bottom:6px}
+.scenario p{font-size:13px;color:var(--muted);margin:0}
+.scenario .flowmini{margin:12px 0 11px;height:82px;border-radius:11px;background:#edf1ea;position:relative;overflow:hidden}
+.flowmini .fl{position:absolute;height:28px;border-radius:8px;padding:0 10px;display:flex;align-items:center;font-size:11px;font-weight:800;letter-spacing:.02em;top:14px;font-family:var(--mono)}
+.flowmini .fl.P{left:20%;background:#173e4e;color:#e5f5f1}
+.flowmini .fl.F{left:46%;background:#3d7c79;color:#fff}
+.flowmini .fl.R{left:8%;top:48px;background:var(--amber);color:#281a08}
+.flowmini .dash{position:absolute;top:30px;left:63%;height:1px;border-top:2px dashed #819b98;right:9%;transition:.4s}
+.scenario.good .flowmini .F{animation:freely 2.8s ease-in-out infinite}
+.scenario.bad .flowmini .P:after{content:"刹车";position:absolute;left:-9px;top:30px;background:#d06049;color:#fff;padding:1px 6px;border-radius:5px;font-size:10px;font-weight:700;letter-spacing:0}
+@keyframes freely{0%,100%{transform:translateX(0)}50%{transform:translateX(13px)}}
+.svo-panel{margin-top:26px;background:var(--navy);color:#edf8f3;border-radius:24px;padding:27px;overflow:hidden;position:relative}
+.svo-panel:after{content:"";position:absolute;right:-90px;bottom:-120px;width:400px;height:400px;border:1px solid rgba(126,220,205,.15);border-radius:50%;box-shadow:0 0 0 45px rgba(126,220,205,.03),0 0 0 90px rgba(126,220,205,.025);pointer-events:none}
+.svo-top{display:grid;grid-template-columns:.86fr 1.14fr;gap:26px;align-items:center;position:relative;z-index:1}
+.svo-panel .kicker{color:#8ddcd1}
+.svo-panel h3{font-family:var(--serif);font-size:30px;margin-bottom:8px}
+.svo-panel p{color:#bcd5d4;font-size:14px}
+.cost-row{display:flex;align-items:center;gap:9px;margin:8px 0;font-size:13px}
+.cost-row .name{width:55px;color:#eff9f5;font-weight:700;font-family:var(--mono)}
+.costbar{height:12px;border-radius:10px;background:#385b68;overflow:hidden;flex:1;display:flex}
+.costbar i{display:block;height:100%;background:#52c3b6}
+.costbar.amber i{background:#f2a04c}
+.cost-row small{width:46px;text-align:right;color:#b7d5d4;font-size:11px}
+.svo-control{background:rgba(255,255,255,.055);border:1px solid rgba(165,222,216,.19);border-radius:17px;padding:18px}
+.svo-value{display:flex;align-items:flex-end;justify-content:space-between;gap:14px}
+.theta-box{display:flex;align-items:baseline;gap:5px}
+.theta-box .big{font-family:var(--mono);font-weight:800;font-size:54px;line-height:1;color:var(--amber-2);letter-spacing:-.05em}
+.theta-box .deg{color:#9cc4c7;font-family:var(--mono)}
+.p-box{text-align:right}
+.p-box .big{font-family:var(--mono);font-weight:800;font-size:38px;line-height:1.1;color:#8ee9d5}
+.p-box small{display:block;color:#9ac1c3;font-size:11px;letter-spacing:.05em}
+input[type=range]{width:100%;accent-color:var(--amber);margin:17px 0 3px;cursor:pointer}
+.range-labels{display:flex;justify-content:space-between;font-size:11px;color:#8cabae;font-family:var(--mono)}
+.svo-panel .svo-chart{margin:20px 2px 0;border-top:1px solid rgba(177,227,219,.15);padding-top:15px;position:relative;z-index:1}
+.svo-curve{width:100%;height:auto;display:block}
+.svo-curve text{font-family:var(--mono);font-size:10px;fill:#8fb8b8}
+.svo-curve .axis{stroke:rgba(191,229,223,.24);stroke-width:1}
+.svo-curve .gridline{stroke:rgba(191,229,223,.1);stroke-width:1;stroke-dasharray:3 6}
+.svo-curve .curve{fill:none;stroke:#8ae3d0;stroke-width:3.5;stroke-linecap:round}
+.svo-curve .crit{stroke:#f4a652;stroke-width:1;stroke-dasharray:5 5}
+.svo-curve .dot{fill:#f4a652;stroke:#0e2c39;stroke-width:3}
+.svo-curve .crit-label{fill:#f4c28c;font-size:11px}
+.svo-note{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:18px;position:relative;z-index:1}
+.mini-note{padding:11px 13px;border:1px solid rgba(164,220,212,.18);background:rgba(255,255,255,.045);border-radius:11px}
+.mini-note b{display:block;font-family:var(--mono);font-size:20px;color:#f5c487}
+.mini-note span{font-size:11px;color:#a6c8c8}
+.model-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin-top:22px}
+.model-card{background:var(--card);border:1px solid var(--line-2);border-radius:16px;padding:18px}
+.model-card .num{font-family:var(--mono);color:var(--teal);font-weight:800;font-size:12px;letter-spacing:.06em}
+.model-card h3{font-size:17px;margin:5px 0 6px}
+.model-card p{font-size:13px;color:var(--muted);margin:0}
+.formula{margin:14px 0 0;padding:13px 15px;background:#f1eee3;border-left:3px solid var(--teal);border-radius:0 10px 10px 0;font-family:var(--mono);font-size:13px;line-height:1.8;color:#254351;overflow-x:auto}
+.formula.dark{background:rgba(255,255,255,.06);border-left-color:var(--amber);color:#d6efea}
+.demo-note{margin-top:18px;border-color:#e0c49d;background:#fff5e6}
+.demo-note .mark{background:var(--amber);color:#301e08}
+/* strategy toggles */
+.strategy-board{display:grid;grid-template-columns:1.1fr .9fr;gap:22px;margin-top:25px;align-items:start}
+.strategy-list{display:grid;gap:11px}
+.switch{display:grid;grid-template-columns:42px 1fr auto;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line-2);border-radius:16px;padding:16px 16px;cursor:pointer;text-align:left;transition:.25s;width:100%}
+.switch:hover{border-color:#abcac3}
+.switch .sicon{width:42px;height:42px;border-radius:12px;background:#e1efeb;color:var(--teal);display:grid;place-items:center;font-family:var(--mono);font-weight:800;font-size:15px;transition:.25s}
+.switch b{display:block;font-size:16px;line-height:1.37}
+.switch span.d{display:block;font-size:12px;color:var(--muted);margin-top:2px;line-height:1.5}
+.switch .dotsw{width:38px;height:22px;border-radius:99px;background:#d7d7cf;position:relative;transition:.25s}
+.switch .dotsw:after{content:"";width:16px;height:16px;border-radius:50%;background:#fff;position:absolute;top:3px;left:3px;box-shadow:0 2px 4px rgba(0,0,0,.15);transition:.25s}
+.switch[aria-pressed="true"]{border-color:#2e9a8d;box-shadow:0 12px 30px rgba(22,110,99,.1)}
+.switch[aria-pressed="true"] .sicon{background:var(--teal);color:#fff}
+.switch[aria-pressed="true"] .dotsw{background:var(--teal)}
+.switch[aria-pressed="true"] .dotsw:after{left:19px}
+.strategy-result{position:sticky;top:86px;background:var(--navy);color:#e8f4ef;border-radius:22px;padding:23px;overflow:hidden}
+.code-row{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:18px;border-bottom:1px solid rgba(170,225,218,.16);padding-bottom:15px}
+.code-row small{font-size:11px;color:#8fb8ba;display:block;line-height:1.3}
+.code{font-family:var(--mono);font-weight:800;font-size:53px;line-height:1;letter-spacing:.08em;color:var(--amber-2)}
+.code small{display:inline-block;vertical-align:middle;font-family:var(--sans);font-size:11px;letter-spacing:.1em;color:#9bc9c6;font-weight:500;margin-left:7px}
+.strategy-result h3{font-family:var(--serif);font-size:23px;color:#fff}
+.strategy-result p{font-size:13px;color:#b8d3d1;margin:6px 0 14px}
+.active-list{display:grid;gap:9px}
+.active-item{border:1px solid rgba(161,222,213,.19);background:rgba(255,255,255,.055);border-radius:12px;padding:11px 12px}
+.active-item b{display:flex;gap:8px;align-items:center;font-family:var(--mono);font-size:12px;color:#8ae3d2;margin-bottom:2px}
+.active-item span{display:block;font-size:12px;color:#c4d9d7;line-height:1.6}
+.baseline-item{border-left:3px solid var(--amber);background:rgba(255,255,255,.04);padding:7px 11px;color:#d1e6df;font-size:12px;border-radius:0 9px 9px 0}
+.code-legend{font-family:var(--mono);font-size:11px;color:#8bb5b5;margin-top:16px;line-height:1.65}
+.sub-switch{display:inline-flex;margin-top:13px}
+details{background:rgba(255,253,248,.66);border:1px solid var(--line-2);border-radius:14px;padding:0;overflow:hidden}
+details summary{cursor:pointer;padding:15px 17px;font-weight:700;font-size:14px;list-style:none;display:flex;align-items:center;gap:10px}
+details summary::-webkit-details-marker{display:none}
+details summary:before{content:"＋";font-family:var(--mono);display:grid;place-items:center;width:21px;height:21px;border-radius:50%;background:#dcece7;color:var(--teal);font-size:14px;line-height:1}
+details[open] summary:before{content:"−"}
+details .details-body{padding:0 17px 17px;font-size:13px;color:#3d5866}
+.details-stack{display:grid;gap:12px;margin-top:22px}
+/* control cycle */
+.cycle-wrap{display:grid;grid-template-columns:1fr;gap:18px;margin-top:26px}
+.cycle-track{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;position:relative}
+.cycle-track:before{content:"";position:absolute;left:6%;right:6%;top:29px;height:1px;background:rgba(157,222,210,.27);z-index:0}
+.cycle-step{border:1px solid rgba(160,220,212,.2);background:rgba(255,255,255,.045);border-radius:14px;padding:15px 11px;text-align:center;position:relative;z-index:1;transition:.35s;cursor:pointer}
+.cycle-step .n{width:30px;height:30px;display:grid;place-items:center;border-radius:50%;margin:0 auto 8px;border:1px solid #387778;color:#8bd7cb;font-family:var(--mono);font-size:12px;transition:.35s}
+.cycle-step b{display:block;font-size:13px;color:#dcece8;line-height:1.45}
+.cycle-step.active{background:var(--mint);border-color:var(--mint);transform:translateY(-3px);box-shadow:0 12px 30px rgba(0,0,0,.18)}
+.cycle-step.active b{color:#0c383e}
+.cycle-step.active .n{background:var(--teal);color:#fff;border-color:var(--teal)}
+.cycle-caption{min-height:56px;margin:0;padding:15px 17px;border:1px solid rgba(167,220,213,.18);border-radius:13px;color:#bcd6d4;font-size:14px;line-height:1.7;background:rgba(255,255,255,.035)}
+.cycle-tools{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.cycle-status{font-size:11px;color:#82aaae}
+.control-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:26px}
+.control-grid .card{background:rgba(255,255,255,.055);border-color:rgba(153,219,211,.19);box-shadow:none;color:#e4f0ec}
+.control-grid .card h3{font-family:var(--serif);font-size:24px;color:#fff}
+.control-grid .card p{font-size:13px;color:#b7d0ce}
+.control-grid .card .formula{background:rgba(255,255,255,.055);border-left-color:var(--amber);color:#e5f4ef}
+.metric-pills{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:20px}
+.metric-pill{padding:12px 10px;border-radius:12px;background:rgba(255,255,255,.06);border:1px solid rgba(155,218,212,.15);text-align:center}
+.metric-pill b{display:block;font-family:var(--mono);font-size:22px;color:#f5bd7c}
+.metric-pill span{display:block;font-size:11px;color:#a6c6c6;line-height:1.4;margin-top:2px}
+.fail-list{display:grid;gap:8px;margin-top:15px}
+.fail-row{display:grid;grid-template-columns:100px 1fr;gap:10px;border-bottom:1px solid rgba(174,222,214,.15);padding:9px 0;font-size:13px}
+.fail-row:last-child{border-bottom:0}
+.fail-row b{color:#f5bd7c}
+.fail-row span{color:#c3d9d5}
+.quintic-note{display:flex;gap:14px;align-items:center;margin-top:15px;font-size:12px;color:#b8d1cf}
+.quintic-note svg{width:155px;flex:none;max-width:40%}
+/* verify */
+.exp-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin-top:24px}
+.exp-card{border-top:4px solid var(--teal);background:var(--card);border-radius:0 0 17px 17px;padding:22px;border-right:1px solid var(--line-2);border-bottom:1px solid var(--line-2);border-left:1px solid var(--line-2)}
+.exp-card:nth-child(2){border-top-color:var(--amber)}
+.exp-card:nth-child(3){border-top-color:#6a8bbb}
+.exp-card .big{font-family:var(--mono);font-weight:850;font-size:42px;line-height:1;color:var(--teal);letter-spacing:-.04em;margin-bottom:11px}
+.exp-card:nth-child(2) .big{color:#c97a2e}.exp-card:nth-child(3) .big{color:#5579a3}
+.exp-card h3{font-size:19px}
+.exp-card p{font-size:13px;color:var(--muted);margin:0}
+.chips{display:flex;gap:7px;flex-wrap:wrap;margin-top:12px}
+.chip{border:1px solid var(--line);background:#fffaf0;padding:3px 9px;border-radius:9px;font-size:11px;color:#4d676a;font-family:var(--mono)}
+.chip.bad{background:#fff0eb;border-color:#ecc7bd;color:#9f452e}
+.chip.good{background:#eaf6f1;border-color:#bdd7cf;color:#0a766d}
+.gateboard{margin-top:27px;display:grid;grid-template-columns:1.12fr .88fr;gap:18px}
+.gate-main{background:var(--navy);border-radius:20px;padding:23px;color:#eaf5ef}
+.gate-main h3{font-family:var(--serif);font-size:26px;margin-bottom:14px}
+.gates{display:grid;grid-template-columns:repeat(4,1fr);gap:9px}
+.gate{padding:13px 11px;border:1px solid rgba(167,221,214,.22);border-radius:12px;background:rgba(255,255,255,.045)}
+.gate b{font-family:var(--mono);display:block;font-size:21px;color:#8ee2d5;margin-bottom:4px}
+.gate span{font-size:11px;color:#b4cecc;line-height:1.5;display:block}
+.gate em{display:block;font-style:normal;font-size:11px;color:#f1b875;margin-top:8px}
+.gate-side{padding:20px;border:1px solid var(--line-2);border-radius:20px;background:var(--card)}
+.gate-side h3{font-size:19px}
+.gate-side p{font-size:13px;color:var(--muted);margin:0}
+.gate-side .formula{margin-top:12px;font-size:12px}
+.checklist{display:grid;gap:8px;margin:14px 0 0}
+.checkitem{display:flex;gap:9px;align-items:flex-start;font-size:13px;color:#3e5865}
+.checkitem:before{content:"✓";width:20px;height:20px;flex:none;border-radius:50%;display:grid;place-items:center;background:#dcefe8;color:#0e7b70;font-size:12px;font-weight:800;margin-top:1px}
+.limits{display:grid;grid-template-columns:.92fr 1.08fr;gap:18px;margin-top:23px}
+.warning-strip{padding:17px 18px;border-radius:14px;background:#fff1e2;border:1px solid #e7c49e;color:#623b18;font-size:13px}
+.warning-strip b{color:#8b4b14}
+/* sources */
+.refs{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.ref{background:rgba(255,253,248,.64);border:1px solid var(--line-2);border-radius:14px;padding:15px 16px;font-size:13px}
+.ref b{display:block;font-size:12px;font-family:var(--mono);color:var(--teal);margin-bottom:4px}
+.ref strong{display:block;color:#23404c;margin-bottom:3px}
+.ref span{color:var(--muted);font-size:12px}
+.endcard{margin-top:34px;background:linear-gradient(135deg,#0b2233,#124a4e);color:#e9f6f1;border-radius:24px;padding:33px;position:relative;overflow:hidden}
+.endcard:before{content:"";position:absolute;right:-50px;top:-80px;width:300px;height:300px;border-radius:50%;border:1px solid rgba(143,226,209,.23);box-shadow:0 0 0 45px rgba(143,226,209,.04),0 0 0 90px rgba(143,226,209,.03)}
+.endcard h2{font-size:clamp(27px,3vw,41px);color:#fff;margin-bottom:12px;position:relative}
+.endcard p{color:#bad6d2;max-width:780px;font-size:15px;position:relative}
+.recap{display:grid;grid-template-columns:repeat(5,1fr);gap:9px;margin-top:20px;position:relative}
+.recap div{border-top:1px solid rgba(154,223,213,.3);padding-top:10px;font-size:12px;color:#d1e5df}
+.recap b{display:block;font-family:var(--mono);color:#efb16a;font-size:12px;margin-bottom:4px}
+.footer{padding:30px 24px;font-size:12px;color:#7e8d8e;border-top:1px solid var(--line);background:#efeade}
+.footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.top-btn{position:fixed;right:18px;bottom:18px;z-index:60;width:44px;height:44px;border-radius:50%;border:1px solid #c5d8d1;background:rgba(255,253,248,.92);color:var(--teal);font-size:19px;cursor:pointer;display:grid;place-items:center;box-shadow:0 8px 25px rgba(10,35,43,.12);opacity:0;pointer-events:none;transform:translateY(8px);transition:.25s}
+.top-btn.show{opacity:1;pointer-events:auto;transform:none}
+:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*:before,*:after{animation-duration:.001ms !important;animation-iteration-count:1 !important;transition-duration:.001ms !important}
+  .js .reveal{opacity:1;transform:none}
+}
+@media (max-width:980px){
+  .hero-grid,.lane-wrap,.module-layout,.svo-top,.strategy-board,.gateboard,.limits{grid-template-columns:1fr}
+  .hero{padding-top:108px}.hero-visual{max-width:750px}.hero-stats{grid-template-columns:repeat(2,1fr)}.stat:nth-child(3){border-left:0;padding-left:0}.stat:nth-child(3),.stat:nth-child(4){border-top:1px solid rgba(208,243,236,.13)}
+  .journey{grid-template-columns:repeat(3,1fr);gap:17px 10px}.journey:before,.j-stage:after{display:none}.j-card{min-height:139px}
+  .grid3,.model-grid,.exp-grid{grid-template-columns:1fr 1fr}.svo-note{grid-template-columns:repeat(3,1fr)}
+  .refs{grid-template-columns:1fr}.recap{grid-template-columns:repeat(3,1fr)}
+  .strategy-result{position:relative;top:auto}.tl-rail{grid-template-columns:repeat(5,minmax(100px,1fr));overflow-x:auto;padding-bottom:4px}.road-timeline{overflow-x:auto}
+}
+@media (max-width:660px){
+  .topnav{gap:8px;padding:0 12px;height:56px}.brand{font-size:12px}.brand i{margin-right:4px;width:25px;height:25px}.nav-link{padding:6px 8px;font-size:12px}
+  .hero{padding:100px 18px 0}.hero-grid{gap:20px}.hero-lead{font-size:16px}.hero h1{font-size:43px}.hero-quote{font-size:15px}
+  .section{padding:67px 18px}.sec-head{grid-template-columns:43px 1fr;gap:12px}.section-num{width:41px;height:41px;font-size:12px}h2{font-size:29px}.lead{font-size:16px}
+  .hero-stats{grid-template-columns:1fr 1fr}.stat{padding:12px 10px 17px 0}.stat+.stat{padding-left:14px}.stat b{font-size:22px}
+  .journey{grid-template-columns:1fr 1fr}.j-stage:nth-child(5){grid-column:1/-1}.j-stage{padding-top:48px}.j-card{min-height:142px}
+  .grid2,.grid3,.grid4,.model-grid,.exp-grid,.yield-grid,.control-grid,.refs{grid-template-columns:1fr}
+  .module-rail{grid-template-columns:1fr 1fr}.module-panel{min-height:290px}.meta-pair{grid-template-columns:1fr}
+  .svo-panel{padding:19px}.theta-box .big{font-size:45px}.p-box .big{font-size:32px}.svo-note{grid-template-columns:1fr 1fr}.metric-pills{grid-template-columns:1fr 1fr}.gates{grid-template-columns:1fr 1fr}.recap{grid-template-columns:1fr 1fr}
+  .strategy-result{padding:18px}.code{font-size:46px}.switch{grid-template-columns:38px 1fr auto;padding:13px 12px}.sicon{width:38px;height:38px}.cycle-track{grid-template-columns:1fr 1fr}.cycle-track:before{display:none}.cycle-step{padding:12px 8px}.tl-rail{grid-template-columns:repeat(5,105px)}
+  .endcard{padding:24px 19px}.footer{font-size:11px}.tl-rail{gap:4px}
+}
+</style>
+</head>
+<body>
+<div id="readbar"></div>
+<nav class="topnav" aria-label="页面章节">
+  <a class="brand" href="#top"><i>十</i>十车道 · 技术方案</a>
+  <nav>
+    <a class="nav-link" href="#route">路线</a>
+    <a class="nav-link" href="#lanes">车道</a>
+    <a class="nav-link" href="#modules">六模块</a>
+    <a class="nav-link" href="#yield">读后车</a>
+    <a class="nav-link" href="#strategies">三策略</a>
+    <a class="nav-link" href="#control">控车</a>
+    <a class="nav-link" href="#verify">验收</a>
+    <a class="nav-link" href="#sources">资料</a>
+  </nav>
+</nav>
+
+<header class="hero" id="top">
+  <div class="hero-grid">
+    <div>
+      <div class="hero-kicker">第七阶段 · 12月25日组会后修订稿 · 交互解读</div>
+      <div class="hero-title-overline">本科毕业设计 · 考虑异质性社会价值取向的高速合流区自动驾驶车辆汇入控制模型</div>
+      <h1>京哈高速十车道<br><em>先入后出</em><br>技术方案图解</h1>
+      <p class="hero-lead">不背 17 页长文。沿着一条路上的<strong>五条主线车道、六个接力模块、四类响应与三项策略</strong>，把这份方案读成一个完整的故事。</p>
+      <blockquote class="hero-quote">“主线后车减速时，匝道自动车需要先判断它有没有主动留出空间，再决定是否改变接近速度。”</blockquote>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#route">开始沿着路读 <span>↓</span></a>
+        <a class="btn btn-ghost" href="#yield">直接玩 θ 让行曲线</a>
+      </div>
+      <div class="hero-meta">陶柏安 · 北京交通大学运输学院 · 本科毕业设计</div>
+    </div>
+    <div class="hero-visual">
+      <div class="road-frame">
+        <svg class="hero-road" viewBox="0 0 760 520" role="img" aria-label="先入后出路段示意：主线五车道、入口匝道车辆 R 向 L1 汇入，前方有主线车 F 与 P。">
+          <defs>
+            <linearGradient id="roadfade" x1="0" x2="1"><stop offset="0" stop-color="#163d50"/><stop offset="1" stop-color="#0b293a"/></linearGradient>
+            <linearGradient id="rampGrad" x1="0" x2="1"><stop offset="0" stop-color="#f0a652"/><stop offset="1" stop-color="#64d8bf"/></linearGradient>
+            <filter id="softglow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+            <path id="rPath" d="M22 501 C82 470 88 391 164 363 S236 346 334 346 H760"/>
+          </defs>
+          <rect x="68" y="72" width="674" height="326" rx="34" fill="url(#roadfade)" stroke="#2c5e6b" stroke-width="1.5"/>
+          <text x="92" y="56" fill="#76adb7" font-size="13" letter-spacing="2">主线五车道 · 仅示意方向</text>
+          <text x="720" y="56" text-anchor="end" fill="#e9b174" font-size="13">兴城服务区 →</text>
+          <!-- lane bands -->
+          <g>
+            <rect x="88" y="102" width="635" height="44" rx="11" fill="#0e2e41" stroke="#2a5b69" stroke-width="1"/>
+            <rect x="88" y="158" width="635" height="44" rx="11" fill="#0e2e41" stroke="#2a5b69" stroke-width="1"/>
+            <rect x="88" y="214" width="635" height="44" rx="11" fill="#0e4148" stroke="#31867e" stroke-width="1"/>
+            <rect x="88" y="270" width="635" height="44" rx="11" fill="#0e2e41" stroke="#2a5b69" stroke-width="1"/>
+            <rect x="88" y="326" width="635" height="44" rx="11" fill="#0e2e41" stroke="#2a5b69" stroke-width="1"/>
+            <g fill="#8ab6be" font-family="monospace" font-size="16">
+              <text x="99" y="131">L5</text><text x="99" y="187">L4</text><text x="99" y="243">L3</text><text x="99" y="299">L2</text><text x="99" y="355">L1</text>
+            </g>
+            <g fill="#6d9ea9" font-size="11">
+              <text x="137" y="131">客车</text><text x="137" y="187">客车</text><text x="137" y="243" fill="#94e1cf">可变</text><text x="137" y="299">客货混行</text><text x="137" y="355">客货混行</text>
+            </g>
+            <g fill="none" stroke="#5c8e98" stroke-dasharray="9 14" stroke-width="1.5" opacity=".55">
+              <path d="M190 126 H714"/><path d="M190 182 H714"/><path d="M190 238 H714"/><path d="M190 294 H714"/><path d="M190 350 H714"/>
+            </g>
+            <g fill="#aac8ca" font-family="monospace" font-size="11" opacity=".65">
+              <text x="705" y="131">→</text><text x="705" y="187">→</text><text x="705" y="243" fill="#a4e4d3">→</text><text x="705" y="299">→</text><text x="705" y="355">→</text>
+            </g>
+          </g>
+          <!-- merge route -->
+          <path d="M22 501 C82 470 88 391 164 363 S236 346 334 346 H760" fill="none" stroke="url(#rampGrad)" stroke-width="12" opacity=".24" filter="url(#softglow)"/>
+          <path d="M22 501 C82 470 88 391 164 363 S236 346 334 346 H760" fill="none" stroke="url(#rampGrad)" stroke-width="3" opacity=".9" stroke-dasharray="11 11">
+            <animate attributeName="stroke-dashoffset" from="0" to="-44" dur="2.3s" repeatCount="indefinite"/>
+          </path>
+          <text x="19" y="490" fill="#e9b477" font-size="13">兴城收费站入口</text>
+          <text x="120" y="382" fill="#72bdb4" font-size="11">合流鼻 x=0</text>
+          <!-- traffic cars -->
+          <g transform="translate(0 119)" fill="#a6cfd4">
+            <rect x="-22" y="-15" width="46" height="30" rx="10"/><text x="1" y="5" text-anchor="middle" fill="#0c2836" font-size="12" font-weight="bold">·</text>
+            <animateMotion path="M -40 0 H 800" dur="13s" begin="-7s" repeatCount="indefinite"/>
+          </g>
+          <g transform="translate(0 175)" fill="#82bdc3">
+            <rect x="-22" y="-15" width="46" height="30" rx="10"/><text x="1" y="5" text-anchor="middle" fill="#0c2836" font-size="12" font-weight="bold">·</text>
+            <animateMotion path="M -40 0 H 800" dur="15s" begin="-11s" repeatCount="indefinite"/>
+          </g>
+          <g transform="translate(0 231)" fill="#62d0bf">
+            <rect x="-24" y="-15" width="50" height="30" rx="10"/><text x="1" y="5" text-anchor="middle" fill="#0b2938" font-size="12" font-weight="bold">·</text>
+            <animateMotion path="M -40 0 H 800" dur="12s" begin="-4s" repeatCount="indefinite"/>
+          </g>
+          <g transform="translate(0 287)" fill="#a6cfd4">
+            <rect x="-22" y="-15" width="46" height="30" rx="10"/><text x="1" y="5" text-anchor="middle" fill="#0c2836" font-size="12" font-weight="bold">·</text>
+            <animateMotion path="M -40 0 H 800" dur="17s" begin="-9s" repeatCount="indefinite"/>
+          </g>
+          <!-- P and F in L1 -->
+          <g>
+            <rect x="-27" y="-17" width="54" height="34" rx="11" fill="#f5f1de"/>
+            <text x="0" y="5" text-anchor="middle" fill="#143343" font-size="13" font-weight="bold">P</text>
+            <animateMotion path="M 0 346 H 800" dur="21s" begin="-5s" repeatCount="indefinite"/>
+          </g>
+          <g>
+            <rect x="-27" y="-17" width="54" height="34" rx="11" fill="#34a99f"/>
+            <text x="0" y="5" text-anchor="middle" fill="#f7fffb" font-size="13" font-weight="bold">F</text>
+            <animateMotion path="M 0 346 H 800" dur="21s" begin="-7.1s" repeatCount="indefinite"/>
+          </g>
+          <!-- ramp car R -->
+          <g fill="#ffb866" filter="url(#softglow)">
+            <rect x="-25" y="-17" width="52" height="34" rx="12"/>
+            <text x="1" y="5" text-anchor="middle" fill="#2d1c0b" font-size="13" font-weight="bold">R</text>
+            <animateMotion dur="10s" begin="-3.3s" repeatCount="indefinite" rotate="auto"><mpath href="#rPath"/></animateMotion>
+          </g>
+          <text x="48" y="472" fill="#f5bb7d" font-size="12">入口自动客车 R</text>
+          <text x="270" y="390" fill="#8ac9c2" font-size="11">合流 → L1</text>
+          <text x="530" y="404" fill="#e4b274" font-size="11">目标沿 L1 进入主线</text>
+        </svg>
+        <div class="road-legend">
+          <span><i style="background:#e38835"></i>入口 R / 驶入路线</span>
+          <span><i style="background:#2db4a5"></i>主线车 F</span>
+          <span><i style="background:#f5f1de"></i>前车 P</span>
+          <span><i style="background:#3a7f83"></i>主线流</span>
+        </div>
+        <div class="road-tools">
+          <button class="mini-btn" id="toggleMotion" type="button">⏸ 暂停动画</button>
+          <span class="tiny" style="color:#76a0a7">示意图，非按比例；完整几何坐标见后文</span>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="hero-stats">
+    <div class="stat"><b>4,200 <small>m</small></b><span>入口合流鼻 → 出口分流鼻：暂取 D</span></div>
+    <div class="stat"><b>5 <small>条</small></b><span>单向主线车道；另有双侧应急车道</span></div>
+    <div class="stat"><b>6 <small>个</small></b><span>接力模块：M1 场景 → M6 验证</span></div>
+    <div class="stat"><b>0.1 <small>s</small></b><span>物理积分步长；规划更新 0.2 s</span></div>
+  </div>
+  <div class="scroll-cue">往下走 · 从整条路开始 ↓</div>
+</header>
+
+<main>
+<!-- 01 ROUTE -->
+<section class="section" id="route">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="section-num">01</div>
+      <div>
+        <div class="kicker">构建场景 · 原稿 p.1–2</div>
+        <h2>先入后出：先给入口留空间，<br>再让出口车驶离</h2>
+        <p class="lead">兴城收费站入口在前，兴城服务区出口在后。沿北京方向读这条 <strong>7.2 km</strong> 主线：x 轴向前递增，合流鼻在 x = 0，出口分流鼻在 x = D ≈ 4,200 m。全程跟踪的不只是一辆车，而是<strong>同一条主线上的同批车辆</strong>。</p>
+      </div>
+    </div>
+
+    <div class="journey reveal" aria-label="沿主线坐标划分的五段">
+      <div class="j-stage">
+        <span class="jime">−2,000 → 0</span>
+        <div class="j-card"><h3>上游段</h3><p>生成主线来车、识别目标前后车，在入口上游发出预留请求。</p><span class="len">2,000 m</span></div>
+      </div>
+      <div class="j-stage">
+        <span class="jime">0 → 320</span>
+        <div class="j-card"><h3>汇入段</h3><p>记录汇入位置、剩余距离与速度。加速段 230 m + 渐变段 90 m。</p><span class="len">320 m</span></div>
+      </div>
+      <div class="j-stage">
+        <span class="jime">320 → 1,200</span>
+        <div class="j-card"><h3>衔接段</h3><p>追踪 R 完成汇入后，到首块出口预告牌的运行状态。</p><span class="len">880 m</span></div>
+      </div>
+      <div class="j-stage">
+        <span class="jime">1,200 → 4,200</span>
+        <div class="j-card"><h3>出口准备段</h3><p>驶出车分批换道；末端 245 m 为出口变速区，四预告与实线逐步生效。</p><span class="len">3,000 m</span></div>
+      </div>
+      <div class="j-stage">
+        <span class="jime">4,200 → 5,200</span>
+        <div class="j-card"><h3>下游段</h3><p>核对直行通过量、到达时间，记录错过出口的车辆。</p><span class="len">1,000 m</span></div>
+      </div>
+    </div>
+
+    <div class="grid3 reveal" style="margin-top:22px">
+      <article class="card">
+        <span class="tag">研究对象</span>
+        <h3 style="margin-top:12px">一条入口 + 一条出口</h3>
+        <p class="small">主线出服务区方向也保留两条出行选择：直行或驶入服务区。主线与匝道来车各有两条去向，构成<strong>四条路径</strong>。车号从入口到出口始终保留，不另生成车辆。</p>
+      </article>
+      <article class="card">
+        <span class="tag">唯一直接控制对象</span>
+        <h3 style="margin-top:12px">入口自动小客车 R</h3>
+        <p class="small">M5 直接优化入口 AP 的汇入；主线 AP 获授权后可接受协同请求；人工车可拒绝；自动货车按规则行驶，<strong>主试验不接收个车协同指令</strong>。</p>
+      </article>
+      <article class="card">
+        <span class="tag amber">先入后出</span>
+        <h3 style="margin-top:12px">先检验入口预留，<br>再跟踪出口分道</h3>
+        <p class="small">S3 在入口上游找间隙；R 成功后，S1 才在出口预告区安排驶出时窗。L3 的准入规则贯穿全段，不随车辆位置消失。</p>
+      </article>
+    </div>
+
+    <div class="callout reveal"><div class="mark">!</div><div class="small"><strong>坐标与 D 是研究原型：</strong>两设施公开里程差约 4.2 km，暂取两个鼻端的间距 D；含上下游缓冲的主线模型总长 7.2 km（= 2 km + D + 1 km）。兴城段实际鼻端坐标、路肩和局部加宽仍待现场复核。</div></div>
+  </div>
+</section>
+
+<!-- 02 LANES -->
+<section class="section alt" id="lanes">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="section-num">02</div>
+      <div>
+        <div class="kicker">路怎么画 · 原稿 p.3–6</div>
+        <h2>五条主线车道：先认清<br>每条道“可以走谁”</h2>
+        <p class="lead">路基全宽 55 m，双向各 26 m：每方向五条 3.75 m 行车道，外加双侧 3 m 应急车道。L1 在外侧、邻接入口；L5 在侧内、靠中央分隔带。L3 与 L4 之间还有 <strong>0.5 m 软隔离空间</strong>，按标线状态决定能否跨越。</p>
+      </div>
+    </div>
+
+    <div class="lane-wrap">
+      <div class="lane-stack reveal">
+        <div class="lanes" aria-label="五车道通行规则">
+          <div class="lane"><b>L5</b><span class="role">客车车道</span><span class="mini"><span class="veh">客车</span></span></div>
+          <div class="lane"><b>L4</b><span class="role">客车车道</span><span class="mini"><span class="veh">客车</span></span></div>
+          <div class="lane l3" id="lane3" data-mode="mixed"><b>L3</b><span class="role" id="l3label">可变车道 · 混行</span><span class="mini"><span class="veh">客车</span><span class="veh truck">货车</span></span></div>
+          <div class="lane"><b>L2</b><span class="role">客货混行</span><span class="mini"><span class="veh">客车</span><span class="veh truck">货车</span></span></div>
+          <div class="lane"><b>L1</b><span class="role">客货混行 · 邻入口</span><span class="mini"><span class="veh">客车</span><span class="veh truck">货车</span></span></div>
+        </div>
+        <div class="seg" role="group" aria-label="切换 L3 的准入状态">
+          <button type="button" data-l3="mixed" aria-pressed="true">L3 混行 · 可进货车</button>
+          <button type="button" data-l3="passenger" aria-pressed="false">L3 客车专用</button>
+        </div>
+        <p class="l3-note" id="l3Note"><strong>当前是混行：</strong>L3 允许货车进入；在 M2、M4、M5 中都要按当前车道权限重新计算可行集。</p>
+      </div>
+
+      <div class="side-panel reveal">
+        <span class="tag">规则先于控制</span>
+        <h3>不是“有五条车道”就够</h3>
+        <p class="small">真正进入模型的是一座<strong>有权限的车道图</strong>：货车不能随意进内侧两道；L4/L5 只供客车；L3 的可变功能是调整准行车型，<strong>行驶方向始终不变</strong>。</p>
+        <div class="stack-list">
+          <div class="stack-item"><b>3.75 m</b><span>每条主线行车道宽；L3/L4 中心距另按 4.25 m，其余相邻主线车道取 3.75 m。</span></div>
+          <div class="stack-item"><b>0.5 m</b><span>L3 与 L4 之间的软隔离空间；它不是可行驶车道，只在标线许可时跨越。</span></div>
+          <div class="stack-item"><b>3.0 m</b><span>每向硬路肩/应急车道；已包含右侧路缘带，但<strong>不计常规容量</strong>。</span></div>
+          <div class="stack-item"><b>300 s</b><span>混行→客专：先停新货车、清空在道货车和换道车；若 300 s 内清不空，则恢复混行。</span></div>
+        </div>
+        <div class="kv"><span><b>设计速度</b> 120 km/h</span><span><b>入口</b> 230 + 90 m</span><span><b>出口</b> 100 + 145 m</span><span><b>匝道</b> 60 km/h</span></div>
+      </div>
+    </div>
+
+    <div class="grid4 reveal" style="margin-top:23px" aria-label="四类车辆占比">
+      <article class="card" style="padding:16px"><span class="tag">HP 人工客车</span><p class="small" style="margin:9px 0 0">主线 40% · 入口 68%<br>可跟驰、换道；收到建议可拒绝；作为主线后车时可更新 θ。</p></article>
+      <article class="card" style="padding:16px"><span class="tag">AP 自动客车</span><p class="small" style="margin:9px 0 0">主线 10% · 入口 17%<br>入口 AP 直接进入 M5；主线 AP 经授权、自车安全复核后接受请求。</p></article>
+      <article class="card" style="padding:16px"><span class="tag">HT 人工货车</span><p class="small" style="margin:9px 0 0">主线 40% · 入口 12%<br>用货车动力学；禁止进内侧两道；混行时可进 L3。</p></article>
+      <article class="card" style="padding:16px"><span class="tag">AT 自动货车</span><p class="small" style="margin:9px 0 0">主线 10% · 入口 3%<br>确定性跟驰与安全换道；不估计 θ，不接受个车协同。</p></article>
+    </div>
+    <p class="tiny reveal" style="margin-top:12px">中心需求算例：主线 4,000 辆/h、入口 480 辆/h；两来源货车占比 50% / 15%，车型内部自动车各 20%。服务区驶入比例暂取 10% / 5%。这些是开发情景设置，<strong>不是兴城实测分布</strong>。例：入口 AP = 0.85 × 0.20 = 17%。</p>
+
+    <div class="road-timeline reveal" style="margin-top:42px">
+      <div class="timeline-head"><h3>出口前：四级预告，还是一条硬边界？</h3><span>从出口向回读 · 原稿 p.4</span></div>
+      <div class="tl-rail">
+        <div class="tl-point"><b>3,000 m</b><span>第一次预告<br>算还需几次换道</span><span class="m">x = 1,200</span></div>
+        <div class="tl-point"><b>2,000 m</b><span>检查内侧车能否<br>按时换到外侧</span><span class="m">x = 2,200</span></div>
+        <div class="tl-point"><b>1,000 m</b><span>复核越过分界<br>是否来得及</span><span class="m">x = 3,200</span></div>
+        <div class="tl-point"><b>≈ 800 m</b><span>双虚线 → 双实线<br><strong>禁止跨越 L4/L3 边界</strong></span><span class="m">x = 3,400 → 4,200</span></div>
+        <div class="tl-point"><b>500 m</b><span>第四次预告<br>外侧车继续准备驶出</span><span class="m">x = 3,700</span></div>
+      </div>
+      <p class="tl-caption">三件不同的事不能混：<strong>预告</strong>只是提醒；<strong>准入</strong>决定货车能不能进 L3；<strong>换道请求</strong>必须在合法线型与安全间隙下执行。</p>
+    </div>
+    <div class="callout amber reveal" style="margin-top:20px"><div class="mark">≠</div><div class="small"><strong>800 m 不是“第五级预告”：</strong>它是双虚线变双实线的位置，禁止跨越 L4 与 L3 的分界；也不能理解成“所有车道都不能换道”。1 km 预告后只剩约 200 m 可以合法跨 L4/L3；500 m 预告时内侧车辆已经不能再跨这条边界。</div></div>
+
+    <div class="details-stack reveal">
+      <details>
+        <summary>打开设计参数：限速、几何敏感性与“来不及”的判定</summary>
+        <div class="details-body">
+          <p><strong>分车道限速暂取：</strong>主线内二道 120 km/h、外三道 100 km/h、货车上限 90 km/h、匝道 60 km/h；同时适用时取较低值。真实现场标志待核。</p>
+          <p><strong>变量敏感性：</strong>D 另测 3,800 与 4,600 m；入口加速段另测 270、340 m；禁跨段可向下游延长 300 m。若纵坡 2%＜i≤3%，规范加速段系数 1.20，230 m 变为约 276 m。几何敏感性试验不改变“先入后出”的顺序。</p>
+          <div class="formula">d余 = d − 800<br>U = v · (nT换道 + T等待 + T延迟) / d余</div>
+          <p>距出口 1 km、v = 25 m/s 时，跨线前约 8 s。一次换道 3 s，等待 + 延迟共 3 s：L4 车需 6 s，L5 车需 9 s——后者即使立刻准备也可能来不及。d余 ≤ 0 直接禁跨；U ≥ 1 只是“提示可能来不及”，不能放松安全约束。</p>
+        </div>
+      </details>
+      <details>
+        <summary>打开车辆与道路的“开发初值”：尺寸、时距、加减速度</summary>
+        <div class="details-body">
+          <p>小客车代表车长×宽 4.8 × 1.8 m，期望时距 1.5 s，加速度 −3.5～2.0 m/s²，五道均可行但遵守标线。重型货车 16.5 × 2.5 m，期望时距 2.0 s，加速度 −2.5～1.0 m/s²，通常仅 L1/L2、混行时可进 L3。</p>
+          <p>背景车采用 IDM 跟驰与受规制的 MOBIL 换道。车辆从匝道汇入 L1 后可继续直行或按路线驶向服务区；路线和授权在分组前固定，外部随机数不会因策略调用顺序改变后续来车。</p>
+        </div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- 03 MODULES -->
+<section class="section dark" id="modules">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="section-num">03</div>
+      <div>
+        <div class="kicker">读法地图 · 原稿 p.1 表 1</div>
+        <h2>六个模块，一条接力链：<br>不要一上来就问“怎么控制”</h2>
+        <p class="lead">前一个模块的输出，就是后一个模块的输入。M1 搭场景，M2 先筛“能不能做”，M3 读“别人会怎么做”，M4 协调，M5 才会真正发车辆指令，M6 最后判断有没有用。</p>
+      </div>
+    </div>
+    <div class="module-layout reveal">
+      <div>
+        <div class="module-rail" role="tablist" aria-label="六个模块">
+          <button type="button" role="tab" class="module-btn" data-mod="M1" aria-selected="true"><b>M1</b><strong>场景输入</strong><span>先搭舞台</span></button>
+          <button type="button" role="tab" class="module-btn" data-mod="M2" aria-selected="false"><b>M2</b><strong>动作筛选</strong><span>先问可不可行</span></button>
+          <button type="button" role="tab" class="module-btn" data-mod="M3" aria-selected="false"><b>M3</b><strong>行为预测</strong><span>后车会怎么做</span></button>
+          <button type="button" role="tab" class="module-btn" data-mod="M4" aria-selected="false"><b>M4</b><strong>交通组织</strong><span>协调车道与车辆</span></button>
+          <button type="button" role="tab" class="module-btn" data-mod="M5" aria-selected="false"><b>M5</b><strong>汇入控制</strong><span>这一周期怎么做</span></button>
+          <button type="button" role="tab" class="module-btn" data-mod="M6" aria-selected="false"><b>M6</b><strong>验证归因</strong><span>到底有没有用</span></button>
+        </div>
+        <div class="module-flow">共同底座：<b>同一份预约</b><i>→</i><b>同一可见信息</b><i>→</i><b>同一权限</b><i>→</i><b>同一安全复核与随机数流</b></div>
+        <p class="module-foot">每行只替换一个环节。若要把收益归给某项方法，其他部分必须保持一致。</p>
+      </div>
+      <div class="module-panel" id="modulePanel" data-watermark="M1" role="tabpanel" aria-live="polite"></div>
+    </div>
+  </div>
+</section>
+
+<!-- 04 YIELD -->
+<section class="section" id="yield">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="section-num">04</div>
+      <div>
+        <div class="kicker">读懂后车 · 原稿 p.7–9</div>
+        <h2>后车减速 ≠ 后车让行：<br>先过可行性，再看行为证据</h2>
+        <p class="lead">同样是 F 的速度下降：如果 P 在前方刹车，F 只是维持跟驰，不能当作“它愿意让我”；只有 F 有选择余地却减得更多，并使目标间隙扩大，才进入 Y 的候选证据。模型用 <strong>SVO 偏好角 θ</strong>解释这种自身—他车代价的权衡。</p>
+      </div>
+    </div>
+
+    <div class="yield-grid">
+      <article class="scenario bad reveal">
+        <div class="flowmini"><span class="fl P">P</span><span class="fl F">F</span><span class="fl R">R</span><span class="dash"></span></div>
+        <span class="tag red">K 跟驰 · 非让行证据</span>
+        <h3 style="margin-top:10px">前车先制动，F 被迫跟着慢</h3>
+        <p>F 的减速能被跟驰基准解释 → 记为受迫/常规 K；跳过偏好更新。R 只能继续等待、延后或换间隙，不能把这个当“后车主动留空间”。</p>
+      </article>
+      <article class="scenario good reveal" style="--d:.08s">
+        <div class="flowmini"><span class="fl P" style="left:48%">P</span><span class="fl F" style="left:19%">F</span><span class="fl R">R</span><span class="dash" style="left:31%;right:44%;border-color:#42b8a2"></span></div>
+        <span class="tag">Y 候选 · 还要核对</span>
+        <h3 style="margin-top:10px">F 有选择余地，仍额外减速</h3>
+        <p>F 的减速超过正常跟驰，且目标间隙扩大 → 进入 Y 的候选证据：审查额外减速与持续时间、保持车辆身份连续；之后仍要检查净距、扫掠与退路。</p>
+      </article>
+    </div>
+
+    <div class="svo-panel reveal" style="margin-top:24px">
+      <div class="svo-top">
+        <div>
+          <div class="kicker">手感实验 · 拖动即可</div>
+          <h3>θ 越大，越重视对方少等</h3>
+          <p>方案里的算例：K 让后车自己/入口车的代价为 <strong>(1, 8)</strong>，Y 为 <strong>(4, 1)</strong>。选 Y：后车多承担 3 个单位，能替入口车节省 7 个单位。θ 不是可直接观测的标签，模型研究范围是 0°–45°。</p>
+          <div style="margin-top:17px">
+            <div class="cost-row"><span class="name">K</span><div class="costbar"><i style="width:12.5%"></i></div><small>自身 1</small></div>
+            <div class="cost-row"><span class="name">K</span><div class="costbar amber"><i style="width:100%"></i></div><small>对方 8</small></div>
+            <div class="cost-row"><span class="name">Y</span><div class="costbar"><i style="width:50%"></i></div><small>自身 4</small></div>
+            <div class="cost-row"><span class="name">Y</span><div class="costbar amber"><i style="width:12.5%"></i></div><small>对方 1</small></div>
+          </div>
+        </div>
+        <div class="svo-control">
+          <div class="svo-value">
+            <div class="theta-box"><span class="big" id="thetaValue">30</span><span class="deg">°</span></div>
+            <div class="p-box"><span class="big" id="yprob">71.1%</span><small>给定算例下选择 Y 的概率</small></div>
+          </div>
+          <input id="thetaRange" type="range" min="0" max="45" step="0.1" value="30" aria-label="拖动社会价值取向角 θ，0 到 45 度">
+          <div class="range-labels"><span>0° 只看自己</span><span>15°</span><span>30°</span><span>45° 更看对方</span></div>
+        </div>
+      </div>
+
+      <div class="svo-chart">
+        <svg class="svo-curve" id="svoChart" viewBox="0 0 700 285" role="img" aria-label="θ 从 0 到 45 度对应的选择 Y 概率曲线。">
+          <g aria-hidden="true">
+            <line class="axis" x1="70" y1="60" x2="70" y2="240"></line>
+            <line class="axis" x1="70" y1="240" x2="640" y2="240"></line>
+            <line class="gridline" x1="70" y1="60" x2="640" y2="60"></line>
+            <line class="gridline" x1="70" y1="150" x2="640" y2="150"></line>
+            <text x="52" y="64" text-anchor="end">100%</text><text x="52" y="154" text-anchor="end">50%</text><text x="52" y="244" text-anchor="end">0%</text>
+            <text x="70" y="264" text-anchor="middle">0°</text><text x="255" y="264" text-anchor="middle">15°</text><text x="445" y="264" text-anchor="middle">30°</text><text x="630" y="264" text-anchor="middle">45°</text>
+          </g>
+          <line class="crit" x1="358.7" y1="60" x2="358.7" y2="240"></line>
+          <text class="crit-label" x="365" y="74">临界角 θ* ≈ 23.2° · 两种选择代价相等</text>
+          <path id="curvePath" class="curve" d=""></path>
+          <circle id="curveDot" class="dot" cx="445" cy="112" r="7"></circle>
+        </svg>
+      </div>
+      <div class="svo-note">
+        <div class="mini-note"><b>≈ 4.7%</b><span>θ=0° · 只权衡自身代价</span></div>
+        <div class="mini-note"><b>≈ 71.1%</b><span>θ=30° · 基准算例</span></div>
+        <div class="mini-note"><b>≈ 94.4%</b><span>θ=45° · 更重视入口车</span></div>
+      </div>
+      <p class="tiny" style="color:#93b7b9;position:relative;z-index:1;margin-bottom:0">这里用方案给定的示意算例 <span style="font-family:var(--mono)">P(Y|θ)=1/[1+exp(3cosθ−7sinθ)]</span>，角度和概率是模型设定与推算结果，不是实车统计。</p>
+    </div>
+
+    <div class="grid3 model-grid">
+      <article class="model-card reveal">
+        <span class="num">观测量 → 预测</span>
+        <h3>看过去 2 秒，猜未来 1 秒</h3>
+        <p>以 0.1 s 采样输入三车位置、相对速度、加速度、车长、车道、前车约束和缺测标记。轻量 Transformer 开发起点：2 层、4 头、64 维、dropout 0.1，输出未来 1 s 的响应概率。</p>
+        <div class="formula">输入：截至 t 的 2 s 可见历史<br>预测：(t, t+1 s]</div>
+      </article>
+      <article class="model-card reveal" style="--d:.08s">
+        <span class="num">可行性 × SVO × 时序</span>
+        <h3>只在可行响应中归一化</h3>
+        <p>对 M2 允许的响应 m：先算运动基准 g，再加双方代价 J 与时序修正 h；用 46 个整数 θ（0°–45°）等权：</p>
+        <div class="formula">zₘ(θ)=gₘ−λJ(m,θ)+αhₘ<br>P(m)=Σᵢ bᵢ softmax(z(θᵢ))ₘ</div>
+      </article>
+      <article class="model-card reveal" style="--d:.16s">
+        <span class="num">同一驾驶人 · 新证据</span>
+        <h3>贝叶斯更新，不重复计数</h3>
+        <p>对实际执行动作 u 后的同车新增观测 o，更新每个 θ 的权重：<span style="font-family:var(--mono)">b′ᵢ ∝ bᵢ P(o|u,θᵢ)</span>。重叠窗口不重复计入；换车重置。未回执时不训练采纳模型。</p>
+      </article>
+    </div>
+
+    <div class="callout demo-note reveal"><div class="mark">!</div><div class="small"><strong>“概率变了”不等于“动作变了”。</strong>按 46 点平均，初始让行概率约 48.6%，观察同车一次有效让行后约 69.1%。但若接近代价为 9−7p，更新后仍约 4.16，高于等待代价 4.00，所以仍等待；若等待代价为 4.50，才会改选接近。这也是后面为什么必须看真实动作与运行结果，而不是只看分类指标。</div></div>
+    <div class="details-stack">
+      <details class="reveal">
+        <summary>打开 M3 的四类标签与轨迹 / 采纳：K、Y、L、A 怎么判？</summary>
+        <div class="details-body">
+          <div class="table-wrap"><table><thead><tr><th>响应</th><th>可观测判据</th><th>偏好信息处理</th></tr></thead><tbody>
+            <tr><td>K 跟驰</td><td>正常随行，或 P 先制动、F 仅为维持跟驰而减速。</td><td>受迫减速记非 Y，保留误报检验，跳过更新。</td></tr>
+            <tr><td>Y 纵向让行</td><td>F 有选择余地、减速超过跟驰基准，且目标间隙扩大。</td><td>审查额外减速和持续时间，身份连续才更新。</td></tr>
+            <tr><td>L / A</td><td>F 首先向内换道或加速先行。</td><td>按首个可判动作单列，首轮归非 Y。</td></tr>
+            <tr><td>待核</td><td>前车制动与汇入请求重叠，无法分清原因。</td><td>保留并报数量，不强行放进负类。</td></tr>
+          </tbody></table></div>
+          <p style="margin-top:12px">条件轨迹用高斯混合回归估计各响应的时延与位移残差；另估消息送达、采纳和受阻。对同一 θ 下的采纳与条件行为先求联合概率，再按 b 加权。<strong>没有回执数据时只做参数扫描。</strong></p>
+        </div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- 05 STRATEGIES -->
+<section class="section alt" id="strategies">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="section-num">05</div>
+      <div>
+        <div class="kicker">交通组织 · 原稿 p.10–12</div>
+        <h2>三项策略只改三个旋钮：<br>出口时窗、L3 准入、入口间隙</h2>
+        <p class="lead">基线 B 保留四级预告、客货分道、L3 既有状态和双实线。S1、S2、S3 都可以单独叠加在 B 上；三项之间<strong>没有必须逐级启用的关系</strong>。点一下开关，看看三位编码怎么变。</p>
+      </div>
+    </div>
+    <div class="strategy-board reveal">
+      <div class="strategy-list" role="group" aria-label="三项策略开关">
+        <button class="switch" type="button" data-strategy="S1" aria-pressed="true">
+          <span class="sicon">S1</span><span><b>出口分批换道</b><span class="d">改变驶出车的换道时窗：在预告点和每秒复核紧迫度，按合法期限错开驶出请求。</span></span><span class="dotsw" aria-hidden="true"></span>
+        </button>
+        <button class="switch" type="button" data-strategy="S2" aria-pressed="true">
+          <span class="sicon">S2</span><span><b>L3 客货准入调节</b><span class="d">改变货车能用的车道集合：按分车型需求、外侧排队和客车延误，比较维持与切换。</span></span><span class="dotsw" aria-hidden="true"></span>
+        </button>
+        <button class="switch" type="button" data-strategy="S3" aria-pressed="true">
+          <span class="sicon">S3</span><span><b>入口间隙预留</b><span class="d">改变入口附近可用间隙：预测 R 到达时刻，必要时请主线直行车柔和调速或向内移一道。</span></span><span class="dotsw" aria-hidden="true"></span>
+        </button>
+        <div class="callout teal" style="margin-top:5px"><div class="mark">B</div><div class="small"><strong>始终保留的基线：</strong>四级预告、客货分道、L3 既有准入状态、双实线、跟驰与自主找隙。关掉某项 ≠ 不需要遵守基础规则。</div></div>
+      </div>
+      <aside class="strategy-result" aria-live="polite">
+        <div class="code-row"><div><small>当前组合码</small><div class="code"><span id="strategyCode">111</span><small>S1 S2 S3</small></div></div><span class="tag navy">8 组对照之一</span></div>
+        <h3 id="strategyTitle">三项同时开启</h3>
+        <p id="strategyLead">这就是 111 组。下一轮与 000、三个单项和三个双项分别比较，才能分清联合、单项和交互。</p>
+        <div class="active-list" id="strategyList"></div>
+        <div class="code-legend">编码顺序：S1 · S2 · S3 · 0＝沿用基线，1＝开启<br>000 基线 · 100 / 010 / 001 单项 · 110 / 101 / 011 双项 · 111 全部</div>
+      </aside>
+    </div>
+
+    <div class="grid3" style="margin-top:22px">
+      <article class="card reveal"><span class="tag">S1 · 何时换</span><h3 style="margin-top:9px">出口分批换道</h3><p class="small">在出口预告区提前提醒驶出车，按剩余合法时间错开外移；减少出口附近集中换道、错过出口和换道位置。</p><p class="tiny" style="margin:10px 0 0">单独开启 S1：L3 沿用状态，不提前为入口车预留间隙。</p></article>
+      <article class="card reveal" style="--d:.06s"><span class="tag">S2 · 谁能进</span><h3 style="margin-top:9px">L3 准入调节</h3><p class="small">混合↔客车专用：货车不得在客专时新进入。切换前先停新货车，清空在道货车和换道车辆，再同步标志。</p><p class="tiny" style="margin:10px 0 0">单独开启 S2：出口与入口仍按常规规则自主找隙。</p></article>
+      <article class="card reveal" style="--d:.12s"><span class="tag">S3 · 哪里让</span><h3 style="margin-top:9px">入口间隙预留</h3><p class="small">预测入口自动客车 R 的到达时刻，比较“不干预 / 后车柔和调速 / 向内移一道”的代价，向路线相容、有授权的车发请求。</p><p class="tiny" style="margin:10px 0 0"><strong>只到“请求”：</strong>实际净距未形成时，R 继续等待或改选；拒绝/失败不能沿用“预留成功”的假设。</p></article>
+    </div>
+
+    <div class="details-stack">
+      <details class="reveal">
+        <summary>展开：L3 何时可以切换？一整套“清空—等待—恢复”的保护</summary>
+        <div class="details-body">
+          <p><strong>控制范围：</strong>x = −1,000 m 到出口下游 1 km，上游另留 1 km 预告。每 60 s 按客货需求、外侧占有率、L3 货车数和出入口压力，预测未来 300 s 两种准入状态的代价。</p>
+          <div class="formula">相对改善率 = (维持代价 − 切换代价) / max(维持代价, 0.001)</div>
+          <p>改善率<strong>连续两次超过 5%</strong>、当前状态保持满 <strong>300 s</strong>、且主线与出口保护条件通过，才可申请切换；另测 2% 与 10%。300 s 未清空则恢复混行；断联或缺测保持已确认状态。</p>
+          <p><strong>混行→客专：</strong>停新入 → 待在道货车及换道车清空 → 同步标志。<strong>客专→混行：</strong>路端与车端同步后才允许货车申请。全程记录清空时长、失败原因、分车型延误与 L1 间隙；未切换也要单列“未触发”。</p>
+        </div>
+      </details>
+      <details class="reveal">
+        <summary>展开：S3 请求如何排序与采纳？不是“发了就一定让”</summary>
+        <div class="details-body">
+          <p><strong>共同代价：</strong>J = w₁T入口 + w₂D主线 + w₃M错过出口 + w₄C舒适 + w₅N干预。初版权重为 0.30、0.25、0.25、0.10、0.10；开发前与尺度一起冻结，安全与合法性是硬约束。</p>
+          <p><strong>争用排序：</strong>同车互斥请求、同空间争用请求连边 → 先排除越线和无安全退路 → 按预期净收益、剩余合法时间、车号排序 → 贪心筛选，小规模另用穷举复核。</p>
+          <p><strong>建议采纳：</strong>人工车收到建议后按二元 Logit 估计接受概率，输入包括自身收益、他车收益、换道负担和反应延迟；覆盖率、接受倾向分别取 0、0.5、1 做扫描。未公开路线者只接收公共提示；自动客车须有授权并通过本车安全检查。</p>
+          <p class="tiny">原 G0–G5 映射：G1≈B；G2/G3 并入 S1，G4 归 S3，G5 用于同时请求协调，S2 专管 L3 准入；G0 仅历史诊断。策略编号不沿用旧组结果，新组合全部重新仿真。</p>
+        </div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- 06 CONTROL -->
+<section class="section dark" id="control">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="section-num">06</div>
+      <div>
+        <div class="kicker">M5 汇入控制 · 原稿 p.13</div>
+        <h2>先调速接近，再按实际间隙决定横移：<br>每一步都问“有没有安全后续”</h2>
+        <p class="lead">入口自动客车 R 不是看见一个间隙就冲进去。它先在两个候选间隙之间试算接近动作，把可能的后车响应与下一周期能采取的动作都算进期望代价，然后<strong>只执行首步</strong>，下个周期按实际车序重算。</p>
+      </div>
+    </div>
+
+    <div class="cycle-wrap reveal">
+      <div class="cycle-track" id="cycleTrack" aria-label="两阶段滚动决策演示">
+        <button type="button" class="cycle-step active" data-step="0"><span class="n">1</span><b>看向<br>目标间隙</b></button>
+        <button type="button" class="cycle-step" data-step="1"><span class="n">2</span><b>试算接近<br>−1 / 0 / +1</b></button>
+        <button type="button" class="cycle-step" data-step="2"><span class="n">3</span><b>等一个<br>响应 o</b></button>
+        <button type="button" class="cycle-step" data-step="3"><span class="n">4</span><b>选期望代价<br>最低的 u</b></button>
+        <button type="button" class="cycle-step" data-step="4"><span class="n">5</span><b>只执行首步<br>下周期重算</b></button>
+      </div>
+      <p class="cycle-caption" id="cycleCaption">R 同时看前车 P、后车 F 以及两个候选间隙。第一个问题不是“现在有没有空”，而是“这个缺口值不值得接近”。</p>
+      <div class="cycle-tools">
+        <button type="button" class="mini-btn" id="cycleToggle">⏸ 暂停演示</button>
+        <span class="cycle-status" id="cycleStatus">自动演示中 · 点击步骤也可手动查看</span>
+      </div>
+    </div>
+
+    <div class="control-grid">
+      <article class="card reveal">
+        <span class="tag navy">两阶段 · 一个公式</span>
+        <h3 style="margin-top:10px">不把“可能的让行”当作已发生的空间</h3>
+        <p>u 是接近动作（维持 0、减速 −1、加速 +1 m/s 的目标速度变化），o 是可能观察到的主线响应，v 是该响应下可行的继续、等待或改选。</p>
+        <div class="formula">Q(u) = 当前代价(u) + Σₒ P(o|u) · minᵥ 后续代价(v | o,u)</div>
+        <p style="margin-top:10px">候选首步必须在<strong>所有保留响应</strong>下都有安全后续动作；实际选择期望代价较低的 u。下一周期如果目标/车序变了，就重算——未发生的让行从不计入可用空间。</p>
+      </article>
+      <article class="card reveal" style="--d:.08s">
+        <span class="tag navy">连续时间里怎么做</span>
+        <h3 style="margin-top:10px">纵向 jerk 控速，横向五次曲线</h3>
+        <p>纵向以加加速度 j 为控制量，每 h=0.1 s 积分；每 0.2 s 更新规划一次，预测时域初取 10 s，只执行首个周期。受控客车 |j| ≤ 4 m/s³，速度不得超过车辆和路段有效上限。</p>
+        <div class="formula">s′ = s + vh + ah²/2 + jh³/6<br>v′ = v + ah + jh²/2<br>a′ = a + jh</div>
+        <p style="margin-top:10px">横向 y(r)=y₀+Δy(10r³−15r⁴+6r⁵)，0≤r≤1；以 3 s 起算并校验横向加速度/加加速度。中途改轨按当前 y、ẏ、ÿ 重新求边界条件。</p>
+      </article>
+    </div>
+
+    <div class="metric-pills reveal">
+      <div class="metric-pill"><b>0.1 s</b><span>物理积分步长 h</span></div>
+      <div class="metric-pill"><b>0.2 s</b><span>重新规划周期</span></div>
+      <div class="metric-pill"><b>10 s</b><span>预测时域初值</span></div>
+      <div class="metric-pill"><b>200 ms</b><span>规划预算；记录超时率与 P95</span></div>
+    </div>
+
+    <div class="control-grid" style="margin-top:18px">
+      <article class="card reveal">
+        <span class="tag navy">独立安全复核</span>
+        <h3 style="margin-top:10px">“看起来有缝”还不够</h3>
+        <div class="formula">g要求 = 2 + 0.36·v后 + 1.2·max(0, v后 − v前)</div>
+        <p>所需净距以米计、速度以 m/s 计；实际净距扣除两车半长。此外核对制动距离、车体包络、车序和剩余道路；<strong>跨线期间同时保护原车道与目标车道</strong>，步间用保守包络复核。</p>
+        <p class="tiny">这条公式是项目的开发判据，不是法规或实车标定阈值。有限时域通过检查，不能证明全程安全。</p>
+      </article>
+      <article class="card reveal" style="--d:.08s">
+        <span class="tag amber">复核不通过时怎么办</span>
+        <h3 style="margin-top:10px">每一步都保留退路</h3>
+        <div class="fail-list">
+          <div class="fail-row"><b>尚未横移</b><span>换目标间隙、推迟或减速；不得在无退路状态下继续加速接近末端。</span></div>
+          <div class="fail-row"><b>横移过程中</b><span>比较继续与连续撤回；禁止停车后靠横移完成并道，禁止瞬时跳回原车道。</span></div>
+          <div class="fail-row"><b>超时 / 无解</b><span>撤销失效指令，执行已验证的最低风险处置；保留失败快照与所有受影响车辆。</span></div>
+        </div>
+      </article>
+    </div>
+    <div class="quintic-note reveal">
+      <svg viewBox="0 0 180 80" role="img" aria-label="五次曲线横向平滑示意"><path d="M12 65 L168 65" stroke="#527d82" stroke-width="1" stroke-dasharray="3 5"/><path d="M12 65 L168 15" stroke="#e2a966" stroke-width="1" stroke-dasharray="3 5"/><path d="M12 65 C64 65,66 15,168 15" fill="none" stroke="#74e0ce" stroke-width="3" stroke-linecap="round"><animate attributeName="stroke-dashoffset" from="0" to="-38" dur="2.4s" repeatCount="indefinite" stroke-dasharray="0 0"/></path><circle r="5" fill="#74e0ce"><animateMotion path="M12 65 C64 65,66 15,168 15" dur="2.4s" repeatCount="indefinite"/></circle><text x="14" y="79" fill="#8cb6b7" font-size="10">原车道</text><text x="134" y="11" fill="#8cb6b7" font-size="10">目标车道</text></svg>
+      <span>横向不是瞬间“跳道”，而是从 3 s 起校验的五次曲线。中途改轨，要接得上位置、速度、加速度三条边界。</span>
+    </div>
+  </div>
+</section>
+
+<!-- 07 VERIFY -->
+<section class="section" id="verify">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="section-num">07</div>
+      <div>
+        <div class="kicker">M6 验证归因 · 原稿 p.14–16</div>
+        <h2>怎么知道它真的有用？<br>不能只看“最快的那一次”</h2>
+        <p class="lead">方案把验证拆成三个可回答的问题：<strong>单项/组合组织策略有没有用？同车信息有没有用？增益出在哪一层？</strong>每一行只替换一个环节，其他都用同一预约、可见信息、权限、安全复核、时限与随机数流。</p>
+      </div>
+    </div>
+
+    <div class="exp-grid">
+      <article class="exp-card reveal">
+        <div class="big">240</div>
+        <span class="tag">试验一 · 组织策略</span>
+        <h3 style="margin-top:9px">八种组合，逐项拆开</h3>
+        <p>000 基线、100/010/001 单项、110/101/011 双项、111 三项全开。3 档主线需求 × 8 组 × 10 个共同种子 = 240 次。</p>
+        <div class="chips"><span class="chip">3,000</span><span class="chip">4,000</span><span class="chip">5,400 辆/h</span><span class="chip">入口 480</span></div>
+        <p class="tiny" style="margin-top:11px">交互例：L<sub>011</sub>−L<sub>010</sub>−L<sub>001</sub>+L<sub>000</sub>，检查联合是否超过两个单项之和。</p>
+      </article>
+      <article class="exp-card reveal" style="--d:.08s">
+        <div class="big">C3 vs C1/C2/C4</div>
+        <span class="tag amber">试验二 · 同车信息</span>
+        <h3 style="margin-top:9px">同一均值，分布可能不同</h3>
+        <p>固定 111 和同一融合模型，比较同车更新 C3、统一 22.5° C1、固定群体 C2、错配历史 C4。三种人群同均值：全 22.5°、0/45° 各半、0–45° 均匀。</p>
+        <div class="chips"><span class="chip">C0 匀速外推</span><span class="chip">C1 统一先验</span><span class="chip">C2 固定群体</span><span class="chip">C3 同车更新</span><span class="chip">C4 错配历史</span></div>
+      </article>
+      <article class="exp-card reveal" style="--d:.16s">
+        <div class="big">2 × 2</div>
+        <span class="tag">试验三 · 哪一层起作用</span>
+        <h3 style="margin-top:9px">固定 vs 更新：M4 与 M5</h3>
+        <p>固定组织和模型，只改变 M4、M5 获得的偏好信息：两层固定、仅上层更新、仅下层更新、两层都更新。逐次追踪“概率→建议→实际指令→安全否决→完成”。</p>
+        <div class="chips"><span class="chip good">概率变</span><span class="chip good">建议变</span><span class="chip good">实发变</span><span class="chip">实际动作</span><span class="chip">结局</span></div>
+      </article>
+    </div>
+
+    <div class="gateboard">
+      <section class="gate-main reveal">
+        <span class="tag navy">主要终点与保护条件</span>
+        <h3>一项主目标，三道保护，一条安全底线</h3>
+        <div class="formula">L = Σᵢ min(t完全汇入,ᵢ − t预约,ᵢ, H) / N</div>
+        <p class="small" style="color:#b6d1ce;margin-top:11px">N 包含全部预约入口自动客车；未入网、未完成、末端停车失败、无解都记 H，不能让“失败车”从分母消失。每车只计一次。</p>
+        <div class="gates" style="margin-top:16px">
+          <div class="gate"><b>L ↓</b><span>入口 AP 平均截尾耗时降低</span><em>目标</em></div>
+          <div class="gate"><b>Q 不降</b><span>主线直行通过量</span><em>保护</em></div>
+          <div class="gate"><b>W / E 不升</b><span>主线全预约延误 / 错过出口率</span><em>保护</em></div>
+          <div class="gate"><b>安全 0</b><span>碰撞、重叠、错车序、无退路逐例回放</span><em>暂停验收</em></div>
+        </div>
+        <p class="tiny" style="color:#89b2b5;margin-top:15px">按独立路网种子成组配对重抽，报告 95% 区间；正式判定保护指标相应单侧界限，证据不足就不宣称通过。出现未解释安全失效即暂停。</p>
+      </section>
+      <aside class="gate-side reveal">
+        <span class="tag amber">独立验证 · 不要偷看开发</span>
+        <h3>开发用来估计，验证只用新种子</h3>
+        <p>用开发样本估计配对差方差，以最小实际效应与 80% 功效定新种子数；多项比较按 Holm 校正。整网试验与原 7D 分开，后者仍按 FULL_AP 与 P3_AP、至少 30 对新种子、20,000 次重抽及原三指标联合判据执行。</p>
+        <div class="checklist">
+          <div class="checkitem">每个指标都要有分母：失败与未完成保留在 H / 保护指标里</div>
+          <div class="checkitem">先安全，后效率；安全事件保留背景车辆</div>
+          <div class="checkitem">还报加速度、加加速度、急减速事件，不能只报完成率</div>
+          <div class="checkitem">真实轨迹无个体 SVO 真值：1,226 份问卷只能提出情景，不能直接换算为 θ 或采纳概率</div>
+        </div>
+      </aside>
+    </div>
+
+    <div class="limits">
+      <div class="warning-strip reveal"><b>证据边界：</b>这份《技术方案（组会修订版）》写作时用于第 7.6 阶段设计与联调；新策略、同窗模型比较与整网效果<strong>仍待运行</strong>。旧开发结果只能保持原定义，不能直接当作本轮新方案的结论。</div>
+      <details class="reveal"><summary>打开：稿中列出的历史证据，为什么“必须重做”</summary><div class="details-body">
+        <div class="table-wrap"><table><thead><tr><th>旧记录</th><th>已有结果</th><th>本轮必须补做</th></tr></thead><tbody>
+          <tr><td>7.2 局部控制</td><td>主动在线 429 次，被动 232，固定先验也 429。</td><td>把自车调速与在线更新拆开：多出的 197 次不能归给个体识别。</td></tr>
+          <tr><td>exiD 地点 4</td><td>纵向让行命中 7/65→59/65，无偏好模型同为 59/65。</td><td>检查前车制动误报；只在仿真有真值时评价 θ 误差。</td></tr>
+          <tr><td>US-101 历史回放</td><td>653 条轨迹；LR Brier 0.12941→0.12925。</td><td>差值仅 0.00016；按整车隔离、三时段轮换、同一 2 s 历史重比。</td></tr>
+          <tr><td>时标及安全</td><td>修正时标后 1,406 条中 247 条改选；早期六种子仍有 230 段净距不足。</td><td>重跑闭环，保留无解初态及 R0009 等历史反例，复核步间最小净距。</td></tr>
+        </tbody></table></div>
+        <p style="margin-top:11px">压力试验另测：主线货车 30%、入口 240/720 辆/h、服务区 5%/20%、自动车 0/40%、位置偏差 ±2 m、延迟 0.4 s。自动车为零时只报告道路组织效果。</p>
+      </div></details>
+    </div>
+
+    <div class="details-stack reveal">
+      <details>
+        <summary>展开完整对照表：每项主方法与三个对比对象 <!-- 11 rows --></summary>
+        <div class="details-body"><div class="table-wrap"><table class="table-narrow"><thead><tr><th>任务及主方法</th><th>对照一</th><th>对照二</th><th>对照三</th><th>主要评价</th></tr></thead><tbody>
+          <tr><td>M1 分车型、分时段预约重放</td><td>定时距均匀到达</td><td>分时泊松到达</td><td>拟合对数正态时距</td><td>留出断面流量、时距分布误差</td></tr>
+          <tr><td>M2 可达图与到达时窗筛选</td><td>固定距离触发</td><td>固定剩余时间</td><td>静态净距筛选</td><td>可行候选漏筛率、误放率、耗时</td></tr>
+          <tr><td>M3 轻量 Transformer</td><td>逻辑回归 LR</td><td>多层感知机 MLP</td><td>门控循环网络 GRU</td><td>逐车 Brier、受迫减速误报、时延</td></tr>
+          <tr><td>M3 时序与 SVO 融合</td><td>纯 SVO 博弈</td><td>纯 Transformer</td><td>SVO＋GRU</td><td>概率校准及实发动作改变率</td></tr>
+          <tr><td>M3 同车后验 C3</td><td>统一 22.5° 的 C1</td><td>固定群体 C2</td><td>错配历史 C4</td><td>同车信息对动作与耗时的增量</td></tr>
+          <tr><td>M3 条件轨迹 GMM/GMR</td><td>匀速外推</td><td>恒加速度外推</td><td>条件变分自编码器</td><td>轨迹误差、区间覆盖、间隙校准</td></tr>
+          <tr><td>M3 采纳 Logit</td><td>固定接受率</td><td>按车型分组频率</td><td>随机森林分类</td><td>有回执时比较 Brier 与校准</td></tr>
+          <tr><td>M4 三项联合 111</td><td>仅出口 100</td><td>仅 L3 调节 010</td><td>仅入口 001</td><td>汇入耗时、主线延误、驶出失败</td></tr>
+          <tr><td>M4 仅 L3 动态优化</td><td>固定混行</td><td>固定客专</td><td>仅按货车占比切换</td><td>分车型延误、清空失败、切换数</td></tr>
+          <tr><td>M5 两阶段滚动选隙</td><td>首个可行间隙</td><td>最大可行净距</td><td>单阶段确定性 MPC</td><td>完成率、截尾耗时、安全否决</td></tr>
+          <tr><td>M6 按种子配对自助法</td><td>配对 t 区间</td><td>配对置换检验反演</td><td>按种子删一法</td><td>已知效应模拟的覆盖率、区间宽度</td></tr>
+        </tbody></table></div></div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- 08 SOURCES -->
+<section class="section alt" id="sources">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="section-num">08</div>
+      <div>
+        <div class="kicker">资料核验与复现 · 原稿 p.17</div>
+        <h2>道路不是凭空画出来的：<br>工程依据、现场待核与边界</h2>
+        <p class="lead">本方案把“公开资料能确定什么”和“为了仿真暂取什么”分开写。公告与规范用来限定可采用的规则和几何；地图点只帮助定位，不能推算匝道长度。D、实线端点、实际牌值等仍需现场核对。</p>
+      </div>
+    </div>
+
+    <div class="grid2">
+      <div class="refs reveal">
+        <div class="ref"><b>[1] 盘锦市人民政府 · 通车公告</b><strong>京哈高速改扩建路段北京方向 7 月 30 日通车</strong><span>2025-07-27：单向布局、双侧应急车道、L3 准行车型、四级预告、约 800 m 禁跨及改扩建边界。</span></div>
+        <div class="ref"><b>[2] 辽宁省交通运输厅 · 招标公告</b><strong>绥中至盘锦改扩建工程机电工程</strong><span>第 2 节工程概况：双向十车道、路基宽 55 m、设计速度 120 km/h。</span></div>
+        <div class="ref"><b>[3] 辽沈晚报 · 匝道封闭</b><strong>兴城收费站部分匝道封闭</strong><span>2025-04-07：核对沈阳往北京的兴城出口及兴城往北京的入口。</span></div>
+        <div class="ref"><b>[4] 盘锦市人民政府 · 沈阳方向通告</b><strong>仅引用 K400 里程标识</strong><span>2025-09-26：未将反向施工安排套用到北京方向。</span></div>
+        <div class="ref"><b>[5] 辽宁省高速公路实业发展有限责任公司</b><strong>兴城服务区</strong><span>运营方资料给出服务区位置 395.8 km，支持设施级里程差计算。</span></div>
+        <div class="ref"><b>[6] 高德地图 · 兴城收费站入口</b><strong>山海关方向定位点</strong><span>不能同时代表合流鼻和分流鼻，也不能用于推算匝道长度。</span></div>
+        <div class="ref"><b>[7] 交通运输部 · JTG D20—2017</b><strong>《公路路线设计规范》</strong><span>查 6.2.1、6.2.4、11.3.2，以及第 70–71 页图表 11.3.8；核对平行式入口、直接式出口及坡度修正。</span></div>
+        <div class="ref"><b>[8] 辽宁省交通运输厅 · 限速答复</b><strong>关于在全省高速公路推行分车型限速建议的答复</strong><span>2026-08-04：核对分车型、分车道组合限速方式；不提供兴城各车道现场牌值。</span></div>
+        <div class="ref"><b>[9] 项目原始材料</b><strong>《组会汇报 12.25》及技术方案修订版</strong><span>重点复核原文第 6–10、14–28 页；历史数据来自原稿，本次未重新运行。</span></div>
+        <div class="ref"><b>[10] 中国铁建大桥工程局 · 第二合同段</b><strong>京哈高速绥盘段招标公告（转载）</strong><span>2025-03-20：K313+300 至 K339+000 标准断面，作为同项目参考。</span></div>
+      </div>
+      <div class="reveal">
+        <div class="card">
+          <span class="tag amber">去现场要对什么</span>
+          <h3 style="margin-top:9px">这些量仍待核，不是“已知实测”</h3>
+          <div class="stack-list">
+            <div class="stack-item"><b>D</b><span>合流鼻至分流鼻的实测距离，以及两侧鼻端真实坐标。</span></div>
+            <div class="stack-item"><b>线</b><span>变速车道端点、实线起止与约 800 m 禁跨段的实际桩号。</span></div>
+            <div class="stack-item"><b>坡</b><span>纵坡、是否双车道或直接式入口；会改变加速段长度与参数。</span></div>
+            <div class="stack-item"><b>牌</b><span>各车道现场限速、货车限行与可变车道实际状态序列。</span></div>
+          </div>
+          <p class="tiny" style="margin-top:13px">保留路网版本、车辆预约、随机数流及决策日志。原项目复核入口为 stage7/rev72、stage7/rebuild、stage7/guidance/ablation.json 与 stage7/protocol.md。</p>
+        </div>
+        <div class="callout teal" style="margin-top:17px"><div class="mark">✓</div><div class="small"><strong>本页的阅读原则：</strong>凡写“暂取 / 初值 / 假设 / 待核”的，都是可替换的研究设定；凡写“建议 / 必须 / 禁止”的，才是进入约束的实现规则。别把仿真初值当作京哈实录，也別把旧历史结果当作本轮已通过。</div></div>
+      </div>
+    </div>
+
+    <div class="endcard reveal">
+      <div class="kicker" style="color:#90ddd0">把这份方案收成五句话</div>
+      <h2>先看路，再看人，<br>最后才看控制。</h2>
+      <p>如果只能记住五句话，就记这五句：</p>
+      <div class="recap">
+        <div><b>01 · 场景</b>先入后出：先帮入口 R 进入，再追踪出口分流。</div>
+        <div><b>02 · 规则</b>五车道权限先行：L3 可变但方向不变，800 m 是硬边界不是预告。</div>
+        <div><b>03 · 读懂</b>后车减速先问是否受迫，再看它是否主动让；θ 是偏好，不是可观测标签。</div>
+        <div><b>04 · 控制</b>两阶段滚动选隙：把响应概率与安全后续都算进代价，只执行首步。</div>
+        <div><b>05 · 验证</b>全预约 L↓，Q/W/E 不恶化，安全是底线；没有证据就不说通过。</div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<button class="top-btn" id="topBtn" type="button" aria-label="回到顶部">↑</button>
+<footer class="footer">
+  <div class="wrap"><span>依据：《京哈高速十车道_技术方案_组会修订版.docx》 · 第七阶段 / 12月25日组会后修订稿 · 2026-12-27 交互解读</span><span>交互式图解 · 不替代原稿与冻结证据</span></div>
+</footer>
+
+<script>
+document.documentElement.classList.add('js');
+(function(){
+  'use strict';
+  var reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // reading progress
+  var bar = document.getElementById('readbar');
+  function updateProgress(){
+    var h = document.documentElement.scrollHeight - window.innerHeight;
+    var p = h > 0 ? Math.min(1, Math.max(0, window.scrollY / h)) : 0;
+    if(bar) bar.style.width = (p * 100).toFixed(2) + '%';
+  }
+  window.addEventListener('scroll', updateProgress, {passive:true});
+  updateProgress();
+
+  // reveal on scroll
+  var revealEls = Array.prototype.slice.call(document.querySelectorAll('.reveal'));
+  if(!('IntersectionObserver' in window) || reduced){
+    revealEls.forEach(function(el){el.classList.add('in');});
+  } else {
+    var revealObs = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){ if(en.isIntersecting){ en.target.classList.add('in'); revealObs.unobserve(en.target); } });
+    }, {threshold:0.1, rootMargin:'0px 0px -5% 0px'});
+    revealEls.forEach(function(el){revealObs.observe(el);});
+  }
+
+  // active nav
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav-link'));
+  var sections = navLinks.map(function(a){return document.querySelector(a.getAttribute('href'));}).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var navObs = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id);});
+        }
+      });
+    }, {rootMargin:'-35% 0px -60% 0px', threshold:0});
+    sections.forEach(function(s){navObs.observe(s);});
+  }
+
+  // hero motion toggle
+  var heroSvg = document.querySelector('.hero-road');
+  var motionBtn = document.getElementById('toggleMotion');
+  var motionPaused = false;
+  function setMotionPaused(p){
+    motionPaused = p;
+    if(motionBtn) motionBtn.textContent = p ? '▶ 继续动画' : '⏸ 暂停动画';
+    if(!heroSvg) return;
+    try { p ? heroSvg.pauseAnimations() : heroSvg.unpauseAnimations(); } catch(e) {}
+  }
+  if(motionBtn){
+    if(reduced) setMotionPaused(true);
+    motionBtn.addEventListener('click', function(){ setMotionPaused(!motionPaused); });
+  }
+
+  // modules
+  var moduleData = {
+    M1: {num:'M1', role:'场景输入', method:'分车型路网与逐车预约表', output:'几何、通行权限、到达与路线', body:'先搭舞台：把 7.2 km 的“先入后出”路网、五条主线和匝道、四类车辆、四条路径与逐车预约固定下来。后续所有策略读同一份外生输入；车号贯穿全程，路线和授权在分组前确定。', note:'这一层决定“谁会出现、何时出现、走哪条路、谁能被协调”。'},
+    M2: {num:'M2', role:'动作筛选', method:'车道可达性和时空间隙筛选', output:'可行车道、车对及拒绝原因', body:'先问“这件事值不值得考虑”：车辆能力、标线、剩余道路、到达时窗、前后净距与安全后续是否允许。M2 只提交候选、目标车对和剔除原因，不替 M5 发指令；不能放松安全去“凑一个候选”。', note:'安全不是最后才检查，而是从候选生成立刻开始约束。'},
+    M3: {num:'M3', role:'行为预测', method:'SVO 博弈、时序预测与同车更新', output:'不同接近动作下的响应概率与轨迹', body:'对每个可行响应 K/Y/L/A，先算运动基准与双方代价，再加时序网络修正；在不重叠的新观测上按同车证据作贝叶斯更新。输出概率与条件轨迹，不输出“命令后车让行”。', note:'θ 不是可直接观测的标签；受迫减速不能拿来更新偏好。'},
+    M4: {num:'M4', role:'交通组织', method:'出口分批、L3 准入、入口预留', output:'车道规则、个车建议及有效时窗', body:'三种“软协调”各有边界：S1 改驶出换道时窗，S2 改 L3 准入状态，S3 改入口附近的车对与预留时窗。它们发的是请求或规则状态，不等于驾驶人一定接受；实际间隙没形成就不能当成功。', note:'M4 可以协调环境，但不能把预测或建议当成已发生的动作。'},
+    M5: {num:'M5', role:'汇入控制', method:'两阶段滚动选隙与轨迹安全复核', output:'本周期实际下发的车辆指令', body:'只直接控制入口自动客车 R。先试算接近动作 u 与响应分支，再选期望代价低的动作；纵向用 jerk 控速、横向用五次曲线。每周期只执行首步，下一周期按真实车序重算。', note:'未发生的让行不计入可用空间；200 ms 超时要有已验证退路。'},
+    M6: {num:'M6', role:'验证归因', method:'共同种子配对与全预约核算', output:'安全、效率和机制贡献的区间估计', body:'用同一批预约、同一随机数和配对块比较：组织策略有没有用、同车信息有没有用、增益出现在哪一层。L、Q、W、E 四个指标一起看，失败与未完成留在分母里；安全事件逐例回放。', note:'估计可靠性和“有没有用”是两件事，不能互相替代。'}
+  };
+  var moduleBtns = Array.prototype.slice.call(document.querySelectorAll('.module-btn'));
+  var modulePanel = document.getElementById('modulePanel');
+  function setModule(id){
+    var d = moduleData[id]; if(!d) return;
+    modulePanel.setAttribute('data-watermark', d.num);
+    moduleBtns.forEach(function(b){b.setAttribute('aria-selected', String(b.dataset.mod === id));});
+    modulePanel.innerHTML = '<div class="mtop"><b>' + d.num + ' / 6 · ' + d.role + '</b></div><h3>' + d.role + '</h3><p>' + d.body + '</p><div class="meta-pair"><div class="meta-box"><small>主方法</small><span>' + d.method + '</span></div><div class="meta-box"><small>交给下一步</small><span>' + d.output + '</span></div></div><p style="margin-top:16px;margin-bottom:0;font-size:13px;color:#9ed3c9">' + d.note + '</p>';
+  }
+  moduleBtns.forEach(function(b){b.addEventListener('click', function(){setModule(b.dataset.mod);});});
+  setModule('M1');
+
+  // lane mode
+  var l3 = document.getElementById('lane3');
+  var l3label = document.getElementById('l3label');
+  var l3Note = document.getElementById('l3Note');
+  var l3btns = Array.prototype.slice.call(document.querySelectorAll('[data-l3]'));
+  function setL3(mode){
+    l3.dataset.mode = mode;
+    l3label.textContent = mode === 'passenger' ? '客车专用 · 需清空' : '可变车道 · 混行';
+    l3btns.forEach(function(b){b.setAttribute('aria-pressed', String(b.dataset.l3 === mode));});
+    l3Note.innerHTML = mode === 'passenger'
+      ? '<strong>当前是客车专用：</strong>先停新货车，待在道货车和换道车辆清空后同步标志；300 s 未清空则恢复混行。L4/L5 仍只供客车，L1/L2 仍客货混行。'
+      : '<strong>当前是混行：</strong>L3 允许货车进入；在 M2、M4、M5 中都要按当前车道权限重新计算可行集。';
+  }
+  l3btns.forEach(function(b){b.addEventListener('click', function(){setL3(b.dataset.l3);});});
+
+  // strategy switches
+  var on = {S1:true,S2:true,S3:true};
+  var switchEls = Array.prototype.slice.call(document.querySelectorAll('[data-strategy]'));
+  var strategyList = document.getElementById('strategyList');
+  var strategyCode = document.getElementById('strategyCode');
+  var strategyTitle = document.getElementById('strategyTitle');
+  var strategyLead = document.getElementById('strategyLead');
+  var strategyDefs = {
+    S1: {title:'出口分批换道', text:'在出口预告区按剩余合法时间错开驶出请求，目标减少出口附近集中换道、错过出口与换道位置。'},
+    S2: {title:'L3 客货准入调节', text:'按分车型需求、外侧排队、L3 货车数和出入口压力，比较维持与切换；混行与客车专用之间清空过渡。'},
+    S3: {title:'入口间隙预留', text:'预测 R 到达时刻，比较不干预、主线柔和调速、向内移一道的代价；只向获准且路线相容的车发请求。'}
+  };
+  function renderStrategy(){
+    var code = ['S1','S2','S3'].map(function(k){return on[k] ? '1' : '0';}).join('');
+    strategyCode.textContent = code;
+    switchEls.forEach(function(b){b.setAttribute('aria-pressed', String(on[b.dataset.strategy]));});
+    var names = Object.keys(on).filter(function(k){return on[k];});
+    if(!names.length){
+      strategyTitle.textContent = '基线 000';
+      strategyLead.textContent = '三项都不开启：保留四级预告、客货分道、L3 既有状态和双实线，车辆按自主规则行驶。';
+      strategyList.innerHTML = '<div class="baseline-item">这就是共同参照 B：不是“什么都不管”，而是保留全部基础规则与安全约束。</div>';
+      return;
+    }
+    strategyTitle.textContent = names.length === 3 ? '三项同时开启' : names.map(function(k){return strategyDefs[k].title;}).join(' + ');
+    strategyLead.textContent = names.length === 3
+      ? '这就是 111 组。下一轮与 000、三个单项和三个双项分别比较，才能分清联合、单项和交互。'
+      : (names.length === 1 ? '单项开启：只改变这一项控制量，其他保持基线。' : '双项组合：可以检查一个策略是否改变另一个策略的收益。');
+    strategyList.innerHTML = '<div class="baseline-item">始终保留：四级预告、客货分道、L3 既有状态、双实线与安全约束。</div>' + names.map(function(k){
+      return '<div class="active-item"><b>' + k + ' · ' + strategyDefs[k].title + '</b><span>' + strategyDefs[k].text + '</span></div>';
+    }).join('');
+  }
+  switchEls.forEach(function(b){b.addEventListener('click', function(){on[b.dataset.strategy] = !on[b.dataset.strategy]; renderStrategy();});});
+  renderStrategy();
+
+  // SVO slider and chart
+  var thetaRange = document.getElementById('thetaRange');
+  var thetaValue = document.getElementById('thetaValue');
+  var yprob = document.getElementById('yprob');
+  var curvePath = document.getElementById('curvePath');
+  var curveDot = document.getElementById('curveDot');
+  function probY(deg){
+    var t = deg * Math.PI / 180;
+    return 1 / (1 + Math.exp(3 * Math.cos(t) - 7 * Math.sin(t)));
+  }
+  var pts = [];
+  for(var a=0; a<=45.0001; a+=0.25){
+    var xx = 70 + (a/45)*570, yy = 240 - probY(a)*180;
+    pts.push((pts.length ? 'L' : 'M') + xx.toFixed(2) + ' ' + yy.toFixed(2));
+  }
+  if(curvePath) curvePath.setAttribute('d', pts.join(' '));
+  function updateSVO(){
+    if(!thetaRange) return;
+    var a = parseFloat(thetaRange.value), p = probY(a);
+    thetaValue.textContent = a.toFixed(1);
+    yprob.textContent = (p*100).toFixed(1) + '%';
+    var x = 70 + (a/45)*570, y = 240 - p*180;
+    curveDot.setAttribute('cx', x.toFixed(1)); curveDot.setAttribute('cy', y.toFixed(1));
+    thetaRange.setAttribute('aria-valuetext', a.toFixed(1) + '度，选择Y概率约' + (p*100).toFixed(1) + '%');
+  }
+  if(thetaRange){thetaRange.addEventListener('input', updateSVO); updateSVO();}
+
+  // decision cycle
+  var stepEls = Array.prototype.slice.call(document.querySelectorAll('.cycle-step'));
+  var cycleCaption = document.getElementById('cycleCaption');
+  var cycleToggle = document.getElementById('cycleToggle');
+  var cycleStatus = document.getElementById('cycleStatus');
+  var captions = [
+    'R 同时看前车 P、后车 F 以及两个候选间隙。第一个问题不是“现在有没有空”，而是“这个缺口值不值得接近”。',
+    '对每个候选间隙，试算维持 0、减速 −1、加速 +1 m/s 的接近动作。每个候选首步，都必须在所有保留响应下仍留安全退路。',
+    '主路车会怎么响应？K 跟驰、Y 纵向让行、L 换道、A 加速先行各有概率 P(o|u)。未发生的让行，不能当成已经空出来的空间。',
+    '把当前代价与每种响应下的最优后续代价加权：Q(u)=当前代价(u)+Σ P(o|u)·min后续代价。选期望代价最低的动作 u。',
+    '只执行首步；下一周期按实际车序、实际间隙和真实执行结果重新计算。模型不是一次性规划到底，而是滚动地把风险控制在眼前这一小步。'
+  ];
+  var cycleIdx = 0, cycleTimer = null, cyclePlaying = false;
+  function showStep(i){
+    cycleIdx = (i + stepEls.length) % stepEls.length;
+    stepEls.forEach(function(el,j){el.classList.toggle('active', j===cycleIdx);});
+    cycleCaption.textContent = captions[cycleIdx];
+  }
+  function stopCycle(){
+    if(cycleTimer){clearInterval(cycleTimer); cycleTimer=null;}
+    cyclePlaying=false;
+    if(cycleToggle) cycleToggle.textContent='▶ 播放演示';
+    if(cycleStatus) cycleStatus.textContent='已暂停 · 点击步骤也可手动查看';
+  }
+  function startCycle(){
+    if(reduced) return;
+    if(cycleTimer) clearInterval(cycleTimer);
+    cyclePlaying=true;
+    if(cycleToggle) cycleToggle.textContent='⏸ 暂停演示';
+    if(cycleStatus) cycleStatus.textContent='自动演示中 · 点击步骤也可手动查看';
+    cycleTimer=setInterval(function(){showStep(cycleIdx+1);},2600);
+  }
+  stepEls.forEach(function(el){el.addEventListener('click', function(){stopCycle(); showStep(parseInt(el.dataset.step,10));});});
+  if(cycleToggle) cycleToggle.addEventListener('click', function(){if(cyclePlaying) stopCycle(); else startCycle();});
+  if(!reduced) startCycle();
+
+  // back to top
+  var topBtn = document.getElementById('topBtn');
+  function checkTop(){ if(topBtn) topBtn.classList.toggle('show', window.scrollY > 700); }
+  window.addEventListener('scroll', checkTop, {passive:true}); checkTop();
+  if(topBtn) topBtn.addEventListener('click', function(){window.scrollTo({top:0,behavior:reduced?'auto':'smooth'});});
+})();
+</script>
+</body>
+</html>
