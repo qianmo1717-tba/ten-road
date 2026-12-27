@@ -24,6 +24,14 @@ python -B verify_handoff.py --restore
 
 **归档边界**　公开复核副本不等同于全部原始轨迹。原始文件清单在恢复后的 work/manifest_*.csv、v21/results/files.csv 和 v22/tables/inventory.csv。SHA-256 只能校验文件，不能重建轨迹。[Releases](https://github.com/qianmo1717-tba/ten-road/releases) 只按已发布、摘要吻合的具体分卷认定可用。未取得原始状态时从冻结程序生成独立的开发回放并标明来源，不能声称复核了缺失的原始逐帧记录。第三方原始数据、问卷和凭据不随公开副本提供。
 
+## 轨迹归档进度
+
+| 已核对的发布 | 内容 | 压缩包 SHA-256 |
+|---|---|---|
+| [B01 首块八组](https://github.com/qianmo1717-tba/ten-road/releases/tag/rev76-raw-dev-01) | 2.0，3000 辆/h，1761001，000 至 111。8 个原路径，4 份不同的 states.bin | `811b5fd6f53882b77f42a3d6b23ffe39e592a772c3de4d5bffab0ca4eddc7b92` |
+
+[第二阶段去重记录](archive/duplicate_paths.csv.xz)含 13,562 行，按原相对路径、首次去重时保留的副本、字节数、SHA-256 记录。xz 数据的 SHA-256 为 `5f6c0452f4d9b2deeacf5bfc5cace1199d80cb6e4784411c1cce506cae75ac0e`。这是一份历史操作记录，后续已发布的内容可能只在 Releases。以上表格只列已核验的批次，不能据此认定所有轨迹已经上线。
+
 ## 按需恢复原始数据
 
 原始状态按 SHA-256 去重。先运行上面的复核副本恢复命令，再把所需的已发布 ZIP 下载到 downloads 目录。[recover_raw.py](recover_raw.py) 依据 8 份实验清单查找同一内容，支持原始工作区或以哈希命名的分卷。只安装标准 Python 即可。
