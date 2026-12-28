@@ -1,5 +1,7 @@
 # 7.6 第三阶段接手入口
 
+[综合技术方案](proposal/README.md) · [Word 版](proposal/ten-road-7.6.docx)
+
 更新于 2026-12-28。以 GitHub main 的当前提交为准。先核对[实验总结](03_实验总结.md)、[当前 724 个运行号](current_runs.csv)、[追加实验预登记](replication/protocol.md)、[首批冻结规则](protocol.md)和[统计与验收草案](validation_draft.md)。首批 README、历史索引和设计表保留生成时状态。
 
 ### M4 策略协同技术增补
