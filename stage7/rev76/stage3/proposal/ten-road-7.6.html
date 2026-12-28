@@ -11,6 +11,38 @@ section:not(#overview){padding-block:clamp(48px,5vw,86px)}#framework{padding-top
 @media(max-width:930px){.menu{display:block}.nav{display:none;position:absolute;top:100%;height:auto;left:0;width:100%;background:white;box-shadow:0 12px 14px #19413214;padding:15px;gap:8px}.nav.show{display:grid}.nav a{padding:8px}.nav a.on:after{display:none}.tools{margin-left:auto}.intro{display:block}.player{width:fit-content;margin-top:18px}.flow{grid-template-columns:repeat(3,1fr)}.module:nth-child(3):after{display:none}.module{padding:14px}.legend{gap:8px}.mobile{display:inline}.focus,.case{grid-template-columns:1fr;gap:14px}.focus dl{padding-left:0;border:none}.switches,.decision,.loop{grid-template-columns:1fr;gap:12px}.decision>div+div{border:0;padding:0}.decision b{margin-bottom:4px;font-size:16px}.switch p{margin-top:6px}.split{grid-template-columns:1fr}.panel{padding:22px}.heading{flex-wrap:wrap;gap:14px}.switch small{margin-top:4px}.map{min-width:1000px}}
 @media(max-width:600px){.brand{font-size:19px}.brand>svg{width:32px}.tools .btn{font-size:13px;padding:7px 10px}header .wrap{height:60px}.wrap{width:90%}.intro{padding-top:26px}.eyebrow{font-size:13px}.intro h1{font-size:clamp(27px,7.6vw,36px);margin:12px 0}.intro p{font-size:15px}.intro h1 span{display:block}.player{font-size:13px}.player button{padding:3px 8px}.map{margin-top:6px}.legend .row{display:grid;grid-template-columns:1fr 1fr;gap:6px 16px;font-size:13px}.legend{padding-block:12px}.legend small{font-size:12px}.module{padding:12px}.flow{grid-template-columns:repeat(2,1fr);gap:12px}.module:after{display:none}.module strong{margin-top:8px}.module small{font-size:13px}.feedback{text-align:center;line-height:1.6}.focus{padding:20px}.focus dl{gap:8px 12px}.focus h3,h3{font-size:19px}.decision{padding-block:18px}#strategy .heading h2 span,#interaction .heading h2 span{display:table;margin-bottom:12px;font-size:14px}.seg{display:grid;width:100%;grid-template-columns:repeat(2,1fr)}.seg button{padding:7px 12px;font-size:14px}.heading{margin-bottom:20px}.heading p{font-size:15px}.panel{padding:17px}.panel h3{font-size:18px}.refs{gap:8px}.refs .btn{padding:8px 10px;font-size:14px}.feedback:before,.feedback:after{display:none}.loop{gap:18px}.feedback{font-size:13px}.case time{display:block;margin-bottom:4px}.readout output{font-size:20px}.readout{gap:6px}.readout label{font-size:15px}.bar{gap:8px}.eyebrow{letter-spacing:0}.mapframe{scroll-snap-type:x proximity}.pin{scroll-snap-align:center}.intro .small{font-size:13px;margin-top:12px;display:block}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+/* 模块图解与同车交互演示 */
+#detail{grid-template-columns:minmax(0,1.14fr) minmax(0,1fr);gap:30px;align-items:center;padding:26px;border:1px solid #e2ede9}
+#detail dl{border:0;padding:14px 0 0;margin-top:14px;gap:9px 16px;border-top:1px solid #d6e4df}
+#detail p,#detail dl{line-height:1.65}#detail .jump{margin-top:12px}
+.diagram{border:1px solid #d5e7e0;border-radius:14px;overflow:hidden;background:#fff;align-self:stretch;display:flex;flex-direction:column;justify-content:center}
+.diagram svg{width:100%;display:block;flex:1;min-height:210px;max-height:355px;background:#f9fcfa}
+.diagram figcaption{padding:14px 18px;font-size:15px;line-height:1.7;color:#365753;background:white;border-top:1px solid #dfebe6}
+.diagram figcaption strong{color:#006d5a;margin-right:8px}.diagram svg text,#liveScene text{font-family:"PingFang SC","Microsoft YaHei",system-ui,sans-serif}
+#lab{border-radius:18px;overflow:hidden;border:1px solid #d1e4dd;background:#fff;margin-bottom:32px;box-shadow:0 8px 25px #14393208}
+.labhead{padding:20px 24px;flex-wrap:wrap}.labhead h3{font-size:21px}.labhead small{display:block;margin-top:4px}.labhead .seg button{padding:8px 14px}
+#motion{display:grid;grid-template-columns:minmax(0,1.95fr) minmax(295px,1fr);background:#f3f9f6;border-block:1px solid #d5e7df}
+#street{align-self:center;min-width:0;padding:15px 0 14px}.moving-key{display:flex;align-items:center;gap:15px;flex-wrap:wrap;padding:0 20px 12px;font-size:14px}
+.moving-key .key:before{height:11px;width:11px;border-radius:50%}
+#liveScene{width:100%;height:auto;display:block}.clearances{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:12px 18px 0}
+.clearances>div{padding:10px 14px;border-radius:10px;border:1px solid #d9e8e2;background:white;font-size:14px;color:#4e6864}
+.clearances b{display:block;color:#066c59;line-height:1.45;font-variant-numeric:tabular-nums;font-size:16px}.clearances .fail b{color:#b94a16}
+#reason{background:white;padding:20px 22px;border-left:1px solid #d5e7df;display:flex;flex-direction:column;justify-content:center;min-width:0}
+#reason h4{font-size:20px;margin:7px 0}#reason p{font-size:15px;min-height:5em}#belief{width:100%;height:78px;margin-top:4px}
+#liveProb{font-size:26px;color:#007762;font-weight:720;font-variant-numeric:tabular-nums}
+#reason .scale{margin-top:0;font-size:13px}#reason .between{gap:4px}
+#reason .beliefNum{margin-top:12px;border-top:1px solid var(--line);padding-top:8px}
+#lab .steps{padding:0 22px 18px;display:grid;grid-template-columns:repeat(5,1fr);gap:6px}
+.steps button{font-weight:550;border-top:3px solid #dceae5;color:#496460;padding:10px 4px 3px;font-size:15px;line-height:1.6}
+.steps button.active,.steps button:hover{color:#00725b;border-color:#058872;background:linear-gradient(#e7f9f0,transparent)}.steps button.active{font-weight:700}
+#labctrl{padding:16px 22px;gap:12px;display:flex;align-items:center}#labctrl .btn{padding:9px 12px}#labctrl #run{min-width:92px}#labctrl input{flex:1;min-width:60px}#clock{font-size:14px;color:#455f59;font-variant-numeric:tabular-nums;white-space:nowrap}
+.labnote{background:#f6faf8;border-top:1px solid var(--line);padding:15px 22px;display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.labnote p{font-size:14px;flex:1;min-width:240px}.labnote b{color:#006957}.labnote .seg{flex:none;border:1px solid #dae8e2}.labnote .seg button{font-size:14px}
+#lab details{margin:0 22px;border-bottom:0}#lab summary{font-size:15px;padding:12px 0}#lab details p{font-size:15px}
+@media(max-width:1040px){#detail{grid-template-columns:1fr 1fr;padding:16px;gap:18px}#motion{grid-template-columns:minmax(0,1.6fr) minmax(280px,1fr)}.moving-key{gap:10px;font-size:13px}.clearances{gap:8px;padding-inline:12px}.clearances>div{padding:8px 10px}}
+@media(max-width:840px){#detail,#motion{grid-template-columns:1fr}#detail .diagram{max-width:630px;width:100%;margin:0 auto}.diagram svg{flex:none;height:auto;min-height:0}#reason{border-left:0;border-top:1px solid var(--line);padding:16px 20px}#reason p{min-height:0}#belief{height:60px}.labhead{padding:18px}.labhead .seg{width:100%;display:grid;grid-template-columns:repeat(3,1fr)}}
+@media(max-width:600px){#detail{padding:12px}#detail dl{gap:8px 10px;font-size:15px}#detail .copy{padding:0 5px}.diagram figcaption{font-size:14px;padding:10px 12px}#lab{margin-inline:-6px}.labhead{padding:14px 12px}.labhead h3{font-size:19px}.labhead .seg button{font-size:14px;padding:9px 1px}#labctrl{gap:7px;padding:10px}#labctrl .btn{padding:8px}#labctrl #run{min-width:45px}#labctrl .btn span{display:none}#lab .steps{padding:0 8px 10px;gap:3px}.steps button{font-size:13px;padding:8px 0}.labnote{padding:12px}.labnote .seg{width:100%}.labnote .seg button{padding:7px 0}.moving-key{padding:0 10px 10px;font-size:12px;gap:8px}.moving-key .key{gap:4px}.clearances{padding:9px 8px 0;gap:6px}.clearances>div{font-size:12px;padding:7px}.clearances b{font-size:13px}#lab details{margin:0 14px}#reason{padding:14px}.diagram svg{max-height:none}#reason h4{font-size:18px}}
 </style></head>
 <body>
 <header><div class="wrap between"><a href="#overview" class="brand"><svg viewBox="0 0 42 42" aria-hidden="true"><rect width="42" height="42" rx="11" fill="#007e69"/><path d="M5 35 14 7h4L13 35M37 35 28 7h-4l5 28" fill="white"/><path d="M21 7v5m0 4v7m0 4v8" stroke="white" stroke-width="2.4"/></svg>十车道<span>V7.6</span></a><nav class="nav"><a class="on" href="#overview">路段总览</a><a href="#framework">技术框架</a><a href="#strategy">策略协同</a><a href="#interaction">主动交互</a><a href="#evidence">实验验证</a></nav><div class="row tools"><a class="btn" data-doc="proposal/README.md" target="_blank"><i data-icon="book"></i>技术方案</a><button class="menu" aria-label="展开目录" aria-expanded="false"><i data-icon="menu"></i></button></div></div></header>
@@ -31,7 +63,7 @@ section:not(#overview){padding-block:clamp(48px,5vw,86px)}#framework{padding-top
 <div class="legendBar"><div class="wrap between legend"><div class="row"><span class="key" style="--c:#f28a27">入口自动客车 R</span><span class="key" style="--c:#07aa9c">主线目标车 F / P</span><span class="key" style="--c:#9572db">驶出车辆</span><span class="key path">规划路径</span></div><small>动态示意 · 长度与时间非等比例 · 鼻端间距暂取 4.2 km</small></div></div>
 </section>
 <section id="framework"><div class="wrap">
-<div class="between heading"><div><h2>技术框架</h2><p>从路网感知到效果验证，选择模块查看它接收的信息、判断依据和输出。</p></div><button class="btn" id="tour"></button></div>
+<div class="between heading"><div><h2>技术框架</h2><p>选择模块查看对应图解，或播放逻辑链，跟随一辆入口车从进入路网走到效果验证。</p></div><button class="btn" id="tour"></button></div>
 <div class="flow"></div><div class="feedback"><i data-icon="repeat"></i>M4 提供车道与可用时窗，M5 回传实际运动与否决原因</div>
 <div class="focus" aria-live="polite" id="detail"></div>
 <details id="geometry"><summary>路段几何、车道权限与混合交通</summary><div><p>以入口合流鼻端为 0 m。主线从 −2,000 延伸到 5,200 m。入口设 230 m 等宽加速段和 90 m 渐变段。首块出口预告牌在 1,200 m，后续三块在 2,200、3,200、3,700 m。3,400 至 4,200 m 禁跨 L3 与 L4。4,700 m 处统计主线直行量。</p><p>从外向内，L1、L2 客货混行，L3 可调货车准入，L4、L5 仅供客车通行。入口和主线车辆均可直行或进入服务区。主线与入口分别有 20% 的自动车，货车占比分别为 50% 和 15%。这些是合成开发输入，现场几何与交通量仍需校准。</p><p>背景车辆用 IDM 跟驰、MOBIL 换道。入口自动客车 R 由 M5 直接控制。主线自动客车经授权后独立复核，人工车可拒绝，主试验不直接调度自动货车。</p></div></details>
@@ -48,11 +80,28 @@ section:not(#overview){padding-block:clamp(48px,5vw,86px)}#framework{padding-top
 </div></section>
 <section id="interaction"><div class="wrap">
 <div class="heading"><h2><span>M3 + M5 · 车辆交互层</span>后车减速，入口车就能汇入吗？</h2><p>先区分主动让行和受迫制动，再比较接近与等待。即使选择接近，也要等实际间隙形成后才能横移。</p></div>
+<div id="lab">
+<div class="between labhead"><div><h3>同一处间隙，三种后车响应</h3><small>教学动画 · 初始车速均为 16 m/s · 镜头随车流移动</small></div><div id="modes" class="seg" aria-label="后车响应"><button>主动让行</button><button>受迫制动</button><button>继续跟驰</button></div></div>
+<div id="motion">
+<div id="street"><div class="moving-key"><span class="key" style="--c:#f28a27">R 入口车</span><span class="key" style="--c:#00a98f">F 目标后车</span><span class="key" style="--c:#5890bf">P 前车</span><span class="key path">候选位置</span></div>
+<svg id="liveScene" role="img" aria-label="入口车 R 和主线后车 F、前车 P 的相对运动，以及 R 插入后的前后净距" viewBox="0 0 800 300"></svg>
+<div class="clearances"><div id="rearBox">后方净距 · F 到 R<b id="rear"></b></div><div id="frontBox">前方净距 · R 到 P<b id="front"></b></div></div></div>
+<aside id="reason"><b class="green" id="stageTag"></b><h4 id="story"></h4><p id="storybody"></p>
+<div class="between beliefNum"><span class="small">下轮预测让行概率</span><output id="liveProb"></output></div>
+<svg id="belief" role="img" aria-label="46 个候选偏好角度的相对权重" viewBox="0 0 320 78" preserveAspectRatio="none"></svg>
+<div class="between scale"><span>0°</span><span id="beliefTag"></span><span>45°</span></div></aside></div>
+<div id="labctrl" role="group" aria-label="动画控制"><button class="btn dark" id="run"></button><button class="btn" id="again" aria-label="重播动画" title="重播"><i data-icon="reset"></i></button><input id="scrubber" type="range" min="0" max="800" value="0" step="1" aria-label="动画时间"><output id="clock">0.0 / 8.0 s</output><button class="btn" id="tempo" aria-label="动画速度">1×</button></div>
+<div class="steps" aria-label="跳到关键帧"><button>找间隙</button><button>看响应</button><button>辨原因</button><button>再决策</button><button>看结果</button></div>
+<div class="labnote"><p id="costline"></p><div class="seg" id="labcost"><button>等待代价 4.50</button><button>等待代价 4.00</button></div></div>
+<details><summary>如何读懂动画里的概率、净距和安全边界</summary><div>
+<p>动画固定同一后车，用下方让行曲线做一次简化更新。初始 46 个角度等权。取 第 1 秒至第 2 秒的观测，记各角度的让行概率为 pᵢ。若后车自主让行，权重乘 pᵢ。若它有选择却继续跟驰，权重乘 1 − pᵢ。受迫制动时保留原权重。归一化后，在相同假设下加权求和，得到下一轮让行预测。每次重播都从同一初态开始。</p>
+<p>动画以 4.8 m 车长计算 R 假如插入后与 F、P 的净距。每项数值依次表示当前净距与模型要求的最小距离。虚线框只表示拟汇入位置。即使成本支持接近，也要等两侧净距达标并有安全退路才能横移。</p>
+<p>为便于看清过程，假定其余道路、授权和退路条件已满足。示例只检验局部净距，省略完整的滚动规划和周围车流。动画及下方曲线均为教学算例，不对应实测轨迹或实验收益。</p></div></details></div>
 <div class="split"><div class="panel"><h3>偏好如何影响让行预测</h3><p>社会价值取向（SVO）用角度 θ 表示。示例中，后车让行会多付出 3 个单位的代价，入口车能少付出 7 个单位。</p>
 <div class="readout"><label for="theta">偏好角 <b id="deg"></b></label><output id="prob"></output></div><input type="range" min="0" max="45" step="1" id="theta" value="30"><div class="between scale"><span>0° · 只计自身代价</span><span>45° · 同等权衡</span></div>
 <svg class="plot" viewBox="0 0 440 180" role="img" aria-label="给定示例下，偏好角越大，预测让行概率越高"></svg>
 <small>沿用旧版教学算例 P(Y|θ) = 1 / [1 + exp(3cosθ − 7sinθ)]。曲线只演示代价权衡，不能用来读取真实驾驶人的偏好。</small></div>
-<div class="panel"><h3>预测何时会改变动作</h3><p>接近代价为 9 − 7p，p 是预测让行概率。拖动概率或切换等待代价，比较两种动作。代价相同时保留等待。</p>
+<div class="panel"><h3>预测何时会改变动作</h3><p>接近代价为 9 − 7p，p 是预测让行概率。此处可独立调整概率。等待代价与上方动画同步。代价相同时保留等待。</p>
 <div class="readout"><label for="probability">让行概率 p</label><output id="pct"></output></div><input type="range" min="0" max="1000" step="1" id="probability" value="691"><div class="between scale"><span>0%</span><button class="green" id="use">代入偏好算例</button><span>100%</span></div>
 <div class="seg" id="costs"><button>等待 4.50</button><button>等待 4.00</button></div>
 <div class="bar">接近代价<div class="track"><i id="ac"></i></div><b id="av"></b></div><div class="bar">等待代价<div class="track"><i id="wc" style="background:#8697ab"></i></div><b id="wv"></b></div>
@@ -134,6 +183,78 @@ function frame(ms){if(go&&seen){time+=Math.min(50,ms-prev)*.001*rate;paint()}pre
 new IntersectionObserver(e=>seen=e[0].isIntersecting).observe(road);
 function playback(){$('#play').innerHTML=icon(go?'pause':'play')+(go?'暂停演示':'播放演示')}
 $('#play').onclick=()=>{go=!go;playback()};$('#speed').onclick=()=>{rate=rate===1?2:rate===2?.5:1;$('#speed').textContent=rate+'×'};$('#reset').onclick=()=>{time=0;paint();go=true;playback()};paint();playback();requestAnimationFrame(frame);
+
+// M1–M6 share a single visual vocabulary.
+const jade='#007c68',ink='#183d40',rust='#b65118',dim='#496a67',orange='#ff9b31',aqua='#0ac3a7',sky='#77b9ec',violet='#ad8aec';
+function carAt(x,y,c,k='',size=1,brake=false,angle=0){
+  const badge=k?rect(-8,-8,16,16,'#16363f',5)+label(0,4.7,k,'white',13):'';
+  const lights=brake?[-6,6].map(v=>circ(-18,v,7,'#ff56394d')+circ(-18,v,3.2,'#ff431f')+circ(-18,v,1.6,'#fff4b5')).join(''):'';
+  return group(x,y,'<g transform="scale('+size+')">'+vehicle(c)+badge+lights+'</g>',angle)
+}
+function tagbox(x,y,w,h,t,fill,fg=ink,size=18){return rect(x,y,w,h,fill,9)+label(x+w/2,y+h/2+size*.35,t,fg,size)}
+function arrowpath(d,x,y,c,a=0){return line(d,c,2.5)+group(x,y,'<path d="M-9 -6L1 0 -9 6Z" fill="'+c+'"/>',a)}
+function deck(y,h){return rect(14,y,572,h,'#374e5c',12)+line('M20 '+(y+6)+'H580M20 '+(y+h-6)+'H580','#c3d5da',1.6)}
+function dimline(a,b,y,c){return line('M'+a+' '+y+'H'+b+'M'+a+' '+(y-6)+'v12M'+b+' '+(y-6)+'v12',c,2)}
+const figNotes=[
+ ['入口和出口共用一段主线','橙色入口车并入最外侧的 L1。紫色驶出车需要提前向外换道。两类车都要跟踪到各自终点。'],
+ ['两个间隙，只有一个保留','前后车同时满足净距要求，且横移结束后仍有安全退路，间隙才会交给下一步。'],
+ ['先看前车，再判断后车','上图中 P 匀速，F 额外减速。下图中 P 先制动，F 只能跟着减速。两种情况提供的偏好证据不同。'],
+ ['从三个请求到一个可行组合','S2 提供车道权限。若 S1 已无替代窗口，S3 仍可换目标，先保护 S1，再由 M5 复核动作。'],
+ ['让行和不让行都要有退路','预演两条分支后只执行当前首段。下一轮依据实测状态重算，并把实际运动反馈给 M4。'],
+ ['同一批预约，分别开关三项策略','条形表示 111 减 000 的入口耗时差。正数表示更慢。还须同时检验主线直行量、延误、驶出和安全。']
+];
+function moduleFig(i){
+  let s='',t=(x,y,str,c=ink,n=18)=>label(x,y,str,c,n);
+  if(i===0){
+    s=t(97,34,'主线来车')+arrowpath('M168 28H242',242,28,jade)+t(472,34,'北京方向 · 单向五车道',dim,17);
+    const roads='M33 280Q120 280 157 214M423 214Q460 280 565 280';
+    s+=line(roads,'#374e5c',36)+deck(54,182)+rect(15,128,570,34,'#216f69');
+    for(let j=0;j<5;j++){
+      let y=77+j*34;
+      if(j)s+=line('M16 '+(y-17)+'H584','#c4d1d3',1.3,'stroke-dasharray="12 10"');
+      s+=t(42,y+6,'L'+(5-j),'white',17)
+    }
+    s+=line('M40 280Q98 280 133 246T195 213H256','#ffca79',3,'stroke-dasharray="9 5"')+line('M300 179Q353 179 376 198T439 224Q474 281 555 280','#ddbdff',3,'stroke-dasharray="9 5"');
+    s+=carAt(209,77,sky)+carAt(480,77,white)+carAt(118,111,white)+carAt(333,111,navy)+carAt(432,145,white)+group(167,145,vehicle('#4391d5',true))+t(303,151,'货车可变准入','#cbfff2',17)+carAt(327,179,violet)+carAt(120,213,aqua,'F')+carAt(268,213,sky,'P')+carAt(103,268,orange,'R',1,false,-22)+t(208,282,'收费站入口',rust,17)+t(368,282,'服务区出口','#694ba9',17);
+  }else if(i===1){
+    s=t(300,32,'同一辆入口车 R，比较两个目标间隙',ink,19)+deck(52,162)+line('M17 136H583','#d1e4e9',2,'stroke-dasharray="14 10"');
+    s+=rect(134,68,205,54,'#236f66',8)+rect(392,68,94,54,'#844934',8)+carAt(108,96,aqua,'F',1.3)+carAt(365,96,sky,'P',1.3)+carAt(513,96,white,'',1.3);
+    s+=dimline(142,330,96,'#8af1d1')+dimline(401,477,96,'#ffcaa4')+tagbox(185,76,104,40,'可继续检查','#d1f7e5',jade,16)+tagbox(403,77,72,38,'过窄','#ffebd5',rust,17);
+    s+=arrowpath('M211 174Q271 174 271 132',271,132,'#94f1ce',-90)+line('M252 174H380Q428 174 438 134','#ffb79a',2,'stroke-dasharray="6 4"')+line('M428 130l16 16M444 130l-16 16','#ff9b76',3)+carAt(185,174,orange,'R',1.4);
+    s+=tagbox(20,241,162,46,'净距足够','#d9f4ec',jade)+t(199,271,'＋')+tagbox(217,241,166,46,'时窗合法','#d9f4ec',jade)+t(400,271,'＋')+tagbox(418,241,162,46,'留有退路','#d9f4ec',jade);
+  }else if(i===2){
+    for(let j=0;j<2;j++){let y=16+j*151;
+      s+=t(83,y+21,j?'受迫制动':'主动让行',j?rust:jade,20)+t(449,y+21,j?'P 先制动，跳过更新':'P 匀速，保留让行证据',dim,17);
+      s+=deck(y+35,92)+carAt(108,y+81,aqua,'F',1.55,true)+carAt(j?316:490,y+81,sky,'P',1.55,!!j);
+      s+=dimline(148,j?275:450,y+93,j?'#ffc799':'#85e9cc')+t(j?211:299,y+79,j?'跟随减速':'间隙扩大','white',17);
+      if(j)s+=t(461,y+87,'前车制动灯亮','#ffd4ba',17)
+    }
+  }else if(i===3){
+    for(let j=0;j<3;j++){
+      let x=12+196*j;
+      s+=tagbox(x,16,184,46,['S1 出口换道','S2 车道准入','S3 入口预留'][j],['#ece6fa','#d9f4eb','#ffebd8'][j],['#6951a4',jade,rust][j])+t(x+92,87,['只剩一个时窗','维持混行','仍有替代间隙'][j],dim,16);
+      s+=arrowpath('M'+(x+92)+' 98V110H'+(195+j*105)+'V129',195+j*105,129,'#689a90',90)
+    }
+    s+=tagbox(78,130,444,50,'M4   保护出口时窗，入口换目标','#066f61','white',20);
+    s+=arrowpath('M167 180V245',167,245,jade,90)+arrowpath('M428 246V183',428,183,'#658b99',-90)+t(102,219,'车对与时窗',jade,16)+t(500,219,'实际执行反馈',dim,16)+tagbox(78,246,444,52,'M5   验证净距与退路，再执行','#d9e9ed','#23576a',19);
+  }else if(i===4){
+    s+=tagbox(15,100,146,90,'比较接近动作','#d9f4eb',jade,18)+arrowpath('M161 145H189V65H223',223,65,jade)+arrowpath('M189 145V216H223',223,216,dim);
+    for(let j=0;j<2;j++){let y=15+j*151;
+      s+=rect(225,y,356,107,'#354d5b',11)+line('M226 '+(y+54)+'H580','#bccecc',1.4,'stroke-dasharray="9 7"')+carAt(j?354:284,y+28,aqua,'F',1.1,!j)+carAt(527,y+28,sky,'P',1.1)+carAt(358,y+81,orange,'R',1.1);
+      s+=j?arrowpath('M384 247H500',500,247,'#ffc58b'):arrowpath('M383 96Q425 96 425 72T476 43',476,43,'#83ecd0');
+      s+=t(404,y+134,j?'跟驰分支 · 保持车道，改选间隙':'让行分支 · 净距达标后再横移',j?dim:jade,17)
+    }
+    s+=t(89,219,'只执行首段',jade,17)+t(89,245,'0.2 s 后重算',dim,16)
+  }else{
+    s+=t(300,32,'入口汇入耗时差  ΔL（秒）',ink,20)+t(229,67,'更快',jade,16)+t(464,67,'更慢',rust,16);
+    ['入口 480 辆/h','入口 720 辆/h','覆盖与采纳均为 1','主线货车占 30%'].forEach((name,k)=>{
+      let y=98+k*48,v=[1.11,8.51,4.16,-2][k],w=v*25;
+      s+=t(93,y+6,name,ink,17)+rect(284+Math.min(w,0),y-13,Math.abs(w),26,v<0?'#11a386':'#dc8540',5)+t(284+w+(v<0?-33:35),y+6,(v>0?'+':'−')+Math.abs(v).toFixed(2),v<0?jade:rust,17)
+    });s+=line('M284 74V264','#73938a',2)+t(284,66,'0',dim,16)+t(300,296,'B06 压力诊断 · 固定 C2 · 3 个开发种子',dim,16)
+  }
+  return '<figure class="diagram"><svg role="img" aria-label="'+figNotes[i][0]+'" viewBox="0 0 600 314">'+s+'</svg><figcaption><strong>'+figNotes[i][0]+'</strong>'+figNotes[i][1]+'</figcaption></figure>'
+}
+
 const mods=[
 ['map','路网与交通','生成混合车流','场景','哪些车进入这条路？','建立兴城收费站至服务区的先入后出路段。全程追踪同一批主线车和匝道车，包括尚未入网的预约。','几何、需求、车型、路径和授权。','按同一随机种子冻结预约和车辆属性。','M2 收到实际车道、位置、速度和标线。M6 保存相同的对照样本。','geometry','查看路段与车辆'],
 ['shield','安全可达性','筛选合法间隙','约束','哪个间隙能进，也能安全退出？','标记入口车 R、目标后车 F 和前车 P。即使当前空隙足够，也要验证横移过程中两条车道的安全。','M1 车辆状态、实线位置、剩余路宽。','检查纵向可达、车身占用、合法期限与拒绝后的安全退路。','M3、M4 和 M5 共享候选车对、可用时窗和安全续策。','gap','查看安全算例'],
@@ -142,12 +263,12 @@ const mods=[
 ['car','主动汇入控制','接近与再决策','车辆层','如何把路侧建议变成可执行动作？','分别预演后车让行与继续跟驰。每轮只执行第一段，观察实际响应后再选择。收到接受回执时，仍要核实空隙是否形成。','M2 退路、M3 响应概率和 M4 组织建议。','比较首步与后续代价，复核限速、跟驰、制动与横移。','实际运动反馈给 M3，执行或否决结果回传 M4，M6 记录指令与轨迹。','interaction','比较接近和等待'],
 ['chart','效果验证','分解两层贡献','验证','汇入变快了，代价由谁承担？','固定预约、工况和种子，分别改变策略开关与驾驶人信息。只有安全与其他车辆的通行权益同时满足，才判断整体收益。','同一批车辆的预约、命令、运动和最终结局。','分解等待与横移耗时，分别对照组织和车辆层。','报告 L、Q、W、E 和风险。失败案例回到相应模块复核。','evidence','核对开发证据']];
 $('.flow').innerHTML=mods.map((m,i)=>'<button class="module" aria-controls="detail"><span>'+icon(m[0])+'M'+(i+1)+'</span><strong>'+m[1]+'</strong><small>'+m[2]+'</small></button>').join('');
-let current=3,timer;
+let current=0,timer;
 function mark(es,i){es.forEach((e,j)=>{e.classList.toggle('active',j===i);e.setAttribute('aria-pressed',i===j)})}
-function show(i){current=i;let m=mods[i];mark(all('.module'),i);$('#detail').innerHTML='<div><b class="green">M'+(i+1)+' · '+m[3]+'</b><h3>'+m[4]+'</h3><p>'+m[5]+'</p><a class="jump" href="#'+m[9]+'">'+icon('book')+m[10]+'</a></div><dl><dt>输入</dt><dd>'+m[6]+'</dd><dt>判断</dt><dd>'+m[7]+'</dd><dt>输出</dt><dd>'+m[8]+'</dd></dl>';$('.jump').onclick=()=>{stop();if(['gap','geometry'].includes(m[9]))$('#'+m[9]).open=true}}
+function show(i){current=i;let m=mods[i];mark(all('.module'),i);$('#detail').innerHTML=moduleFig(i)+'<div class="copy"><b class="green">M'+(i+1)+' · '+m[3]+'</b><h3>'+m[4]+'</h3><p>'+m[5]+'</p><a class="jump" href="#'+m[9]+'">'+icon('book')+m[10]+'</a><dl><dt>输入</dt><dd>'+m[6]+'</dd><dt>判断</dt><dd>'+m[7]+'</dd><dt>输出</dt><dd>'+m[8]+'</dd></dl></div>';$('.jump').onclick=()=>{stop();if(['gap','geometry'].includes(m[9]))$('#'+m[9]).open=true}}
 function stop(){clearInterval(timer);timer=null;$('#tour').innerHTML=icon('play')+'演示逻辑链'}
 all('.module').forEach((e,i)=>e.onclick=()=>{stop();show(i);if(innerWidth<601)$('#detail').scrollIntoView({block:'nearest'})});
-$('#tour').onclick=()=>{if(timer)return stop();show(0);$('#tour').innerHTML=icon('pause')+'停止演示';timer=setInterval(()=>{show(current+1);if(current===5)stop()},5800)};stop();show(3);
+$('#tour').onclick=()=>{if(timer)return stop();show(0);$('#tour').innerHTML=icon('pause')+'停止演示';timer=setInterval(()=>{show(current+1);if(current===5)stop()},8500)};stop();show(0);
 const strategies=[
 ['出口分批换道','让准备驶出的车辆分批向外换道，优先保护即将消失的合法窗口。','从 1,200 m 首次预告开始','S1 从已披露的驶出意图、剩余换道次数和最晚合法起步时刻出发，比较多个外移间隙。3,400 m 起禁止跨越 L3 与 L4。','当驶出车只剩一次合法外移机会，M4 会优先检查入口请求能否换目标或延后。'],
 ['第三车道准入','决定货车能否进入 L3。改变可用车道范围，车流方向保持不变。','每 60 s 复核 · 按已生效状态通行','S2 在混行、清空和客车专用状态之间切换。转为客车专用前，先阻止货车新入，再等待在道货车和在途横移清空。','S1 和 S3 只能使用已经生效的车道权限。未完成清空时，不能按客车专用状态分配间隙。'],
@@ -174,7 +295,122 @@ let path=Array.from({length:91},(_,i)=>(i?'L':'M')+x(i/2)+' '+y(prob(i/2))).join
 $('.plot').innerHTML=d+'<path d="'+path+'V149H45Z" fill="#00846b15"/>'+line(path,'#007f68',3)+line('M'+x(a)+' 149V'+y(p),'#00846b',1.5,'stroke-dasharray="4 4"')+circ(x(a),y(p),8,'#007f6830')+circ(x(a),y(p),5,'#007f68')+circ(x(a),y(p),2.5,'white')}
 function cost(){let p=+$('#probability').value/1000,v=9-7*p;$('#pct').textContent=(p*100).toFixed(1)+'%';$('#av').textContent=v.toFixed(2);$('#wv').textContent=wc.toFixed(2);$('#ac').style.width=v/9*100+'%';$('#wc').style.width=wc/9*100+'%';mark(all('#costs button'),wc===4.5?0:1);$('#interaction .verdict').innerHTML='<strong>'+(v<wc?'选择接近，继续观察':'保持等待，下一轮重算')+'</strong>当 p 高于约 '+((9-wc)/7*100).toFixed(1)+'% 时，接近代价更低。此处假定两项都可安全执行。';$('#compare').innerHTML=icon('repeat')+'切换到方案算例 p = '+(p===.691?'48.6%':'69.1%')}
 $('#theta').oninput=chart;$('#probability').oninput=cost;
-$('#use').onclick=()=>{$('#probability').value=Math.round(prob(+$('#theta').value)*1000);cost()};all('#costs button').forEach((b,i)=>b.onclick=()=>{wc=i?4:4.5;cost()});$('#compare').onclick=()=>{$('#probability').value=$('#probability').value==='691'?486:691;cost()};chart();cost();
+$('#use').onclick=()=>{$('#probability').value=Math.round(prob(+$('#theta').value)*1000);cost()};all('#costs button').forEach((b,i)=>b.onclick=()=>{wc=i?4:4.5;cost();paintAnim()});$('#compare').onclick=()=>{$('#probability').value=$('#probability').value==='691'?486:691;cost()};chart();cost();
+
+// A controlled illustration. The camera travels at 16 m/s.
+const responseGrid=Array.from({length:46},(_,j)=>prob(j));
+function weightsFor(mode,observed){
+  let a=responseGrid.map(p=>!observed||mode===1?1:mode===0?p:1-p);
+  let sum=a.reduce((s,v)=>s+v,0);
+  const weights=a.map(v=>v/sum);
+  return {weights,p:weights.reduce((s,v,k)=>s+v*responseGrid[k],0)}
+}
+const prior=weightsFor(0,false),posterior=[0,1,2].map(m=>weightsFor(m,true));
+function braking(t,start){
+  let u=Math.max(0,Math.min(4,t-start));
+  return {lag:u<2?u*u:8-(4-u)**2, v:16-2*Math.min(u,4-u),brake:u>0&&u<2}
+}
+function liveModel(t,m,c){
+  const belief=t<2?prior:posterior[m], cost=9-7*belief.p;
+  const f=braking(t,m===2?20:1), p=braking(t,m===1 ? 0.5 : 20);
+  const approach=t>=3&&cost<c;
+  const u=approach?Math.max(0,Math.min(2,t-3)):0;
+  const h=u<1?u*u*.5:1-(2-u)**2*.5;
+  const vr=16+Math.min(u,2-u);
+  const rear=10.8+f.lag+h-4.8,front=18.5-p.lag-h-4.8;
+  const required=(v,w)=>2+.36*v+1.2*Math.max(0,v-w);
+  const needRear=required(f.v,vr),needFront=required(vr,p.v);
+  const ready=rear>=needRear&&front>=needFront;
+  const a=approach&&ready?Math.min(1,Math.max(0,(t-3.6)/3)):0;
+  const shift=a*a*a*(10-15*a+6*a*a);
+  return {belief,cost,f,p,vr,h,rear,front,needRear,needFront,ready,approach,shift,
+    angle:-Math.atan(3.75/3*30*a*a*(1-a)*(1-a)/vr)*180/Math.PI}
+}
+const stopTimes=[0,1.8,2.55,5.05,8],cutTimes=[0,1,2,3,6.6];
+let moment=0,mode=0,labRate=1,playing=false,watching=false,started=false,lastMs=0,oldScene='',aniHandle;
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const roadLayer=rect(0,0,800,300,'#e4f0e9')+rect(0,10,800,272,'#99b3ad')+rect(0,16,800,260,'#374e5c')+
+  line('M0 24H800M0 268H800','#f1f2e9',3)+rect(0,145,800,122,'#304653')+
+  '<path id="dashes" d="M0 145H800" stroke="#d0e0df" stroke-width="3" stroke-dasharray="36 26"/>'+
+  tagbox(7,111,66,28,'主线','#233947','#fff',19)+tagbox(9,226,74,30,'匝道','#203643','#fff',19);
+$('#liveScene').innerHTML=roadLayer+'<g id="motionCars"></g>';
+function tell(step,m,s){
+  const noChange=m===1, wait=!s.approach;
+  const story=[
+    ['M2 · 目标间隙','后方空间还不足',m===1&&moment>=.5?'P 率先制动，先观察后车 F 如何反应。此时不能把主线车速变化当作让行。':'F 与拟汇入位置之间只有 6.0 m，模型要求 7.8 m。先在匝道保持车道，观察主线车。'],
+    ['M3 · 观察响应',['F 额外减速，P 保持匀速','P 先制动，F 随后减速','F 和 P 都保持匀速'][m],['注意 F 的制动灯和后方净距。要等完整观测窗结束，再判断这次减速是否可用。','观察前车 P 的制动灯。此时即使 F 让出了空间，也可能只是为了跟上前车。','F 有自主选择的空间，但没有额外拉开间距。此时先维持原预测。'][m]],
+    ['M3 · 证据更新',['主动让行，增加高角度权重','受迫制动，保留原判断','继续跟驰，增加低角度权重'][m],['P 没有减速，F 主动扩大间隙。这一秒只更新一次，下一轮让行概率升到 69.1%。','F 在响应前车制动，无法据此判断它是否愿意让行。跳过本次更新，概率仍为 48.6%。','在本例的可选条件下，将跟驰作为一次非让行证据。下一轮让行概率降到 29.2%。'][m]],
+    ['M5 · 选择动作',wait?'保持车道，暂缓汇入':s.shift>0?'两侧净距达标，开始横移':'先接近，再核实间隙',wait?(m===0?'虽然 F 主动让行，但等待代价更低。入口车继续等待下一次决策。':noChange?'后方空间在扩大，但前方净距正在缩小。等待更合适，禁止强行并入。':'后方空间仍然不足。保留原车道与退路，在下一周期查找替代间隙。'):'接近代价更低。先调整速度，再检查前后净距与退路。横移过程按 3 秒平滑过渡。'],
+    ['M5 → M4 · 反馈',wait?'本轮未汇入，释放预留':tStable()?'稳定汇入，反馈结果':'完成横移，检查稳定性',wait?'把未执行原因反馈给组织层。下一轮可以换目标或继续等待，保留安全退路。':tStable()?'整车进入 L1 后已稳定 1 秒。把实际运动回传，供组织层释放时窗、验证层记录结局。':'车辆已经进入 L1，继续保持 1 秒，确认稳定后再把结果回传。']
+  ];return story[step]
+}
+function tStable(){return moment>=7.6}
+function paintAnim(){
+ const s=liveModel(moment,mode,wc),xR=362+16*s.h,xF=362-16*(10.8+s.f.lag),xP=362+16*(18.5-s.p.lag),yR=207-120*s.shift;
+ const passed='#86efd0',blocked='#ffbd8d',c1=s.rear>=s.needRear?passed:blocked,c2=s.front>=s.needFront?passed:blocked;
+ let g='';
+ const size=76.8/36;
+ function veh(x,y,c,n,v,br=false,ang=0){
+  return carAt(x,y,c,n,size,br,ang)+label(x,n==='R'?254:y-35,v.toFixed(1)+' m/s','#fff',21)
+ }
+ if(s.shift<.99){
+   g+='<rect x="'+(xR-38.4)+'" y="67" width="76.8" height="40" fill="#f99d3420" stroke="#ffc673" stroke-dasharray="7 5" stroke-width="2.5" rx="10"/>';
+   if(s.shift===0)g+=label(xR,94,'待确认','#ffdb99',19)+line('M'+xR+' 177V111','#ffbc63',2,'stroke-dasharray="5 5"')
+ }
+ g+=dimline(xF+38.4,xR-38.4,87,c1)+dimline(xR+38.4,xP-38.4,87,c2)
+   +label((xF+xR)/2,75,s.rear.toFixed(1)+' m',c1,20)+label((xP+xR)/2,75,s.front.toFixed(1)+' m',c2,20);
+ g+=veh(xF,87,aqua,'F',s.f.v,s.f.brake)+veh(xP,87,sky,'P',s.p.v,s.p.brake)+veh(xR,yR,orange,'R',s.vr,false,s.angle);
+ if(s.f.brake)g+=label(Math.max(69,xF),132,'F 减速','#ffcfaa',18);
+ if(s.p.brake)g+=label(xP,132,'P 制动','#ffcfaa',18);
+ if(s.shift>.5)g+=label(xR,221,s.shift===1?'横移完成':'正在横移','#ffce83',21);
+ $('#motionCars').innerHTML=g;$('#dashes').setAttribute('stroke-dashoffset',-(moment*256%62));
+ for(const [id,actual,need] of [['rear',s.rear,s.needRear],['front',s.front,s.needFront]]){
+  $('#'+id).textContent=actual.toFixed(1)+' m / 需 '+need.toFixed(1)+' m';
+  $('#'+id+'Box').classList.toggle('fail',actual<need)
+ }
+ let step=cutTimes.filter(v=>moment>=v).length-1;
+ let key=[step,mode,wc,s.shift>0,tStable(),moment>=0.5].join('|');
+ if(key!==oldScene){
+  oldScene=key;mark(all('#modes button'),mode);mark(all('.steps button'),step);mark(all('#labcost button'),wc===4.5?0:1);
+  const msg=tell(step,mode,s);['#stageTag','#story','#storybody'].forEach((id,i)=>$(id).textContent=msg[i]);
+  $('#liveProb').textContent=(s.belief.p*100).toFixed(1)+'%';
+  $('#beliefTag').textContent=step<2?'46 个偏好角度等权':mode===1?'受迫制动 · 权重不变':'同一后车 · 更新一次';
+  $('#belief').innerHTML=line('M0 42H320','#88a8a0',1,'stroke-dasharray="5 4"')+s.belief.weights.map((w,i)=>rect(7*i,76-34*46*w,5,34*46*w,w>1/46?'#00765e':w<1/46?'#80b6ab':'#48a28d',1.5)).join('');
+  $('#costline').innerHTML='<b>接近 '+s.cost.toFixed(2)+'　等待 '+wc.toFixed(2)+'</b>　'+(step<2?'观测尚未结束，暂不改变动作。':s.cost<wc?'接近代价较低，须继续核验安全条件。':'等待代价较低，保持原车道。');
+ }
+ $('#scrubber').value=Math.round(moment*100);$('#clock').textContent=moment.toFixed(1)+' / 8.0 s';
+ $('#scrubber').setAttribute('aria-valuetext',moment.toFixed(1)+' 秒');
+}
+function labButton(){
+ let txt=playing?'暂停':moment>=8?'重播':'播放';
+ $('#run').innerHTML=icon(playing?'pause':moment>=8?'reset':'play')+'<span>'+txt+'</span>';$('#run').setAttribute('aria-label',txt+'交互动画')
+}
+function tickLab(ms){
+ if(!playing||!watching)return;
+ if(lastMs)moment=Math.min(8,moment+Math.min(ms-lastMs,80)*.001*labRate);
+ lastMs=ms;paintAnim();
+ if(moment>=8){playing=false;labButton()}else aniHandle=requestAnimationFrame(tickLab)
+}
+function moveLab(t,run){
+ started=true;moment=t;playing=run;lastMs=0;
+ if(aniHandle)cancelAnimationFrame(aniHandle);
+ paintAnim();labButton();if(run&&watching)aniHandle=requestAnimationFrame(tickLab)
+}
+all('#modes button').forEach((el,i)=>el.onclick=()=>{mode=i;moveLab(reduce?2.55:0,!reduce)});
+all('.steps button').forEach((el,i)=>el.onclick=()=>moveLab(stopTimes[i],false));
+all('#labcost button').forEach((el,i)=>el.onclick=()=>{wc=i?4:4.5;cost();moveLab(moment,playing)});
+$('#run').onclick=()=>moveLab(moment>=8?0:moment,!playing);$('#again').onclick=()=>moveLab(0,true);
+$('#tempo').onclick=()=>{labRate=labRate===1 ? 0.5 :labRate===.5?2:1;$('#tempo').textContent=labRate+'×'};
+$('#scrubber').oninput=e=>moveLab(+e.target.value/100,false);
+paintAnim();labButton();
+new IntersectionObserver(entries=>{
+ const visible=entries[0].isIntersecting;
+ if(visible===watching)return;watching=visible;
+ if(!visible){if(aniHandle)cancelAnimationFrame(aniHandle);lastMs=0;return}
+ if(!started&&!reduce)moveLab(0,true);
+ else if(playing){lastMs=0;aniHandle=requestAnimationFrame(tickLab)}
+},{threshold:0.15}).observe($('#motion'));
+
 function nav(){let i=all('main>section').filter(n=>n.getBoundingClientRect().top<140).length-1;all('.nav a').forEach((a,k)=>{a.classList.toggle('on',k===i);if(k===i)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current')})}
 window.addEventListener('scroll',nav,{passive:true});nav();
 $('.menu').onclick=()=>$('.menu').setAttribute('aria-expanded',$('.nav').classList.toggle('show'));document.addEventListener('click',e=>{if(!e.target.closest('.menu')){$('.nav').classList.remove('show');$('.menu').setAttribute('aria-expanded','false')}if(e.target.closest('a'))stop()});
