@@ -1,0 +1,13 @@
+id,scope,status,evidence,disposition
+V01,read_only_tables,PASS,18+340+280+180 and 120 pairs and 210 planned,retain
+V02,full_archive,FAIL,missing stage1.tar.xz.01 in working copy,acquire eight parts from pinned revision
+V03,full_archive,PASS,1637 public files,retain
+R01,shadow,FAIL,ValueError too many values to unpack (expected 3) in branch at model.py line 78,unpack first three state fields and keep lane
+R02,shadow,PASS,summary sha256 40572580132ed3894e00f61a1b6fb4748844d95d2ff989ebc3c2f05d2209bee0,retain initial counts
+R03,shadow_plus_diagnostics,PASS,results/summary.json,verify common counts against R02
+S01,safety_compile,FAIL,CS1504 mixed path separators,compile same source with native path
+S02,safety_scan,PASS,results/safety.csv,all nine output digests matched originals
+B01,posthoc_boundary,PASS,79 rows and 13 with updates,retain counts
+B02,posthoc_command_extension,FAIL,SyntaxError unclosed parenthesis,correct syntax and rerun
+B03,posthoc_command_extension,PASS,results/boundary.csv,79 rows and 13 with updates
+G01,INFO_LAYER,HOLD,0 of 210,no real action transmission established

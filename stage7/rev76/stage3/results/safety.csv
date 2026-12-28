@@ -1,0 +1,4 @@
+group,overspeed,ramp_outside_230,frames,samples,checks,stationary,brake,accel,gap,overlap,order,strip,taper,min_margin,pair_step,max_stop_s,id,stress_frames
+HOMO,0,0,30000,10714180,10552061,0,0,0,0,0,0,0,0,3.82093755722046,R00380/R00379@26871,0,,0
+BIMODAL,0,0,30000,10605126,10442975,0,0,0,0,0,0,0,0,3.80457639694214,R00380/R00379@26871,0,,0
+UNIF,0,0,30000,10623936,10461851,0,0,0,0,0,0,0,0,3.83573823928833,R00380/R00379@26871,0,,0
