@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="京哈高速十车道技术方案旧版（2026-12-21）与新版7.6综合修订稿（2026-12-28）交互式对照：先入后出、S1-S3、模型瘦身、证据闸门。">
+<title>七天后，方案变了什么？｜十车道技术方案新旧版对照</title>
+<style>
+:root{
+ --ink:#152b36;--muted:#617581;--paper:#f5f1e6;--paper2:#fbf8ef;--card:#fffdf8;
+ --navy:#101f2b;--navy2:#132e3a;--old:#99654a;--old2:#dcae86;--oldbg:#f3e4d5;
+ --new:#0c8179;--new2:#39b6a8;--mint:#c9f1df;--amber:#e38a37;--amber2:#ffc27c;
+ --line:#d8d2c3;--line2:#e8e2d5;--red:#be5c44;--radius:20px;--shadow:0 18px 55px rgba(15,36,45,.12);
+ --sans:"Segoe UI","Microsoft YaHei","PingFang SC","Noto Sans SC",sans-serif;
+ --serif:"Noto Serif SC","Source Han Serif SC","STZhongsong","Songti SC","SimSun",serif;
+ --mono:"Cascadia Code","Consolas","SFMono-Regular",monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;color:var(--ink);background:var(--paper);font-family:var(--sans);line-height:1.8;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+button{font:inherit;color:inherit}a{color:inherit}::selection{background:var(--mint);color:var(--navy)}
+#readbar{position:fixed;left:0;top:0;height:3px;background:linear-gradient(90deg,var(--old2),var(--amber),var(--new2));z-index:100;width:0}
+.topnav{position:fixed;z-index:90;left:0;right:0;top:0;height:62px;display:flex;align-items:center;gap:18px;padding:0 max(18px,calc((100vw - 1180px)/2));background:rgba(13,32,44,.93);border-bottom:1px solid rgba(255,255,255,.1);backdrop-filter:blur(14px);color:#fff}
+.brand{font-weight:800;font-size:14px;letter-spacing:.1em;white-space:nowrap;text-decoration:none}
+.brand i{display:inline-grid;place-items:center;width:29px;height:29px;border-radius:8px;font-style:normal;background:linear-gradient(135deg,var(--old2),var(--new2));color:#102b38;margin-right:8px;vertical-align:middle;font-size:14px}
+.topnav nav{display:flex;gap:2px;flex:1;justify-content:flex-end;overflow-x:auto;scrollbar-width:none}.topnav nav::-webkit-scrollbar{display:none}
+.nav-link{padding:7px 10px;border-radius:99px;text-decoration:none;color:#c5d7de;font-size:13px;white-space:nowrap;transition:.25s}
+.nav-link:hover{background:rgba(255,255,255,.08);color:#fff}.nav-link.active{background:var(--mint);color:#0b3b39;font-weight:700}
+.hero{position:relative;overflow:hidden;padding:123px 24px 0;color:#eef8f3;background:radial-gradient(circle at 80% 20%,rgba(32,163,149,.23),transparent 32%),radial-gradient(circle at 13% 90%,rgba(204,126,80,.21),transparent 36%),linear-gradient(125deg,#0e1d29 0%,#102d3a 56%,#0a3f3e 100%)}
+.hero:before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.24;background-image:linear-gradient(rgba(255,255,255,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.06) 1px,transparent 1px);background-size:56px 56px;mask-image:linear-gradient(90deg,transparent 0%,#000 60%,#000 100%)}
+.hero-grid{max-width:1180px;margin:auto;position:relative;display:grid;grid-template-columns:1.03fr .97fr;gap:44px;align-items:center}
+.kicker{font-size:12px;letter-spacing:.15em;text-transform:uppercase;color:var(--new);font-weight:750;margin:0 0 8px}
+.hero .kicker{color:#8fddd0}
+.hero .kicker:before{content:"";display:inline-block;width:26px;height:1px;vertical-align:middle;background:var(--new2);margin-right:10px}
+.hero h1{font-family:var(--serif);font-weight:900;font-size:clamp(45px,6vw,86px);line-height:1.08;letter-spacing:-.045em;margin:0 0 22px}
+.hero h1 em{font-style:normal;color:var(--amber2)}
+.hero-lead{color:#c2dbda;font-size:17px;max-width:650px;margin:0 0 22px}.hero-lead strong{color:#fff}
+.hero-chips{display:flex;flex-wrap:wrap;gap:9px;margin:0 0 22px}
+.hero-chip{display:inline-flex;align-items:center;gap:8px;padding:6px 10px;border-radius:99px;border:1px solid rgba(192,236,224,.22);background:rgba(255,255,255,.04);font-size:12px;color:#d4e9e4}
+.hero-chip.old{border-color:rgba(231,188,149,.32);color:#efc39d}
+.hero-chip i{width:7px;height:7px;border-radius:50%;background:var(--new2);display:inline-block}.hero-chip.old i{background:var(--old2)}
+.hero-actions{display:flex;align-items:center;gap:11px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:8px;border-radius:99px;padding:11px 17px;text-decoration:none;font-size:14px;font-weight:750;border:1px solid transparent;transition:.25s;cursor:pointer}
+.btn-primary{background:var(--amber);color:#281b0b}.btn-primary:hover{background:var(--amber2);transform:translateY(-2px)}
+.btn-ghost{border-color:rgba(178,230,220,.28);background:rgba(255,255,255,.04);color:#d8eeea}.btn-ghost:hover{background:rgba(255,255,255,.1)}
+.hero-meta{margin-top:18px;color:#87a9af;font-size:12px;letter-spacing:.03em}
+.hero-card{position:relative;background:rgba(4,20,27,.46);border:1px solid rgba(135,220,204,.25);border-radius:24px;padding:19px 20px 20px;box-shadow:0 24px 70px rgba(0,0,0,.22);overflow:hidden}
+.hero-card:before{content:"";position:absolute;left:0;right:0;top:0;height:2px;background:linear-gradient(90deg,var(--old2),var(--amber),var(--new2))}
+.hero-card .hc-head{display:flex;justify-content:space-between;gap:15px;align-items:center;margin-bottom:17px}
+.hc-title{font-family:var(--serif);font-weight:700;font-size:20px;color:#f1faf5}
+.hc-title small{display:block;font-family:var(--mono);font-weight:400;font-size:10px;letter-spacing:.12em;color:#87b3b8;margin-top:2px}
+.delta-rows{display:grid;gap:7px}
+.delta-row{display:grid;grid-template-columns:34px 1fr 58px 1fr;gap:7px;align-items:center;padding:9px 0;border-bottom:1px solid rgba(164,221,214,.11)}
+.delta-row:last-child{border-bottom:0}
+.delta-row .no{font-family:var(--mono);color:#76adb2;font-size:11px}
+.oldbox,.newbox{padding:7px 9px;border-radius:9px;font-size:12px;line-height:1.45;position:relative}
+.oldbox{background:rgba(166,103,66,.22);border:1px solid rgba(227,166,119,.26);color:#e4bba1}
+.newbox{background:rgba(29,143,132,.21);border:1px solid rgba(113,218,205,.27);color:#c6f4e7}
+.oldbox b,.newbox b{display:block;font-size:11px;letter-spacing:.03em;margin-bottom:1px}
+.arrowline{position:relative;height:1px;background:rgba(198,231,224,.24)}
+.arrowline:after{content:"›";position:absolute;right:-2px;top:-15px;color:var(--amber2);font-family:var(--mono);font-size:22px}
+.hc-foot{font-size:11px;color:#86afb3;margin:14px 0 0}
+.hero-statbar{max-width:1180px;margin:27px auto 0;display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid rgba(189,233,224,.18);position:relative}
+.h-stat{padding:17px 18px 25px 0}.h-stat+.h-stat{padding-left:22px;border-left:1px solid rgba(189,233,224,.12)}
+.h-stat b{display:block;font-family:var(--mono);font-size:27px;font-weight:800;line-height:1.15;color:#fff;letter-spacing:-.03em}
+.h-stat b span{display:inline;color:var(--amber2);padding:0 4px}
+.h-stat span{display:block;font-size:12px;color:#8fadb3;margin-top:4px}
+.scroll-cue{display:flex;justify-content:center;gap:8px;padding:4px 0 25px;font-size:12px;letter-spacing:.09em;color:#7fa3a8;position:relative}
+.wrap{max-width:1180px;margin:auto}.section{padding:96px 24px}.section.alt{background:linear-gradient(180deg,rgba(255,253,248,.7),rgba(255,253,248,.33))}
+.sec-head{display:grid;grid-template-columns:63px 1fr;gap:20px;margin-bottom:30px}
+.section-num{display:grid;place-items:center;align-self:start;margin-top:5px;width:52px;height:52px;border-radius:50%;border:1px solid var(--line);background:rgba(255,255,255,.24);color:var(--new);font-family:var(--mono);font-weight:800;font-size:14px}
+.sec-head h2{font-family:var(--serif);font-weight:900;font-size:clamp(29px,3.25vw,45px);line-height:1.28;letter-spacing:-.025em;margin:0 0 12px}
+.lead{font-size:18px;color:#3c5965;max-width:930px;margin:0}
+.small{font-size:13px;color:var(--muted);line-height:1.74}.tiny{font-size:12px;color:var(--muted);line-height:1.65}
+.kw{color:var(--new);font-weight:750}.kw-old{color:var(--old);font-weight:750}.kw-amber{color:#a85e23;font-weight:750}
+.reveal{transition:opacity .72s cubic-bezier(.2,.7,.2,1),transform .72s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s)}
+.js .reveal{opacity:0;transform:translateY(22px)}.js .reveal.in{opacity:1;transform:none}
+.card{background:var(--card);border:1px solid var(--line2);border-radius:var(--radius);padding:22px;box-shadow:0 8px 28px rgba(21,44,56,.045)}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:17px}.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:17px}.grid4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.tag{display:inline-flex;align-items:center;border-radius:99px;padding:3px 9px;font-size:11px;letter-spacing:.06em;font-weight:750;border:1px solid #bfd8d1;color:#0e756c;background:#e9f7f2}
+.tag.old{color:#8e5538;border-color:#e0c1a8;background:#fbf0e4}.tag.amber{color:#9b5719;border-color:#e9c79e;background:#fff4e5}.tag.red{color:#9e422e;border-color:#e6b7ab;background:#fff0ec}
+.callout{display:flex;gap:13px;align-items:flex-start;border:1px solid #d7d1c2;background:rgba(255,253,247,.68);border-radius:15px;padding:15px 17px;margin-top:19px}
+.callout .mark{flex:none;display:grid;place-items:center;width:25px;height:25px;border-radius:50%;background:var(--amber);color:#301f0c;font-weight:850;font-size:13px;margin-top:2px}
+.callout.teal{border-color:#b8d8cf;background:#eef8f3}.callout.teal .mark{background:var(--new);color:#fff}
+.claim-grid{margin-top:22px}
+.claim{padding:19px;border-radius:16px;border:1px solid var(--line2);background:rgba(255,253,247,.62);position:relative;overflow:hidden}
+.claim .big{font-family:var(--mono);font-size:33px;line-height:1;font-weight:850;color:var(--old);letter-spacing:-.05em;margin-bottom:11px}
+.claim:nth-child(2) .big{color:var(--new)}.claim:nth-child(3) .big{color:var(--amber)}.claim:nth-child(4) .big{color:#537aa3}
+.claim h3{font-size:17px;margin:8px 0 6px}.claim p{font-size:13px;color:var(--muted);margin:0}
+.quote-box{margin-top:22px;padding:18px 20px;border-radius:16px;border-left:3px solid var(--amber);background:#fff3e2;color:#4c3a24;font-size:13px;line-height:1.8}
+.quote-box b{display:block;color:#8a511d;font-size:12px;letter-spacing:.08em;margin-bottom:4px}
+/* route */
+.route-box{margin-top:24px;border-radius:25px;background:var(--navy);overflow:hidden;box-shadow:var(--shadow)}
+.route-toolbar{display:flex;padding:18px 21px 0;gap:8px;align-items:center;flex-wrap:wrap}
+.seg{display:inline-flex;background:rgba(255,255,255,.07);border:1px solid rgba(160,222,214,.18);padding:4px;border-radius:99px;gap:2px}
+.seg button{background:transparent;border:0;padding:7px 13px;border-radius:99px;color:#b6d0d1;font-size:12px;cursor:pointer;transition:.25s}
+.seg button[aria-pressed="true"]{background:var(--mint);color:#0c3c3e;font-weight:700}
+.route-hint{margin-left:auto;color:#7ea6ab;font-size:11px}
+.route-stage{padding:4px 8px 0}.route-svg{display:block;width:100%;height:auto}
+.route-info{display:grid;grid-template-columns:1fr 1fr 1fr;gap:0;border-top:1px solid rgba(169,225,216,.16);margin:0}
+.route-info div{padding:16px 20px;border-right:1px solid rgba(169,225,216,.13)}.route-info div:last-child{border-right:0}
+.route-info small{display:block;color:#7ca5aa;font-size:10px;letter-spacing:.1em}.route-info b{display:block;font-size:15px;color:#eaf7f2;line-height:1.45;margin-top:2px}
+/* strategy mapping */
+.strategy-map{display:grid;grid-template-columns:1fr 52px 1fr;gap:12px;margin-top:23px;align-items:stretch}
+.side-label{font-family:var(--mono);letter-spacing:.09em;font-size:11px;color:var(--old);margin-bottom:8px;text-transform:uppercase}
+.side-label.new{color:var(--new)}
+.old-stack,.new-stack{display:grid;gap:8px}
+.gcard{padding:10px 12px;border-radius:12px;background:#fbefe1;border:1px solid #e6ccb4;display:grid;grid-template-columns:34px 1fr auto;gap:9px;align-items:center}
+.gcard b{font-family:var(--mono);color:var(--old);font-size:14px}.gcard strong{display:block;font-size:13px;line-height:1.4}.gcard span{display:block;font-size:11px;color:#8a7060}
+.map-arrow{display:flex;align-items:center;justify-content:center;color:var(--amber);font-size:25px;font-family:var(--mono);text-shadow:0 0 14px rgba(224,142,64,.35)}
+.scard{padding:12px 14px;border-radius:13px;background:#e7f6f0;border:1px solid #b8d9cf;display:grid;grid-template-columns:38px 1fr;gap:9px;align-items:center}
+.scard b{font-family:var(--mono);font-size:16px;color:var(--new)}.scard strong{display:block;font-size:14px;line-height:1.4}.scard span{display:block;font-size:11px;color:#54736f}
+.scard.base{background:#fff3e4;border-color:#e8c79d}.scard.base b{color:#b16b2a}
+.strat-note{margin-top:14px;padding-top:13px;border-top:1px solid var(--line2);font-size:12px;color:var(--muted)}
+.counter-row{display:grid;grid-template-columns:repeat(3,1fr);gap:11px;margin-top:20px}
+.counter{padding:14px;border-radius:13px;border:1px solid var(--line2);background:rgba(255,253,247,.6);text-align:center}
+.counter b{display:block;font-family:var(--mono);font-size:25px;line-height:1.1;color:var(--new)}.counter span{display:block;font-size:11px;color:var(--muted);margin-top:4px}
+/* model */
+.model-compare{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:23px}
+.model-box{border-radius:20px;padding:23px;border:1px solid var(--line2);background:var(--card);box-shadow:0 8px 28px rgba(21,44,56,.04)}
+.model-box.old{background:#f9f0e5;border-color:#e6ceb7}.model-box.new{background:linear-gradient(145deg,#e9f8f2,#f4fbf7);border-color:#b8d8cf}
+.model-box h3{font-family:var(--serif);font-size:26px;margin:2px 0 5px}.model-box p{font-size:13px;color:var(--muted);margin:0 0 14px}
+.option-cloud{display:flex;flex-wrap:wrap;gap:7px}.opt{padding:6px 10px;border-radius:8px;border:1px dashed #d5b28f;background:rgba(255,255,255,.46);font-family:var(--mono);font-size:12px;color:#815336}
+.model-box.new .opt{border:1px solid #9acbc0;background:#fff;color:#146d65;display:flex;align-items:center;gap:6px}
+.model-box.new .opt i{font-style:normal;width:5px;height:5px;border-radius:50%;background:var(--new)}
+.model-arrow{display:flex;align-items:center;justify-content:center;font-size:22px;color:var(--amber);grid-column:2;display:none}
+.keep-strip{display:flex;flex-wrap:wrap;gap:7px;margin-top:15px}.keep-strip span{font-size:11px;border:1px solid var(--line);border-radius:8px;padding:4px 8px;background:rgba(255,255,255,.46);color:#4b686e}
+/* evidence */
+.evidence-board{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:23px}
+.ev-card{border-radius:17px;background:var(--navy);color:#e9f6f2;padding:21px 19px;position:relative;overflow:hidden}
+.ev-card:nth-child(2){background:#113e43}.ev-card:nth-child(3){background:#392f34}
+.ev-card .big{font-family:var(--mono);font-weight:850;font-size:42px;line-height:1;color:var(--amber2);letter-spacing:-.05em;margin-bottom:8px}
+.ev-card:nth-child(2) .big{color:#8de9d8}.ev-card:nth-child(3) .big{color:#efb990}
+.ev-card h3{font-family:var(--serif);font-size:22px;color:#fff;margin-bottom:5px}.ev-card p{font-size:12px;color:#b9d3d2;margin:0;line-height:1.72}
+.ev-card .big small{font-size:15px;font-family:var(--sans);font-weight:650;color:inherit;opacity:.72;letter-spacing:0;margin-left:3px}
+.funnel{margin-top:24px;border:1px solid var(--line2);border-radius:20px;background:var(--card);padding:22px}
+.funnel-title{display:flex;justify-content:space-between;align-items:baseline;gap:14px;margin-bottom:15px;flex-wrap:wrap}
+.funnel-title h3{font-family:var(--serif);font-size:23px;margin:0}.funnel-title span{font-size:11px;color:var(--muted)}
+.funnel-row{display:grid;grid-template-columns:180px 1fr 115px;gap:12px;align-items:center;margin:9px 0}
+.funnel-row .flab{font-size:12px;color:#385463;line-height:1.45}.funnel-row .flab b{display:block;color:#1b3b47}
+.funnel-track{height:16px;background:#eee8da;border-radius:99px;overflow:hidden}
+.funnel-bar{height:100%;width:0;border-radius:99px;background:linear-gradient(90deg,#5fc8b8,#168b81);transition:width 1.4s cubic-bezier(.2,.7,.2,1) .2s}
+.reveal.in .funnel-bar{width:var(--w)}
+.funnel-row:nth-child(2) .funnel-bar{background:linear-gradient(90deg,#76b4ad,#317e79)}
+.funnel-row:nth-child(3) .funnel-bar{background:linear-gradient(90deg,#f2b56f,#e18939)}
+.funnel-row .fval{text-align:right;font-family:var(--mono);font-weight:800;font-size:16px;color:#1c7d73;white-space:nowrap}
+.funnel-row:last-child .fval{color:#a14e36}
+.takeaway{margin-top:19px;padding:18px 20px;border-radius:15px;background:#edf7f3;border:1px solid #bfdad1}
+.takeaway strong{color:#0c675f}
+/* next */
+.progress-block{margin-top:22px;border-radius:20px;overflow:hidden;border:1px solid var(--line2);background:var(--card)}
+.progress-head{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap;padding:17px 20px 11px;align-items:baseline}
+.progress-head h3{font-family:var(--serif);font-size:22px;margin:0}.progress-head span{font-size:11px;color:var(--muted)}
+.progress-track{height:20px;background:#ece5d6;margin:0 20px;border-radius:99px;overflow:hidden}
+.progress-fill{height:100%;width:0;background:linear-gradient(90deg,#45a895,#0d817b);transition:width 1.6s cubic-bezier(.2,.7,.2,1) .3s;border-radius:99px}
+.reveal.in .progress-fill{width:71%}
+.progress-foot{display:flex;justify-content:space-between;gap:15px;padding:9px 20px 17px;flex-wrap:wrap;font-size:11px;color:var(--muted)}
+.gates4{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:18px}
+.gatecard{border:1px solid var(--line2);background:rgba(255,253,247,.7);border-radius:16px;padding:18px}
+.gatecard .n{display:inline-grid;place-items:center;width:31px;height:31px;border-radius:9px;background:var(--navy);color:#e9f8f1;font-family:var(--mono);font-size:12px;margin-bottom:8px}
+.gatecard h3{font-size:16px;margin-bottom:5px}.gatecard p{font-size:12px;color:var(--muted);margin:0}
+.gatecard:nth-child(2) .n{background:#1b8d83}.gatecard:nth-child(3) .n{background:#b66b2c}.gatecard:nth-child(4) .n{background:#557397}
+/* same */
+.same-grid{display:grid;grid-template-columns:.84fr 1.16fr;gap:22px;align-items:start;margin-top:23px}
+.same-lead{font-family:var(--serif);font-size:30px;line-height:1.32;margin:0 0 12px;color:#183946}.same-lead em{font-style:normal;color:var(--new)}
+.same-list{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.same-item{padding:12px 14px;border-radius:12px;border:1px solid #d8ded3;background:rgba(255,253,248,.62);font-size:12px;color:#365361}
+.same-item b{display:block;color:#173946;font-size:13px;margin-bottom:2px}
+.summary-table{width:100%;border-collapse:collapse;min-width:800px;font-size:13px}
+.summary-table th{text-align:left;padding:11px 12px;background:#ebe9dd;color:#31515a;font-size:12px;white-space:nowrap}
+.summary-table td{padding:10px 12px;border-bottom:1px solid #e6e0d3;vertical-align:top}
+.summary-table td:first-child{font-weight:750;color:#284753}
+.summary-table td:nth-child(2){color:#7a5541}.summary-table td:nth-child(3){color:#116a63}
+.table-wrap{overflow-x:auto;border:1px solid var(--line2);border-radius:15px;background:rgba(255,253,248,.7);margin-top:20px}
+.endcard{margin-top:27px;background:linear-gradient(135deg,#0e2633,#0d4b4a);border-radius:24px;padding:31px;color:#e8f5f0;position:relative;overflow:hidden}
+.endcard:before{content:"";position:absolute;right:-65px;top:-110px;width:340px;height:340px;border-radius:50%;border:1px solid rgba(152,228,216,.23);box-shadow:0 0 0 45px rgba(152,228,216,.035),0 0 0 90px rgba(152,228,216,.028)}
+.endcard .kicker{color:#92dfd2}.endcard h2{font-family:var(--serif);font-size:clamp(28px,3.2vw,45px);line-height:1.28;margin:2px 0 12px;color:#fff}.endcard p{position:relative;color:#b7d5d1;max-width:860px;font-size:15px}
+.brief-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:11px;margin-top:22px;position:relative}
+.brief{padding-top:12px;border-top:1px solid rgba(144,220,208,.3);font-size:12px;color:#c7dfda;line-height:1.65}.brief b{display:block;font-family:var(--mono);color:#f2b36c;margin-bottom:3px}
+.footer{padding:25px 24px;border-top:1px solid var(--line);background:#eee9dd;color:#7a898c;font-size:12px}
+.footer .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
+.top-btn{position:fixed;right:18px;bottom:18px;z-index:60;width:43px;height:43px;border-radius:50%;border:1px solid #c2d4ce;background:rgba(255,253,247,.92);color:var(--new);font-size:18px;cursor:pointer;display:grid;place-items:center;box-shadow:0 8px 24px rgba(11,36,45,.13);opacity:0;pointer-events:none;transform:translateY(8px);transition:.25s}.top-btn.show{opacity:1;pointer-events:auto;transform:none}
+:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+@keyframes flow{to{stroke-dashoffset:-34}}
+@keyframes bright{0%,100%{box-shadow:0 0 0 0 rgba(64,209,190,0)}50%{box-shadow:0 0 0 5px rgba(64,209,190,.08)}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation-duration:.001ms !important;animation-iteration-count:1 !important;transition-duration:.001ms !important}.js .reveal{opacity:1;transform:none}}
+@media (max-width:980px){
+ .hero-grid,.grid2,.grid3,.grid4,.model-compare,.same-grid,.evidence-board{grid-template-columns:1fr}
+ .hero-visual{max-width:760px}.hero-stats{grid-template-columns:repeat(2,1fr)}.route-toolbar{padding:15px 16px 0}.route-info{grid-template-columns:1fr}.route-info div{border-right:0;border-bottom:1px solid rgba(169,225,216,.13)}
+ .strategy-map{grid-template-columns:1fr;gap:8px}.map-arrow{display:none}.strategy-map .old-stack{margin-bottom:4px}.model-arrow{display:none}
+ .gates4{grid-template-columns:1fr 1fr}.brief-grid{grid-template-columns:1fr}.same-list{grid-template-columns:1fr}
+}
+@media (max-width:680px){
+ .topnav{height:56px;padding:0 12px;gap:8px}.brand{font-size:12px}.brand i{width:25px;height:25px;margin-right:4px}.nav-link{font-size:12px;padding:6px 8px}
+ .hero{padding:100px 18px 0}.hero h1{font-size:46px}.hero-lead{font-size:16px}.hero-card{padding:16px}.hc-title{font-size:18px}
+ .delta-row{grid-template-columns:22px 1fr 32px 1fr}.oldbox,.newbox{padding:6px;font-size:11px}
+ .hero-statbar{grid-template-columns:1fr 1fr}.h-stat{padding:12px 10px 17px 0}.h-stat+.h-stat{padding-left:14px}.h-stat:nth-child(3){border-left:0;padding-left:0}.h-stat:nth-child(3),.h-stat:nth-child(4){border-top:1px solid rgba(189,233,224,.12)}
+ .section{padding:67px 18px}.sec-head{grid-template-columns:43px 1fr;gap:12px}.section-num{width:41px;height:41px;font-size:12px}h2{font-size:29px}.lead{font-size:16px}
+ .claim-grid,.evidence-board,.gates4{grid-template-columns:1fr}.model-compare{grid-template-columns:1fr}.strategy-map{grid-template-columns:1fr}
+ .route-box{margin-left:-8px;margin-right:-8px}.route-svg{min-width:680px}.route-stage{padding:0;overflow-x:auto}.route-hint{width:100%;margin-left:0}.route-toolbar{padding:14px 13px 0}
+ .funnel-row{grid-template-columns:1fr;gap:3px;margin:11px 0}.funnel-row .fval{text-align:left}.funnel{padding:17px 14px}.progress-track{margin:0 13px}
+ .endcard{padding:25px 19px}.summary-table{min-width:650px}.counter-row{grid-template-columns:1fr 1fr}
+}
+</style>
+</head>
+<body>
+<div id="readbar"></div>
+<nav class="topnav" aria-label="章节导航">
+  <a class="brand" href="#top"><i>↔</i>十车道 · 两版对照</a>
+  <nav>
+    <a class="nav-link" href="#overview">总账</a>
+    <a class="nav-link" href="#route">路序</a>
+    <a class="nav-link" href="#strategy">策略</a>
+    <a class="nav-link" href="#model">模型</a>
+    <a class="nav-link" href="#evidence">证据</a>
+    <a class="nav-link" href="#next">下一步</a>
+    <a class="nav-link" href="#same">没变</a>
+  </nav>
+</nav>
+
+<header class="hero" id="top">
+  <div class="hero-grid">
+    <div>
+      <div class="kicker">2026.12.21 旧版 → 2026.12.28 新版 · 7.6 综合修订</div>
+      <h1>七天后，<br>方案<em>变了什么</em>？</h1>
+      <p class="hero-lead">同一篇课题，同一条十车道。旧版像一张铺得很开的<strong>“技术菜单”</strong>，新版像一份被实验证据校准过的<strong>“取舍记录”</strong>。不是推倒重来，而是重新排序：什么最重要、什么已否定、下一步先做什么。</p>
+      <div class="hero-chips">
+        <span class="hero-chip old"><i></i>旧版 · 30 页 · G0–G5</span>
+        <span class="hero-chip"><i></i>新版 · 14 页 · S1–S3</span>
+        <span class="hero-chip old"><i></i>假设：先出后入</span>
+        <span class="hero-chip"><i></i>采用：先入后出</span>
+      </div>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#overview">先看七天的变化 ↓</a>
+        <a class="btn btn-ghost" href="#route">看路序反转动画</a>
+      </div>
+      <div class="hero-meta">对比依据：《技术方案与交通组织策略图解_修订版》· 2026-12-21　vs　《7.6 综合修订稿》· 2026-12-28</div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-card">
+        <div class="hc-head"><div class="hc-title">四个最醒目的变化<small>OLD → NEW / WHAT CHANGED</small></div><span class="tag old">7 days</span></div>
+        <div class="delta-rows">
+          <div class="delta-row"><span class="no">01</span><div class="oldbox"><b>旧版</b>先出后入（假设）</div><span class="arrowline"></span><div class="newbox"><b>新版</b>先入后出（采用）</div></div>
+          <div class="delta-row"><span class="no">02</span><div class="oldbox"><b>旧版</b>G0–G5 六策略图</div><span class="arrowline"></span><div class="newbox"><b>新版</b>S1–S3 + 000 八组合</div></div>
+          <div class="delta-row"><span class="no">03</span><div class="oldbox"><b>旧版</b>E0–E8、GMM/CVAE…</div><span class="arrowline"></span><div class="newbox"><b>新版</b>锁开发主线，少而硬</div></div>
+          <div class="delta-row"><span class="no">04</span><div class="oldbox"><b>旧版</b>“下一步要验证”</div><span class="arrowline"></span><div class="newbox"><b>新版</b>“已看到预测≠动作”</div></div>
+        </div>
+        <p class="hc-foot">一句话：新版不是加了更多东西，而是敢删、敢定优先级。</p>
+      </div>
+    </div>
+  </div>
+  <div class="hero-statbar">
+    <div class="h-stat"><b>30<span>→</span>14</b><span>排版页数（当前渲染）</span></div>
+    <div class="h-stat"><b>13<span>→</span>1</b><span>插图：从铺陈到一张总图</span></div>
+    <div class="h-stat"><b>6<span>→</span>3</b><span>组织策略：G0–G5 → S1–S3</span></div>
+    <div class="h-stat"><b>514<span>/</span>724</b><span>新版台账：已执行运行号（不代表验收通过）</span></div>
+  </div>
+  <div class="scroll-cue">往下走 · 先看最大的修正 ↓</div>
+</header>
+
+<main>
+<!-- 01 OVERVIEW -->
+<section class="section" id="overview">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="section-num">01</div>
+      <div>
+        <div class="kicker">先看总账 · 结构变化</div>
+        <h2>这不是小修小补：<br>是一份方案从“铺开”到“收束”</h2>
+        <p class="lead">旧版把自己定位为“<strong>技术模块拆解与 G0–G5 策略图解</strong>”，要让读者看到完整的研究可能；新版标题改为“<strong>出入口协同与主动汇入控制技术方案</strong>”，只保留经实验推进后的两条主线与下一步闸门。</p>
+      </div>
+    </div>
+    <div class="grid4 claim-grid">
+      <article class="claim reveal"><div class="big">30→14</div><span class="tag old">篇幅</span><h3>从“全景册”到“执行稿”</h3><p>旧版 281 段、30 表、13 图；新版 126 段、14 表、1 图。少掉的主要是备选清单、重复说明和长篇研究综述。</p></article>
+      <article class="claim reveal" style="--d:.06s"><div class="big">G→S</div><span class="tag">策略</span><h3>策略命名与问题结构都改了</h3><p>从 G0–G5 的六口径，转为基准 B 加 S1/S2/S3 三个可独立开关。旧 G2/G3 并进 S1，G4 对应 S3；S2 单独研究 L3 准入。</p></article>
+      <article class="claim reveal" style="--d:.12s"><div class="big">路反了</div><span class="tag amber">场景</span><h3>先出后入 → 先入后出</h3><p>旧稿明说采用“先出后入假设”，入口长度与次序待核；新版以入口合流鼻为原点，D≈4,200 m，整体改为入口在前、出口在后。</p></article>
+      <article class="claim reveal" style="--d:.18s"><div class="big">0 / 27k</div><span class="tag red">证据</span><h3>从“要证明”到“先看证据”</h3><p>新版直接写出：大量概率变化没有改变最终影子指令；“高需求 + 三项全开”可能反而更慢。下一阶段先补因、再扩量。</p></article>
+    </div>
+    <div class="quote-box reveal"><b>为什么这次改版重要</b>旧版并没有错，它更像“把所有可能性先摆在桌上”；真正改变的是新版敢于根据已完成实验，把某些主线降级、把某些结论写成负结果，并把“什么时候不该继续跑”写成规则。对一项研究来说，后者通常更难。</div>
+  </div>
+</section>
+
+<!-- 02 ROUTE -->
+<section class="section alt" id="route">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="section-num">02</div>
+      <div>
+        <div class="kicker">变化 01 · 空间顺序</div>
+        <h2>最大的一个修正：<br>不是“先出后入”，而是<strong>先入后出</strong></h2>
+        <p class="lead">旧版写的是“采用先出后入假设”；它当时承认，公开资料确认两个方向性匝道存在，却没给出几何顺序和距离。新版把研究对象定在<strong>兴城收费站入口 → 兴城服务区出口</strong>，并把 D=4,200 m、入口合流鼻 x=0、出口分流鼻 x=D 写进模型。</p>
+      </div>
+    </div>
+    <div class="route-box reveal">
+      <div class="route-toolbar">
+        <div class="seg" role="group" aria-label="切换旧版和新版的路线顺序">
+          <button type="button" data-route="old" aria-pressed="false">旧稿假设 · 先出后入</button>
+          <button type="button" data-route="new" aria-pressed="true">新版采用 · 先入后出</button>
+        </div>
+        <span class="route-hint">示意图：点击切换，顺着发亮的流向看先后</span>
+      </div>
+      <div class="route-stage" id="routeStage" data-mode="new">
+        <svg class="route-svg" viewBox="0 0 920 446" role="img" aria-label="旧版先出后入与新版本先入后出的道路顺序示意">
+          <defs>
+            <linearGradient id="roadgrad" x1="0" x2="1"><stop offset="0" stop-color="#0b2938"/><stop offset="1" stop-color="#123e4c"/></linearGradient>
+            <linearGradient id="flowNew" x1="0" x2="1"><stop offset="0" stop-color="#f4ad65"/><stop offset="1" stop-color="#5bdfc7"/></linearGradient>
+            <filter id="glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+            <marker id="tip" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#f4b36e"/></marker>
+            <path id="oldPath" d="M46 240 H300 L 360 350 C392 410 420 420 480 420 L620 420 C686 420 694 340 720 310 L760 280 H882"/>
+            <path id="newPath" d="M46 270 H206 C245 270 276 250 304 250 H650 C700 250 717 340 790 362 L880 380"/>
+          </defs>
+          <rect x="20" y="90" width="880" height="246" rx="34" fill="url(#roadgrad)" stroke="#2b5a68" stroke-width="1.5"/>
+          <!-- five lanes -->
+          <g stroke="#35636f" stroke-width="1" opacity=".8">
+            <path d="M45 131 H875"/><path d="M45 167 H875"/><path d="M45 204 H875"/><path d="M45 240 H875"/><path d="M45 277 H875"/>
+          </g>
+          <g fill="#7eb0b7" font-family="monospace" font-size="16"><text x="34" y="124">L5</text><text x="34" y="160">L4</text><text x="34" y="198">L3</text><text x="34" y="235">L2</text><text x="34" y="272">L1</text></g>
+          <g fill="#83b3b8" font-size="11">
+            <text x="70" y="122">客车</text><text x="70" y="159">客车</text><text x="70" y="197" fill="#a5e1d2">可变</text><text x="70" y="235">客货混行</text><text x="70" y="272">客货混行</text>
+          </g>
+          <g fill="#a2c4c7" font-family="monospace" font-size="12" opacity=".6"><text x="849" y="123">→</text><text x="849" y="160">→</text><text x="849" y="197">→</text><text x="849" y="235">→</text><text x="849" y="272">→</text></g>
+          <text x="456" y="76" fill="#76a8ae" font-size="12" letter-spacing="2" text-anchor="middle">单向下行方向 → 北京方向</text>
+
+          <!-- OLD: exit first, entrance after -->
+          <g id="gOld">
+            <path d="M300 277 C320 330 348 360 390 367 L456 373" fill="none" stroke="#e79a58" stroke-width="11" opacity=".25" filter="url(#glow)"/>
+            <path d="M300 277 C320 330 348 360 390 367 L456 373" fill="none" stroke="#f3ae6d" stroke-width="3.5" stroke-dasharray="12 9"><animate attributeName="stroke-dashoffset" from="0" to="-42" dur="1.55s" repeatCount="indefinite"/></path>
+            <text x="310" y="408" fill="#f3bb84" font-size="13">① 出口先出现</text><text x="310" y="426" fill="#9bbbaf" font-size="11">驶出车向外分流</text>
+            <path d="M590 422 C600 350 620 300 670 278 H760" fill="none" stroke="#e79a58" stroke-width="11" opacity=".2" filter="url(#glow)"/>
+            <path d="M590 422 C600 350 620 300 670 278 H760" fill="none" stroke="#f3ae6d" stroke-width="3.5" stroke-dasharray="12 9"><animate attributeName="stroke-dashoffset" from="0" to="-42" dur="1.55s" repeatCount="indefinite"/></path>
+            <text x="596" y="424" fill="#f3bb84" font-size="13">② 入口后出现</text><text x="596" y="442" fill="#9bbbaf" font-size="11">之后才有车汇入 L1</text>
+            <circle r="8" fill="#ffe3bd" filter="url(#glow)"><animateMotion path="M45 260 H880" dur="7.5s" repeatCount="indefinite"/></circle>
+          </g>
+
+          <!-- NEW: entrance first, exit after -->
+          <g id="gNew">
+            <path d="M146 426 C207 413 216 278 304 258 L720 258" fill="none" stroke="#2de0bd" stroke-width="11" opacity=".25" filter="url(#glow)"/>
+            <path d="M146 426 C207 413 216 278 304 258 L720 258" fill="none" stroke="#73ead5" stroke-width="3.5" stroke-dasharray="12 9"><animate attributeName="stroke-dashoffset" from="0" to="-42" dur="1.55s" repeatCount="indefinite"/></path>
+            <text x="143" y="410" fill="#86e9d6" font-size="13">① 兴城收费站入口</text><text x="143" y="428" fill="#9bc7be" font-size="11">合流鼻 x=0 · 自动车 R 从这里进入</text>
+            <path d="M650 277 C680 338 700 358 760 370 L865 390" fill="none" stroke="#e79a58" stroke-width="11" opacity=".23" filter="url(#glow)"/>
+            <path d="M650 277 C680 338 700 358 760 370 L865 390" fill="none" stroke="#f3ae6d" stroke-width="3.5" stroke-dasharray="12 9"><animate attributeName="stroke-dashoffset" from="0" to="-42" dur="1.55s" repeatCount="indefinite"/></path>
+            <text x="626" y="426" fill="#f3bb84" font-size="13">② 兴城服务区出口</text><text x="657" y="444" fill="#f3bb84" font-size="12" font-family="monospace">x = D ≈ 4,200 m</text>
+            <circle r="8" fill="#fff0ca" filter="url(#glow)"><animateMotion path="M45 258 H880" dur="7.5s" repeatCount="indefinite"/></circle>
+            <text x="373" y="312" fill="#b5ebe0" font-size="12">新版：进口与出口共享外侧空间；上游动作先发生，下游后果再出现</text>
+            <path d="M690 286 C670 315 656 330 627 342" fill="none" stroke="#f4b36e" stroke-width="1.5" stroke-dasharray="4 5" marker-end="url(#tip)"/>
+          </g>
+        </svg>
+      </div>
+      <div class="route-info" id="routeInfo"></div>
+    </div>
+    <div class="grid2" style="margin-top:18px">
+      <div class="callout teal reveal"><div class="mark">→</div><div class="small"><strong>为什么这个顺序不是小事：</strong>新版明确说，“入口调速与出口换道相隔较远，要同时考虑到达时间和队列回传。” 先入后出以后，上游给 R 让出的间隙、外侧车流被调慢、下游驶出车的外移，会在同一条外侧通道上串起来，也可能互相抵消。</div></div>
+      <div class="callout reveal"><div class="mark">?</div><div class="small"><strong>旧版的“先出后入”是当时的待核假设，不是错误结论：</strong>旧稿还要求“若为先入后出，另建入口驶出交织路径”。新版实际采用了先入后出，并把路径、鼻端、D 和主要试验条件写实。</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 03 STRATEGY -->
+<section class="section" id="strategy">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="section-num">03</div>
+      <div>
+        <div class="kicker">变化 02 · 交通组织</div>
+        <h2>六张策略牌，收成<br><span class="kw">三个可控开关</span></h2>
+        <p class="lead">旧版是 G0–G5 六种“驾驶情景／组织方案”；新版把组织动作统一为三个可独立开合的开关 S1、S2、S3，加上始终保留的基线 B/000，用三位编码研究“组合效应”。</p>
+      </div>
+    </div>
+    <div class="strategy-map reveal">
+      <div class="old-stack">
+        <div class="side-label">旧版 · G0–G5 / 6 张牌</div>
+        <div class="gcard"><b>G0</b><div><strong>自然交通</strong><span>无额外引导，只作历史理论参照</span></div><span class="tag old">只留参照</span></div>
+        <div class="gcard"><b>G1</b><div><strong>现行交通组织</strong><span>分级预告 + 自主找隙</span></div><span class="tag amber">≈ B</span></div>
+        <div class="gcard"><b>G2</b><div><strong>目的地提前分道</strong><span>向外引导、直行向内</span></div><span class="tag">并 S1</span></div>
+        <div class="gcard"><b>G3</b><div><strong>动态负荷均衡</strong><span>按外侧负载调换道时机</span></div><span class="tag">并 S1</span></div>
+        <div class="gcard"><b>G4</b><div><strong>入口空间预留</strong><span>仅入口附近建议让道</span></div><span class="tag">→ S3</span></div>
+        <div class="gcard"><b>G5</b><div><strong>出入口协同组织</strong><span>同时安排出口分道与入口让道</span></div><span class="tag amber">→ 协调逻辑</span></div>
+      </div>
+      <div class="map-arrow">→</div>
+      <div class="new-stack">
+        <div class="side-label new">新版 · B + S1–S3 / 8 组合</div>
+        <div class="scard base"><b>000</b><div><strong>基线 B</strong><span>保留四级预告、客货分道、L3 状态、双实线</span></div></div>
+        <div class="scard"><b>S1</b><div><strong>出口分批换道</strong><span>预告点与每秒复核，按合法期限错开外移</span></div></div>
+        <div class="scard"><b>S2</b><div><strong>L3 客货准入</strong><span>混行↔客车专用；每 60 s 评估，清空过渡</span></div></div>
+        <div class="scard"><b>S3</b><div><strong>入口间隙预留</strong><span>短时调速或合法内移；只发可拒绝的请求</span></div></div>
+      </div>
+    </div>
+    <p class="strat-note reveal"><strong>关键改动：</strong>旧版的 G2/G3 被并入 S1；G4 对应 S3；G5 不是一个新开关，而是协调器；<strong>S2 是新增的 L3 准入专项</strong>。G0–G5 的编号不再沿用，旧 G 组结果也不能直接套成新组合结论。</p>
+    <div class="counter-row reveal">
+      <div class="counter"><b>3 × 6 × 10 = 180</b><span>旧版首轮：3 档需求 × 6 组策略 × 10 种子</span></div>
+      <div class="counter"><b>3 × 8 × 10 = 240</b><span>新版：3 档需求 × 8 个组合 × 10 种子</span></div>
+      <div class="counter"><b>111 = S1+S2+S3</b><span>新版主组织配置；不等于旧版“三项全开”的镜像</span></div>
+    </div>
+    <div class="callout reveal"><div class="mark">↯</div><div class="small"><strong>不止是改名：</strong>新版还引入了更细的“局部时窗”：S3 在入口车位于 <span style="font-family:var(--mono)">[−280,120) m</span> 且目标相容时发起；S1 最早在 1,200 m 预告区外移；每 0.2 s 复核。旧版对此仍是原则性描述。</div></div>
+  </div>
+</section>
+
+<!-- 04 MODEL -->
+<section class="section alt" id="model">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="section-num">04</div>
+      <div>
+        <div class="kicker">变化 03 · 模型与写法</div>
+        <h2>从“候选菜单”到“开发主线”：<br>少列选项，反而更可检验</h2>
+        <p class="lead">旧版用大量篇幅铺开 E0–E8 预测器对照、GMM/GMR、CVAE、采纳 Logit 等可能性；新版保留核心模型框架，把 Transformer 作为开发模型，并把“跑赢没有”的问题交给同一标签、同一可见范围、同一数据切分下的基线对照。</p>
+      </div>
+    </div>
+    <div class="model-compare">
+      <article class="model-box old reveal">
+        <span class="tag old">旧版 · 把可能性摆出来</span>
+        <h3>候选很多，路线还长</h3>
+        <p>重点在“之后可能怎么比”：先复现 LR/MLP，再看 Transformer、GRU、融合、条件轨迹、采纳模型……方案像一份完整的研究议程。</p>
+        <div class="option-cloud">
+          <span class="opt">E0 机理</span><span class="opt">E1 LR</span><span class="opt">E2 MLP</span><span class="opt">E3 GRU</span><span class="opt">E4 轻量 Transformer</span><span class="opt">E5 分层</span><span class="opt">E6 SVO+GRU</span><span class="opt">E7 SVO+Transformer</span><span class="opt">E8 融合</span><span class="opt">GMM / GMR</span><span class="opt">CVAE</span><span class="opt">采纳 Logit</span>
+        </div>
+        <div class="keep-strip"><span>27 个小模块</span><span>四套编号 M/G/C/E</span><span>13 幅图</span><span>30 页拆解</span></div>
+      </article>
+      <article class="model-box new reveal" style="--d:.08s">
+        <span class="tag">新版 · 冻结一条能验证的主干</span>
+        <h3>现在的做法更硬</h3>
+        <p>新版明确：以两层、四头、64 维 Transformer 为开发模型；运动基线、纯偏好、SVO+GRU、Transformer 融合共用标签、可见范围与切分。四分类看逐类误差，纵向让行另看 Brier、校准、受迫误报和拒判。</p>
+        <div class="option-cloud">
+          <span class="opt"><i></i>IDM / MOBIL 背景</span><span class="opt"><i></i>M2 硬约束</span><span class="opt"><i></i>SVO × 46θ × 贝叶斯</span><span class="opt"><i></i>Transformer 2层·4头·64维</span><span class="opt"><i></i>M4 组织动作</span><span class="opt"><i></i>M5 TREE 滚动执行</span><span class="opt"><i></i>M6 配对归因</span>
+        </div>
+        <div class="keep-strip"><span>θ∈0–45°，46 点</span><span>同车、非重叠新证据</span><span>受迫不更新</span><span>不看隐藏 θ</span><span>不宣称真实 SVO 已识别</span></div>
+      </article>
+    </div>
+    <div class="callout teal reveal" style="margin-top:18px"><div class="mark">✓</div><div class="small"><strong>注意：</strong>“Transformer 是开发模型”不等于“Transformer 已经赢了”。新版仍要求同标签、同可见范围、同切分下与运动基线、纯偏好、SVO+GRU 等比较。被删掉的主要是旧稿里铺得很长的“模型赛马路线图”，不是对 Transformer 的胜出宣告。</div></div>
+    <details class="reveal" style="margin-top:16px;background:rgba(255,253,248,.68);border:1px solid var(--line2);border-radius:14px;padding:0;overflow:hidden">
+      <summary style="padding:15px 17px;font-weight:750;font-size:14px;cursor:pointer">展开：但有些核心理论一字没丢</summary>
+      <div style="padding:0 17px 17px;color:#3d5866;font-size:13px">
+        <strong>θ 的含义：</strong>C(θ)=cosθ·C<sub>F</sub>+sinθ·C<sub>R</sub>，C<sub>F</sub> 是后车自己的时间/舒适损失，C<sub>R</sub> 是入口车的时间损失；46 个整数 θ 的离散贝叶斯更新，P(Y|s,u′)=Σθ w<sub>t</sub>(θ)×P(Y|θ,s,u′)。<br>
+        <strong>同一 R、F、连续、非重叠证据</strong>才更新；换车/中断重置；自动车不估计 θ。预测从近 2 s 的 20 帧、10 Hz 历史出发。<br>
+        <strong>安全与统计：</strong>动态保护距离 d<sub>req</sub>=2+0.36v<sub>i</sub>+1.2max(0,v<sub>i</sub>−v<sub>j</sub>)；10 s 预测、0.2 s 控制、0.1 s 积分；L 为主指标，Q/W/E 为保护指标，安全是底线。
+      </div>
+    </details>
+  </div>
+</section>
+
+<!-- 05 EVIDENCE -->
+<section class="section" id="evidence">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="section-num">05</div>
+      <div>
+        <div class="kicker">变化 04 · 最重的变化</div>
+        <h2>从“待验证”，到<br><span class="kw-amber">“预测变了，动作没变”</span></h2>
+        <p class="lead">新版不再只谈应该怎样评估，而是把已经跑出的负结果写进方案本体：<strong>预测概率可以变准，实际控制可能一动不动</strong>。这句“当前判断”把整份方案的重心从“再试一个模型”推到“先验证传导链”。</p>
+      </div>
+    </div>
+
+    <div class="evidence-board">
+      <article class="ev-card reveal"><div class="big">54<small>/120</small></div><h3>2.2 单请求撤去</h3><p>撤去一条获选请求后，54 对改变了目标后车速度；但只有 <strong>0 对</strong>改变请求车的汇入耗时，另有 <strong>23 对</strong>影响了至少一辆其他入口自动车。单车动作与全网结果必须分开。</p></article>
+      <article class="ev-card reveal" style="--d:.08s"><div class="big">0<small>/27,062</small></div><h3>第三阶段历史回放</h3><p>原 C3 在同车信息更新后，最终影子指令改变为 <strong>0 / 27,062</strong>。追加 2,115 个有效窗口后，描述性 Brier 从 0.149718 降到 0.145267；但加入全部早期历史后升到 0.150761，反而更差。</p></article>
+      <article class="ev-card reveal" style="--d:.16s"><div class="big">2.611<small>s</small></div><h3>高需求 111−110</h3><p>5,400 辆/h 时 L 增加约 2.611 s，其中 <strong>96.3%</strong> 累积在入网后、首次规划调用前；4,000 辆/h 的 111−000 也增加 0.0685 s，未达联合目标。</p></article>
+    </div>
+
+    <div class="funnel reveal">
+      <div class="funnel-title"><h3>“信息 → 动作 → 结局”的传导漏斗</h3><span>新版最想让你记住的一张图 · 数据取自新方案第 12 节 · 条长仅示意，不同分母不作比例比较</span></div>
+      <div class="funnel-row"><div class="flab"><b>预测概率有变化</b>有效窗口上的 Brier 下降</div><div class="funnel-track"><div class="funnel-bar" style="--w:84%"></div></div><div class="fval">0.145267</div></div>
+      <div class="funnel-row"><div class="flab"><b>要改变最终影子指令</b>不是概率差，而是动作差</div><div class="funnel-track"><div class="funnel-bar" style="--w:9%"></div></div><div class="fval">0 / 27,062</div></div>
+      <div class="funnel-row"><div class="flab"><b>还要变成实际汇入收益</b>唯一提前差异在主窗外，第一步实际加速度仍同为 0.563 m/s²，2887.8 s 同时稳定汇入</div><div class="funnel-track"><div class="funnel-bar" style="--w:2.5%"></div></div><div class="fval">仍未证明</div></div>
+    </div>
+    <div class="takeaway reveal"><strong>旧版把“同车更新是否有用”当假设 H3 来检验；新版把它当成已经有第一次否定证据的问题。</strong>旧稿说“若只改善概率而未改变执行，检查选隙阈值和安全否决”；新版已经走到这一步：下一步不是继续喊“更准”，而是检查为什么概率变化过不了执行边界。</div>
+
+    <div class="grid2" style="margin-top:18px">
+      <div class="card reveal"><span class="tag red">高需求 / 压力</span><h3 style="margin-top:9px">联合全开不一定更快</h3><p class="small">新版固定 C2 的 B06 压力表（3 个种子 S111−S000）：基准入口 480 时 ΔL +1.11 s、ΔQ −12.67 辆/h；入口 720 时 ΔL +8.51 s；建议全覆盖/全采纳时 ΔL +4.16 s；主线货车 30% 的节时主要来自一个种子。<br>高入口需求 L 增量分别为 7.71、3.59、14.23 s，且 E 的未决范围 −15.96 到 +15.91 个百分点，<strong>不能断言出口受损</strong>。</p></div>
+      <div class="card reveal" style="--d:.08s"><span class="tag amber">项目状态</span><h3 style="margin-top:9px">台账也已经变了</h3><p class="small">新版说：原计划 724 个运行号已执行 514；压力批有 3,227 个未决驶出车次、5 次超过 200 ms 的决策；4 对串行复跑都未超时，其中 3 次轨迹改变；6,094 条统计窗内入口 AP 均按期完成；独立扫描未见已检查口径内的安全违规。</p><p class="tiny" style="margin-top:8px">注意：这是“开发台账 + 风险标记”，不是验收通过。新版保留未决、超时和原始分母。</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 06 NEW FEEDBACK -->
+<section class="section alt" id="feedback">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="section-num">06</div>
+      <div>
+        <div class="kicker">变化 05 · 新增的跨区段视角</div>
+        <h2>新版多了一条“回传线”：<br>入口让路，<em class="kw-old">可能把麻烦推给出口</em></h2>
+        <p class="lead">旧版的 G5 已经提醒要“出入口协同”，但没有展开成可运行的供需模型。新版在 M4 增加了<strong>局部时窗、跨区段预测、联合选取、不新增干预基准</strong>，把“上游调速 → 外侧车流变化 → 下游间隙供给 → 队列回传 → 入口到达”的链路写进了新协调器。</p>
+      </div>
+    </div>
+    <div class="grid2">
+      <div class="card reveal" style="background:var(--navy);color:#e5f3ee;border-color:#244b58">
+        <span class="tag" style="background:rgba(255,255,255,.08);color:#94e1d4;border-color:rgba(155,223,213,.25)">新 M4 · 跨区段反馈环</span>
+        <h3 style="font-family:var(--serif);font-size:26px;color:#fff;margin-top:10px">同一外侧通道，三种需求在互相挤</h3>
+        <svg viewBox="0 0 620 268" style="width:100%;height:auto;margin-top:10px" role="img" aria-label="入口调速影响外侧车流，外侧车流影响下游出口换道，下游队列又回传入口的反馈环">
+          <defs><marker id="ar2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#f1ab63"/></marker><filter id="gl"><feGaussianBlur stdDeviation="2.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+          <rect x="10" y="15" width="188" height="70" rx="14" fill="rgba(51,161,148,.18)" stroke="#48aa9e"/><text x="104" y="44" text-anchor="middle" fill="#d9f7ed" font-size="15" font-weight="bold">① 入口 S3 调速</text><text x="104" y="64" text-anchor="middle" fill="#9ed0c9" font-size="11">想给 R 留出间隙</text>
+          <rect x="216" y="106" width="188" height="68" rx="14" fill="rgba(235,159,85,.14)" stroke="#cf8b52"/><text x="310" y="136" text-anchor="middle" fill="#ffe1be" font-size="15" font-weight="bold">② 外侧车流更密</text><text x="310" y="157" text-anchor="middle" fill="#dfc2a9" font-size="11">调速扩散 / 后车制动</text>
+          <rect x="421" y="15" width="188" height="70" rx="14" fill="rgba(235,159,85,.14)" stroke="#cf8b52"/><text x="515" y="44" text-anchor="middle" fill="#ffe1be" font-size="15" font-weight="bold">③ 下游驶出困难</text><text x="515" y="64" text-anchor="middle" fill="#dfc2a9" font-size="11">S1 合法外移窗口受挤</text>
+          <rect x="216" y="190" width="188" height="60" rx="14" fill="rgba(100,151,193,.15)" stroke="#638eae"/><text x="310" y="216" text-anchor="middle" fill="#d8ebfa" font-size="15" font-weight="bold">④ 队列向上游回传</text><text x="310" y="236" text-anchor="middle" fill="#a7c5dc" font-size="11">上游到车 / 间隙一起变</text>
+          <g fill="none" stroke="#f0aa62" stroke-width="2" stroke-dasharray="7 9" opacity=".9"><path d="M199 52 C225 52 242 76 248 105" marker-end="url(#ar2)"><animate attributeName="stroke-dashoffset" from="0" to="-32" dur="2s" repeatCount="indefinite"/></path><path d="M406 128 C430 116 450 98 462 85" marker-end="url(#ar2)"><animate attributeName="stroke-dashoffset" from="0" to="-32" dur="2s" repeatCount="indefinite"/></path><path d="M515 88 C500 128 476 174 450 202" marker-end="url(#ar2)"><animate attributeName="stroke-dashoffset" from="0" to="-32" dur="2s" repeatCount="indefinite"/></path><path d="M215 215 C150 196 127 165 124 86" marker-end="url(#ar2)"><animate attributeName="stroke-dashoffset" from="0" to="-32" dur="2s" repeatCount="indefinite"/></path></g>
+        </svg>
+        <p class="small" style="color:#b1d1ce;margin:5px 0 0"><strong style="color:#fff">新版原话的意思：</strong>上游调速可能创造间隙，也可能让外侧车流更密集；下游换道受阻的队列还可能向入口传播。因此先问“什么时候值得干预、干预谁、给谁留后路”。</p>
+      </div>
+      <div class="reveal">
+        <div class="card">
+          <span class="tag">M4 新写法 · 三层约束</span>
+          <h3 style="margin-top:10px">从“建议谁”升级为“值不值得、会不会互相打架、执行没有”</h3>
+          <div class="stack-list" style="display:grid;gap:9px;margin-top:12px">
+            <div style="padding:12px 13px;border:1px solid var(--line2);border-radius:12px;background:rgba(255,253,248,.6)"><b style="font-family:var(--mono);color:var(--new);font-size:12px">01 局部时窗</b><p class="small" style="margin:3px 0 0">S3 仅在 R∈[−280,120) m 且目标相容时发起；S1 最早在 1,200 m 预告区引导；每 0.2 s 复核当前动作与已承诺时窗。</p></div>
+            <div style="padding:12px 13px;border:1px solid var(--line2);border-radius:12px;background:rgba(255,253,248,.6)"><b style="font-family:var(--mono);color:var(--new);font-size:12px">02 跨区段预测</b><p class="small" style="margin:3px 0 0">按车道滚动估计流量、速度、队尾、可用间隙到达率与已披露驶出需求；用历史可见旅行时间把上游变化投影到下游时段；用“下游可用间隙数−待外移需求数”看供需余量。</p></div>
+            <div style="padding:12px 13px;border:1px solid var(--line2);border-radius:12px;background:rgba(255,253,248,.6)"><b style="font-family:var(--mono);color:var(--new);font-size:12px">03 联合选择</b><p class="small" style="margin:3px 0 0">基线 U<sub>0</sub>=不新增干预；新增干预须使 J(U<sub>0</sub>)−J(U)>0，且同一时段预测直行量 Q(U)≥Q(U<sub>0</sub>)。连续请求算“撤去后的边际收益”，同样的收益不能重复累计。</p></div>
+          </div>
+          <div class="formula" style="margin-top:13px;font-family:var(--mono);background:#f1eee3;border-left:3px solid var(--teal);padding:12px 14px;border-radius:0 10px 10px 0;font-size:12px;overflow-x:auto">J(U)=0.30L′+0.25W′+0.25E′+0.10C′+0.10N′</div>
+          <p class="tiny" style="margin:10px 0 0"><strong>新版自己标注：</strong>这是“新协调器设计”，已有控制器主要只对当前候选排序，尚未完成跨区段预测、联合选取与实际执行反馈的全套验证。</p>
+        </div>
+      </div>
+    </div>
+    <div class="callout reveal"><div class="mark">!</div><div class="small"><strong>还有一项很实际的改动：</strong>冲突消解从旧版“计算期望收益→按收益排序→贪心筛选”，升级为：先建立可行集并合并同车同向同强度建议 → 以有关联的车辆分组枚举相容组合 → 大组才按净收益、剩余合法时间、车号排序 → 保护时窗，先换目标/错时，不抢占执行中的横移 → 分别确认送达、接受、开始执行、实际间隙形成；未兑现的预留要释放。</div></div>
+  </div>
+</section>
+
+<!-- 07 NEXT -->
+<section class="section" id="next">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="section-num">07</div>
+      <div>
+        <div class="kicker">变化 06 · 下一步也从“路线图”变成“闸门”</div>
+        <h2>从 7.6A–E 的大清单，<br>到<strong>四个决策点</strong></h2>
+        <p class="lead">旧版在“阶段 7.6 实施顺序”列了 A–E 多个工作包，并说“先做 M3 专项、再做路网联调”，像流程清单。新版直接面对已发生的 514 次运行、未决、超时和负结果，给出四个带 <strong>“没通过就不扩”</strong> 语义的决策点。</p>
+      </div>
+    </div>
+    <div class="progress-block reveal">
+      <div class="progress-head"><h3>运行台账：514 / 724 已执行，210 次还没放行</h3><span>进度条只表示台账；不是验收通过率</span></div>
+      <div class="progress-track"><div class="progress-fill"></div></div>
+      <div class="progress-foot"><span>已执行：试跑、组织、准入、规划、固定 C2 压力诊断等</span><span>未启动：INFO 0/150 · LAYER 0/60</span></div>
+    </div>
+    <div class="gates4">
+      <article class="gatecard reveal"><span class="n">01</span><h3>先定位组织问题</h3><p>补齐两档入口需求的八组合：3 个开发种子共 <b>48 次</b>；只有已有 12 次端点满足版本、输入、时钟、安全可比，才可只补 36 次。</p></article>
+      <article class="gatecard reveal" style="--d:.06s"><span class="n">02</span><h3>再验证动作价值</h3><p>对连续调速、请求替补、临近实线、排队回传做同状态干预。M4 比较不同物理动作，M5 比较限幅后的实际运动；<b>无执行差异就回查候选设计</b>。</p></article>
+      <article class="gatecard reveal" style="--d:.12s"><span class="n">03</span><h3>通过检查再扩展</h3><p>身份、时标、信息泄漏、安全退路、计算时限可复核后，先跑最小完整配对块，再决定是否扩余下 210 次。<b>正式独立种子保持封存</b>。</p></article>
+      <article class="gatecard reveal" style="--d:.18s"><span class="n">04</span><h3>分别报告两项贡献</h3><p>组织层：跨区段供需协调的适用条件与失效边界；车辆层：偏好信息在什么状态下产生额外执行收益。工程应用仍需实测标定与独立验证。</p></article>
+    </div>
+    <div class="callout reveal" style="margin-top:18px"><div class="mark">闸</div><div class="small"><strong>对比旧版：</strong>旧版末尾的 7.6A–E 仍是“规则梳理→路网重建→工程基线→策略试验→机制验证”的展开式实施清单，状态多为“待”；新版把“已做 514/724、210 次暂缓、4 个决策点”写成了有明确“停止条件”的执行台账。</div></div>
+  </div>
+</section>
+
+<!-- 08 SAME -->
+<section class="section alt" id="same">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="section-num">08</div>
+      <div>
+        <div class="kicker">别漏了：这些核心没有变</div>
+        <h2>改的是路线与优先级，<br><span class="kw">不是换了研究题目</span></h2>
+      </div>
+    </div>
+    <div class="same-grid">
+      <div class="reveal">
+        <p class="same-lead">“<em>考虑异质性 SVO</em>”仍是课题的主语；<br>真正保留的是整座骨架。</p>
+        <p class="small">旧版虽然更长、更探索，但已经写出了可检验假设与限制；新版并没有把这些推翻，而是把已经获得的答案写回骨架里。</p>
+        <div class="callout teal" style="margin-top:17px"><div class="mark">=</div><div class="small"><b>方向没变：</b>关注主路后车是否“主动让出空间”，不是把每一次减速都解释成让行；用同车真实交互识别偏好，再看它能否改变实际动作和收益。</div></div>
+      </div>
+      <div class="same-list reveal">
+        <div class="same-item"><b>题目</b>《考虑异质性社会价值取向的高速合流区自动驾驶车辆汇入控制模型》原封不动。</div>
+        <div class="same-item"><b>系统骨架</b>仍由 M1–M6 六个模块接力：场景→筛选→预测→组织→控制→验证。</div>
+        <div class="same-item"><b>SVO 核心</b>θ 仍是自身/他车代价权重；0–45° 共 46 个整数候选，贝叶斯更新。</div>
+        <div class="same-item"><b>证据纪律</b>只在新车、新观测上更新；受迫减速不算让行；自动车不估计 θ；隐藏 θ 控制器不可见。</div>
+        <div class="same-item"><b>硬门</b>L 为主终点，Q/W/E 为保护条件，安全一票否决，未决不能算成功。</div>
+        <div class="same-item"><b>使用边界</b>合成工况/开发种子；不把仿真说成实测，不宣称真实个体 SVO 已识别，不碰正式种子。</div>
+      </div>
+    </div>
+
+    <details class="reveal" style="margin-top:24px;background:rgba(255,253,248,.7);border:1px solid var(--line2);border-radius:14px;padding:0;overflow:hidden">
+      <summary style="padding:15px 17px;font-weight:750;font-size:14px;cursor:pointer">打开：一张表看完 10 处旧→新对照（可直接当汇报提要）</summary>
+      <div style="padding:0 17px 17px">
+        <div class="table-wrap" style="margin-top:0"><table class="summary-table">
+          <thead><tr><th>维度</th><th>旧版 · 2026-12-21</th><th>新版 · 7.6 综合修订 · 2026-12-28</th></tr></thead>
+          <tbody>
+            <tr><td>文件定位</td><td>技术方案与交通组织策略图解：模块拆解、G0–G5 图解；30 页、13 图</td><td>出入口协同与主动汇入控制技术方案：7.6 综合修订；14 页、1 图，按证据收敛</td></tr>
+            <tr><td>道路顺序</td><td>先出后入（明确是假设）；入口长度、次序待核</td><td>先入后出：入口合流鼻 x=0、出口分流鼻 x=D≈4,200 m</td></tr>
+            <tr><td>几何取值</td><td>入口加速段 270 m 参考、并比较 230/340；多处待核</td><td>入口 230+90 m、出口 100+145 m；L3/L4 中心距 4.25 m；道宽3.75/匝道3.5 m</td></tr>
+            <tr><td>组织策略</td><td>G0 自然、G1 现行、G2 目的地分道、G3 动态均衡、G4 入口预留、G5 联合组织</td><td>000 基线 + S1 出口分批 + S2 L3 准入 + S3 入口预留；八组合，三位编码</td></tr>
+            <tr><td>模型议程</td><td>E0–E8、GMM/GMR、CVAE、采纳 Logit；27 个小模块、四套编号</td><td>以两层层4头64维 Transformer 为开发模型；与运动/纯偏好/SVO+GRU等基线同切分比较；不再铺满备选清单</td></tr>
+            <tr><td>M4 机制</td><td>G5 出入口协同原则；“建议谁在何时做什么”；近似求解</td><td>新协调器：局部时窗、跨区段供需预测、U0不新增干预、边际收益去重、冲突枚举、预留在未兑现时释放</td></tr>
+            <tr><td>实证深度</td><td>主要告诉“之后要怎么验证”：7.2局部/旧 exiD/历史文献；仍待复现与闭环</td><td>写入2.2的120对、第三阶段27,062次回放、B06压力诊断、514/724台账、未决/超时</td></tr>
+            <tr><td>核心判断</td><td>“若只改善概率未改变执行，要检查选隙阈值和安全否决”</td><td>“车辆预测改变后，实际运动仍可能完全相同；高需求全开也可能更慢；先验证两层为何生效/失效”</td></tr>
+            <tr><td>验收与时间</td><td>H 待开发后锁定；一般性安全/统计说明</td><td>H=600 s；同一时钟、0.05 s 对照、0.2 s 控制；L/Q/W/E 判据更明确，E 未决上下界单列</td></tr>
+            <tr><td>下一步</td><td>7.6A–E 实施清单：规则→路网→基线→策略→机制；M3专项优先</td><td>四个决策点：补组织八组合→验证动作价值→最小完整块后决定210→分别报告两条主线；正式种子封存</td></tr>
+          </tbody>
+        </table></div>
+      </div>
+    </details>
+
+    <div class="endcard reveal">
+      <div class="kicker">把这次改版收成一句话</div>
+      <h2>旧版先问“都能做什么”，<br>新版先问“什么真的改变了动作”。</h2>
+      <p>这不是把 30 页简单压成 14 页，也不是换了个术语表。它把道路顺序从假设改为采用，把策略从六情景整理为三开关，把模型从候选清单收成开发主线；最重要的是，它把实验得到的“预测变了，动作未变”从一句担忧写成了下一轮的闸门。</p>
+      <div class="brief-grid">
+        <div class="brief"><b>MAP / 地图</b>先出后入 → 先入后出；入口动作与下游出口之间出现“跨区段因果链”。</div>
+        <div class="brief"><b>TOOLBOX / 工具</b>G0–G5 → B+000 & S1–S3；编码、组合、因果都重排。</div>
+        <div class="brief"><b>EVIDENCE / 证据</b>从“还待验证” → 已有负结果、已执行514、210仍封存。</div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+<button class="top-btn" id="topBtn" type="button" aria-label="回到顶部">↑</button>
+<footer class="footer">
+  <div class="wrap"><span>对照来源：《京哈高速十车道_技术方案与交通组织策略图解_修订版.docx》（2026-12-21） · 《ten-road-7.6 (3).docx》7.6综合修订稿（2026-12-28）</span><span>交互式对照 · 不替代原稿</span></div>
+</footer>
+
+<script>
+document.documentElement.classList.add('js');
+(function(){
+ 'use strict';
+ var reduced=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+ var bar=document.getElementById('readbar');
+ function progress(){var h=document.documentElement.scrollHeight-window.innerHeight;if(bar)bar.style.width=(h>0?Math.min(1,Math.max(0,window.scrollY/h))*100:0).toFixed(2)+'%';}
+ window.addEventListener('scroll',progress,{passive:true});progress();
+ // reveal on scroll
+ var reveals=[].slice.call(document.querySelectorAll('.reveal'));
+ if(reduced||!('IntersectionObserver' in window)){reveals.forEach(function(e){e.classList.add('in');});}
+ else{var ro=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');ro.unobserve(x.target);}});},{threshold:.08,rootMargin:'0px 0px -4% 0px'});reveals.forEach(function(e){ro.observe(e);});}
+ // active nav
+ var links=[].slice.call(document.querySelectorAll('.nav-link'));
+ var sections=links.map(function(a){return document.querySelector(a.getAttribute('href'));}).filter(Boolean);
+ if('IntersectionObserver' in window){var no=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){links.forEach(function(a){a.classList.toggle('active',a.getAttribute('href')==='#'+x.target.id);});}});},{rootMargin:'-35% 0px -58% 0px'});sections.forEach(function(s){no.observe(s);});}
+ // route toggle
+ var routeStage=document.getElementById('routeStage');var routeInfo=document.getElementById('routeInfo');
+ var routeData={
+  old:{title:'旧版 · 先出后入（假设）',labels:['假设性顺序','先出口、后入口','几何待核'],note:'旧稿文字：图示采用“先出后入假设”。公开施工公告确认两个方向性匝道存在，但未给出几何顺序及距离；兴城入口长度及出入口次序仍是待核项。',accent:'#e79a58',cells:[['01 先遇见！','出口在入口上游：驶出车先分流'],['02 再遇见','入口在下游：之后才出现合流车'],['旧稿的困难','G5 想把两处联动，但几何顺序尚未确认']]},
+  new:{title:'新版 · 先入后出（采用）',labels:['研究采用路序','先入口、后出口','D≈4,200 m'],note:'新稿文字：以入口合流鼻端为原点，沿北京方向为正；基准鼻端间距 D 为 4,200 m，预告点、禁跨区、出口与检测断面随 D 平移。',accent:'#52dcc5',cells:[['01 入口先发生','兴城收费站入口：入口车 R 先寻求汇入'],['02 出口在之后','兴城服务区出口：x=D 处，行驶方向共用外侧空间'],['跨区段链','上游调速→外侧车流→下游间隙→队列→入口到达']]}
+ };
+ function setRoute(mode){
+  var d=routeData[mode];routeStage.setAttribute('data-mode',mode);
+  document.getElementById('gOld').style.display=mode==='old'?'':'none';
+  document.getElementById('gNew').style.display=mode==='new'?'':'none';
+  document.querySelectorAll('[data-route]').forEach(function(b){b.setAttribute('aria-pressed',String(b.dataset.route===mode));});
+  routeInfo.innerHTML=d.cells.map(function(c){return '<div><small>'+c[0]+'</small><b>'+c[1]+'</b></div>';}).join('');
+ }
+ document.querySelectorAll('[data-route]').forEach(function(b){b.addEventListener('click',function(){setRoute(b.dataset.route);});});
+ setRoute('new');
+ // back top
+ var top=document.getElementById('topBtn');function topShow(){if(top)top.classList.toggle('show',window.scrollY>650);}window.addEventListener('scroll',topShow,{passive:true});topShow();if(top)top.addEventListener('click',function(){window.scrollTo({top:0,behavior:reduced?'auto':'smooth'});});
+})();
+</script>
+</body>
+</html>
