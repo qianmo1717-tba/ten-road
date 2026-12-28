@@ -1,0 +1,19 @@
+{
+  "model.py": "3f7cbd6272ae5c944df403559b3e05a1e08c76e6",
+  "inputs.py": "fef1495b9e234bca665a702bbe53a5b89d671f03",
+  "replay.py": "bcc2328439af21943992bef011986d71cf01b80d",
+  "boundary.py": "0f3aff2857f3cdc47c03a37c0ae0455d4ee18d14",
+  "check.py": "de1a7aa869a258669f1d8808cfcb5157f822a590",
+  "protocol.md": "a1ba948283c83e649e8fef001f2de843392b52b5",
+  "attempts.csv": "fffe8615d032f545fac3262c2b03bae28ebd0a40",
+  "results/summary.json": "6c9ab6bcb780f7c2b49988555495f985c700fa9e",
+  "results/safety.csv": "6da70ff3b973dc25476f65abe2689759e6598da9",
+  "README.md": "59b0d926b97c598373241fa7ca5639de31220f02",
+  "results/BIMODAL_bids.csv.gz": "0bf69c5d6f11cf916590d15b434dce7f68d8976a",
+  "results/BIMODAL_calls.csv.gz": "ff80a5be9c9ac5813947c5a6c3e804d8c979089c",
+  "results/HOMO_bids.csv.gz": "06cb69ab7bf4307394d81a84ebd66fcea5ec3603",
+  "results/HOMO_calls.csv.gz": "9ffef8fccf8025f3edb4820782b83adf592e627d",
+  "results/UNIF_bids.csv.gz": "c4d6daea9ed7ebeedb5949fd814d4e2308f9c13f",
+  "results/UNIF_calls.csv.gz": "e0d7cfd3dd969e1d0e36e0ce9a7274d040c6e751",
+  "results/boundary.csv": "47cfd6107791883f1fafac77036e2d2fe00a6173"
+}

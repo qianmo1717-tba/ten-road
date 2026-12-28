@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="590" viewBox="0 0 1060 590">
+<title>第三阶段首批回放，概率变化到影子动作</title>
+<rect width="1060" height="590" fill="#f8fafb"/>
+<g font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" fill="#142e41">
+<text x="44" y="58" font-size="30" font-weight="700">同车证据改变了预测，未改变本批影子指令</text>
+<text x="45" y="98" font-size="18" fill="#476176">1761001 · 4000 辆/h · 111 · 三种群体合计 · C3 对 C2</text>
+<path d="M45 126H1015" stroke="#c9d7dd"/>
+<g transform="translate(45,165)">
+<text y="5" font-size="20">有效更新</text><rect x="250" y="-13" height="18" width="405" fill="#deeaee"/>
+<rect x="250" y="-13" height="18" width="279.52232142857144" fill="#166d71"/>
+<text x="690" y="3" font-size="22" font-weight="600">69.02%</text>
+<text x="825" y="3" font-size="20">773 / 1120</text>
+<text x="250" y="28" font-size="16" fill="#506e81">分母为非重叠一秒窗口</text></g>
+<g transform="translate(45,241)">
+<text y="5" font-size="20">预测改变</text><rect x="250" y="-13" height="18" width="405" fill="#deeaee"/>
+<rect x="250" y="-13" height="18" width="271.13596102745794" fill="#166d71"/>
+<text x="690" y="3" font-size="22" font-weight="600">66.95%</text>
+<text x="825" y="3" font-size="20">4535 / 6774</text>
+<text x="250" y="28" font-size="16" fill="#506e81">分母为TREE 调用</text></g>
+<g transform="translate(45,317)">
+<text y="5" font-size="20">任一候选代价改变</text><rect x="250" y="-13" height="18" width="405" fill="#deeaee"/>
+<rect x="250" y="-13" height="18" width="7.233737596471886" fill="#c66234"/>
+<text x="690" y="3" font-size="22" font-weight="600">1.79%</text>
+<text x="825" y="3" font-size="20">81 / 4535</text>
+<text x="250" y="28" font-size="16" fill="#506e81">分母为预测改变的调用</text></g>
+<g transform="translate(45,393)">
+<text y="5" font-size="20">获选候选的代价改变</text><rect x="250" y="-13" height="18" width="405" fill="#deeaee"/>
+<rect x="250" y="-13" height="18" width="60" fill="#c66234"/>
+<text x="690" y="3" font-size="22" font-weight="600">14.81%</text>
+<text x="825" y="3" font-size="20">12 / 81</text>
+<text x="250" y="28" font-size="16" fill="#506e81">分母为候选代价改变的调用</text></g>
+<g transform="translate(45,469)">
+<text y="5" font-size="20">改选或改变影子指令</text><rect x="250" y="-13" height="18" width="405" fill="#deeaee"/>
+<rect x="250" y="-13" height="18" width="0" fill="#c66234"/>
+<text x="690" y="3" font-size="22" font-weight="600">0.00%</text>
+<text x="825" y="3" font-size="20">0 / 6774</text>
+<text x="250" y="28" font-size="16" fill="#506e81">分母为TREE 调用</text></g>
+<path d="M45 520H1015" stroke="#c9d7dd"/><text x="45" y="558" font-size="17" fill="#476176">一次更新可影响多次调用。各行分母见图，闭环实发与汇入收益尚未测量。</text>
+</g></svg>
