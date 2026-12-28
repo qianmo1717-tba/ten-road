@@ -2,7 +2,7 @@
 
 ## 7.6 · 十车道第三阶段实验入口
 
-[完整技术方案（在线阅读）](stage7/rev76/stage3/proposal/README.md) · [Word 版](stage7/rev76/stage3/proposal/ten-road-7.6.docx)
+[完整技术方案（在线阅读）](stage7/rev76/stage3/proposal/README.md) · [Word 版](stage7/rev76/stage3/proposal/ten-road-7.6.docx) · [交互式技术图解（下载后用浏览器打开）](stage7/rev76/stage3/proposal/ten-road-7.6.html)
 
 [新窗口交接与复核步骤](stage7/rev76/START_STAGE3.md) · [第一阶段](stage7/rev76/reports/第一阶段_最终验收与第二阶段放行报告.md) · [第二阶段收尾](stage7/rev76/v22/tables/report.md) · [第三阶段配对表](stage7/rev76/v22/tables/stage3_grid.csv)
 
