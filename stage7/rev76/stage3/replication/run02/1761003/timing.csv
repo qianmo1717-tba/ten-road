@@ -1,0 +1,4 @@
+group,R,F,start_tick,sensitive_calls,last_sensitive_tick,first_update_tick,lag_seconds
+HOMO,R00400,M03126,28752,2,28778,28772,-0.6
+BIMODAL,R00400,M03126,28754,3,28780,28774,-0.6
+UNIF,R00400,M03126,28752,2,28776,28772,-0.4
