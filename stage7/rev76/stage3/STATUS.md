@@ -2,6 +2,12 @@
 
 更新于 2026-12-28。以 GitHub main 的当前提交为准。先核对[实验总结](03_实验总结.md)、[当前 724 个运行号](current_runs.csv)、[追加实验预登记](replication/protocol.md)、[首批冻结规则](protocol.md)和[统计与验收草案](validation_draft.md)。首批 README、历史索引和设计表保留生成时状态。
 
+### M4 策略协同技术增补
+
+[入口、第三车道与出口的协同决策](coordination/README.md) 补充第 07、08 节。先读[六次联合运行的资源复核](coordination/resource_audit.csv)和[两个原始片段](coordination/example.csv)。在已进入排序的候选中没有看到 S1、S3 同刻同资源争用。跨区段车对关联、连续调速和 S2 未切换是待分离的机制。新方案与消融试验未实现、未运行，不改变原计划验收状态。
+
+### 运行进度
+
 | 批次 | 已完成 | 说明 |
 |---|---:|---|
 | 既有开发 | 358/358 | 未重跑第一、二阶段 |

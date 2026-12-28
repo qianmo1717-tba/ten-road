@@ -4,7 +4,9 @@
 
 [新窗口交接与复核步骤](stage7/rev76/START_STAGE3.md) · [第一阶段](stage7/rev76/reports/第一阶段_最终验收与第二阶段放行报告.md) · [第二阶段收尾](stage7/rev76/v22/tables/report.md) · [第三阶段配对表](stage7/rev76/v22/tables/stage3_grid.csv)
 
-第一阶段保留 P3 与 P3.Link1，第二阶段完成 340＋280＋180 次开发主运行。第三阶段先做同车信息离线核验，210 个运行号尚未启动。正式独立验证仍关闭。
+[第三阶段最新进度](stage7/rev76/stage3/STATUS.md) · [M4 技术方案增补｜入口、第三车道与出口的协同决策](stage7/rev76/stage3/coordination/README.md)
+
+第一阶段保留 P3 与 P3.Link1，第二阶段完成 340＋280＋180 次开发主运行。第三阶段已执行 156 次固定 C2 压力试验，原审核尚未通过。新增协同方案处于设计阶段，INFO 与 LAYER 的 210 个运行号及正式独立验证仍关闭。
 
 ## 第七阶段 · 7.3 至 7.5 技术验证
 
