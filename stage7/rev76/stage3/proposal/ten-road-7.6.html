@@ -43,6 +43,23 @@ section:not(#overview){padding-block:clamp(48px,5vw,86px)}#framework{padding-top
 @media(max-width:1040px){#detail{grid-template-columns:1fr 1fr;padding:16px;gap:18px}#motion{grid-template-columns:minmax(0,1.6fr) minmax(280px,1fr)}.moving-key{gap:10px;font-size:13px}.clearances{gap:8px;padding-inline:12px}.clearances>div{padding:8px 10px}}
 @media(max-width:840px){#detail,#motion{grid-template-columns:1fr}#detail .diagram{max-width:630px;width:100%;margin:0 auto}.diagram svg{flex:none;height:auto;min-height:0}#reason{border-left:0;border-top:1px solid var(--line);padding:16px 20px}#reason p{min-height:0}#belief{height:60px}.labhead{padding:18px}.labhead .seg{width:100%;display:grid;grid-template-columns:repeat(3,1fr)}}
 @media(max-width:600px){#detail{padding:12px}#detail dl{gap:8px 10px;font-size:15px}#detail .copy{padding:0 5px}.diagram figcaption{font-size:14px;padding:10px 12px}#lab{margin-inline:-6px}.labhead{padding:14px 12px}.labhead h3{font-size:19px}.labhead .seg button{font-size:14px;padding:9px 1px}#labctrl{gap:7px;padding:10px}#labctrl .btn{padding:8px}#labctrl #run{min-width:45px}#labctrl .btn span{display:none}#lab .steps{padding:0 8px 10px;gap:3px}.steps button{font-size:13px;padding:8px 0}.labnote{padding:12px}.labnote .seg{width:100%}.labnote .seg button{padding:7px 0}.moving-key{padding:0 10px 10px;font-size:12px;gap:8px}.moving-key .key{gap:4px}.clearances{padding:9px 8px 0;gap:6px}.clearances>div{font-size:12px;padding:7px}.clearances b{font-size:13px}#lab details{margin:0 14px}#reason{padding:14px}.diagram svg{max-height:none}#reason h4{font-size:18px}}
+
+.shared{margin:0 0 8px}.rail{margin:auto;position:relative;width:calc(50% + 14px);height:24px;border-bottom:2px solid #69ae9e}
+.rail i{position:absolute;width:2px;height:24px;background:#69ae9e;top:0}.rail i:first-child{left:0}.rail i:nth-child(2){left:33.33%}.rail i:nth-child(3){left:66.66%}.rail i:last-child{right:0}.rail i:before{content:"";width:8px;height:8px;position:absolute;top:0;left:-3px;background:#087961;border-radius:50%}
+.sharedline{width:fit-content;margin:0 auto;display:flex;align-items:center;border-radius:10px;background:#e8f6f1;color:#285c52;padding:9px 16px;gap:14px;font-size:15px}.sharedline b{color:#00624f}.sharedline span{border-left:1px solid #9ecabc;padding-left:14px}
+#feasibility{margin:26px 0 12px;border:1px solid #d6e6df;border-radius:16px;padding:24px;scroll-margin-top:16px}
+.m2head p{margin:6px 0 16px}#gapTabs{width:fit-content;margin-bottom:16px}
+#gapStage{display:grid;grid-template-columns:1.16fr 1fr;gap:28px;align-items:center;padding:18px;border-radius:13px;background:#f4f8f6}
+#gapPlot{width:100%;height:auto}#gapPlot text{font-family:"Microsoft YaHei",system-ui,sans-serif}
+#gapStage figcaption,.m2note{font-size:14px;color:#49675d;line-height:1.7}#gapStage figcaption{padding-top:8px}
+#gapResult h4{font-size:20px;margin-bottom:9px}#gapResult p{font-size:15px;margin-top:9px}#gapResult p b{margin-right:6px;color:#183e3c}
+.m2steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;padding-block:20px}.m2steps div{font-size:15px;color:#486562}.m2steps b{display:block;font-size:16px;color:#00725d;margin-bottom:6px}
+.m2note{padding-top:12px;border-top:1px solid #dae8e2}.m2note a{color:#00705c;font-weight:700;text-decoration:underline}
+#liveClass{padding:9px 18px 0;font-size:15px;font-weight:600;color:#116852}
+#liveClass[data-kind=B]{color:#96450e}#liveClass[data-kind=C]{color:#9a3c42}
+#strategy .m2source{color:#a4dfd1;font-size:15px;margin:18px 0 0}
+@media(max-width:930px){.rail{display:none}.sharedline{margin-top:16px;display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.sharedline b{grid-column:1/-1}.sharedline span{padding-left:8px}.m2steps{grid-template-columns:1fr 1fr}#gapStage{grid-template-columns:1fr;gap:15px}}
+@media(max-width:600px){.sharedline{display:flex;align-items:flex-start;flex-direction:column;width:100%;gap:4px}#feasibility{padding:15px 12px}#gapTabs{width:100%}#gapStage{padding:10px}#gapResult h4{font-size:18px}.m2steps{grid-template-columns:1fr;gap:10px}.m2steps b{margin-bottom:2px}#liveClass{font-size:14px;padding:8px 10px 0}}
 </style></head>
 <body>
 <header><div class="wrap between"><a href="#overview" class="brand"><svg viewBox="0 0 42 42" aria-hidden="true"><rect width="42" height="42" rx="11" fill="#007e69"/><path d="M5 35 14 7h4L13 35M37 35 28 7h-4l5 28" fill="white"/><path d="M21 7v5m0 4v7m0 4v8" stroke="white" stroke-width="2.4"/></svg>十车道<span>V7.6</span></a><nav class="nav"><a class="on" href="#overview">路段总览</a><a href="#framework">技术框架</a><a href="#strategy">策略协同</a><a href="#interaction">主动交互</a><a href="#evidence">实验验证</a></nav><div class="row tools"><a class="btn" data-doc="proposal/README.md" target="_blank"><i data-icon="book"></i>技术方案</a><button class="menu" aria-label="展开目录" aria-expanded="false"><i data-icon="menu"></i></button></div></div></header>
@@ -63,9 +80,17 @@ section:not(#overview){padding-block:clamp(48px,5vw,86px)}#framework{padding-top
 <div class="legendBar"><div class="wrap between legend"><div class="row"><span class="key" style="--c:#f28a27">入口自动客车 R</span><span class="key" style="--c:#07aa9c">主线目标车 F / P</span><span class="key" style="--c:#9572db">驶出车辆</span><span class="key path">规划路径</span></div><small>动态示意 · 长度与时间非等比例 · 鼻端间距暂取 4.2 km</small></div></div>
 </section>
 <section id="framework"><div class="wrap">
-<div class="between heading"><div><h2>技术框架</h2><p>选择模块查看对应图解，或播放逻辑链，跟随一辆入口车从进入路网走到效果验证。</p></div><button class="btn" id="tour"></button></div>
-<div class="flow"></div><div class="feedback"><i data-icon="repeat"></i>M4 提供车道与可用时窗，M5 回传实际运动与否决原因</div>
+<div class="between heading"><div><h2>技术框架</h2><p>M1 提供路况。M2 为预测、组织和控制提供共同的安全边界。选择模块查看图解，或播放完整决策过程。</p></div><button class="btn" id="tour"></button></div>
+<div class="flow"></div><div class="shared" aria-label="M2 的共享接口"><div class="rail" aria-hidden="true"><i></i><i></i><i></i><i></i></div><div class="sharedline"><b>M2 共享约束</b><span>M3 判断能否自主让行</span><span>M4 排查时空冲突</span><span>M5 复核能否执行</span></div></div>
+<div class="feedback"><i data-icon="repeat"></i>M4 提供车道与可用时窗，M5 回传实际运动与否决原因</div>
 <div class="focus" aria-live="polite" id="detail"></div>
+<article id="feasibility">
+<div class="m2head"><h3>同一个间隙，什么时候能汇入？</h3><p>三辆车同速 16 m/s，R 拟插入 F 与 P 之间。选一个时刻，比较路侧消息和实际车距对判断的影响。</p></div>
+<div class="seg" id="gapTabs" role="group" aria-label="选择间隙情境"><button>发出请求</button><button>收到回执</button><button>间隙形成</button><button>时窗关闭</button></div>
+<div id="gapStage"><figure><svg id="gapPlot" role="img" viewBox="0 0 600 255" aria-label="主线目标后车与拟汇入位置的净距"></svg><figcaption>蓝色 P 是前车，绿色 F 是后车，橙色 R 是入口车。虚线框表示 R 拟占用的位置。</figcaption></figure>
+<div id="gapResult" aria-live="polite"></div></div>
+<div class="m2steps"><div><b>M2.1　运动可达域</b>估计各车在限速、跟驰和制动约束下能到达的位置与时间。</div><div><b>M2.2　间隙分类</b>区分直接可行、依赖协同和本时窗不可行的车对。</div><div><b>M2.3　占用与冲突</b>核对车身扫过的两条车道、其他换道请求和退路。</div><div><b>M2.4　规则与退路</b>复核标线、车种权限、净距和拒绝后的安全续策。</div></div>
+<p class="m2note">教学示例仅改变后方净距和剩余时窗。假设前方净距足够、F 最多可合法多留 2 m，横移含余量需 6 s，其他条件均通过。缺测或搜索不充分时待复核，禁止执行。<a href="#interaction">查看同车响应动画</a></p></article>
 <details id="geometry"><summary>路段几何、车道权限与混合交通</summary><div><p>以入口合流鼻端为 0 m。主线从 −2,000 延伸到 5,200 m。入口设 230 m 等宽加速段和 90 m 渐变段。首块出口预告牌在 1,200 m，后续三块在 2,200、3,200、3,700 m。3,400 至 4,200 m 禁跨 L3 与 L4。4,700 m 处统计主线直行量。</p><p>从外向内，L1、L2 客货混行，L3 可调货车准入，L4、L5 仅供客车通行。入口和主线车辆均可直行或进入服务区。主线与入口分别有 20% 的自动车，货车占比分别为 50% 和 15%。这些是合成开发输入，现场几何与交通量仍需校准。</p><p>背景车辆用 IDM 跟驰、MOBIL 换道。入口自动客车 R 由 M5 直接控制。主线自动客车经授权后独立复核，人工车可拒绝，主试验不直接调度自动货车。</p></div></details>
 <details id="gap"><summary>安全可达性算例 · 距离出口 1 km 还来得及换道吗？</summary><div><p>出口前 800 m 开始禁止跨越 L3 与 L4。若车辆距出口 1 km、车速 25 m/s，可用距离仅 200 m，约有 8 s。假设一次换道及余量需 6 s，两次需 9 s，前者可继续复核，后者应更早开始。</p><p>开发模型要求跟车 i 与前车 j 的净距不低于 2 + 0.36vᵢ + 1.2 max(0, vᵢ − vⱼ) 米，速度以 m/s 计。还需检查制动储备、车身扫过的两条车道、渐变段宽度和备选退路。该判据仅用于研究仿真。</p></div></details>
 </div></section>
@@ -73,9 +98,9 @@ section:not(#overview){padding-block:clamp(48px,5vw,86px)}#framework{padding-top
 <div class="heading"><h2><span>M4 · 交通组织层</span>三种策略如何协同</h2><p>入口和出口共享外侧车流。上游调速会改变下游间隙的到达时间，下游排队也可能向上游传播。</p></div>
 <div class="switches"></div>
 <div class="scenario between"><div class="seg" id="cases"><button>间隙充足</button><button>出口临界</button><button>后车拒绝</button><button>货车未清空</button></div><div><small>开关顺序 S1 / S2 / S3　</small><span class="code" id="bits"></span></div></div>
-<div class="decision" aria-live="polite"></div>
+<p class="m2source"><b>M2 共用检查</b>　S1 核对剩余换道次数和时窗，S2 核对货车清空路径，S3 核对预留能否兑现。M4 比较相容组合，M5 复核车辆能否执行。</p><div class="decision" aria-live="polite"></div>
 <small>规则推演 · 可切换三个策略和四类场景。开关表示是否启用组织建议，所有组合都遵守标线、车道权限和安全约束。</small>
-<details><summary>联合选择规则 · 什么时候值得新增干预？</summary><div><p>每 0.2 s 复核当前动作。先删除越权、违法和无退路的候选，合并同车同向同强度的请求，再检查扫掠重叠、互斥动作和跨区段间隙供需。已经执行的横移受到保护。上游的预留不会把数分钟后的下游间隙锁定。</p><p>对比不新增建议 U₀ 与可行组合 U。用同一批车辆的归一化汇入耗时、主线延误、错过出口风险、舒适损失和干预次数计算 J = 0.30 L′ + 0.25 W′ + 0.25 E′ + 0.10 C′ + 0.10 N′。只有 J 降低且预测直行量 Q 不下降，新增建议才能入选。撤去某个重复请求后若收益不变，就不再单独计功。</p><p>S2 每 60 s 评估。拟切换时要求收益超过 5%，连续两次确认、原状态保持至少 300 s 且保护检查通过。转客专前停止货车新入，等待在道货车和在途横移全部清空。300 s 未清空则恢复混行。断联维持最后确认状态。</p></div></details>
+<details><summary>联合选择规则 · 什么时候值得新增干预？</summary><div><p>每 0.2 s 复核当前动作。由 M2 排除 C 类、越权、违法和无退路的候选。B 类只允许附条件请求。随后合并同车同向同强度的请求，再检查扫掠重叠、互斥动作和跨区段间隙供需。已经执行的横移受到保护。上游的预留不会把数分钟后的下游间隙锁定。</p><p>对比不新增建议 U₀ 与可行组合 U。用同一批车辆的归一化汇入耗时、主线延误、错过出口风险、舒适损失和干预次数计算 J = 0.30 L′ + 0.25 W′ + 0.25 E′ + 0.10 C′ + 0.10 N′。只有 J 降低且预测直行量 Q 不下降，新增建议才能入选。撤去某个重复请求后若收益不变，就不再单独计功。</p><p>S2 每 60 s 评估。拟切换时要求收益超过 5%，连续两次确认、原状态保持至少 300 s 且保护检查通过。转客专前停止货车新入，等待在道货车和在途横移全部清空。300 s 未清空则恢复混行。断联维持最后确认状态。</p></div></details>
 <div class="case"><div><h3>同一对车，301 秒后再次出现</h3><p>开发种子 765001，入口需求 720 辆/h。两次任务涉及同一对车，提示有必要跟踪跨区段影响。仅凭这一例，无法确认 S1 与 S3 发生了空间竞争。</p></div><ol><li><time>1439.0 s</time>两辆入口车请求主线车 M01503 调速，S3 选中 R00271。</li><li><time>1476.2 s</time>R00271 开始汇入，继续按原车号跟踪。</li><li><time>1740.0 s</time>驶出车 M02081 在 S1 引导下从 L2 移到 L1，前后车正好是 R00271 和 M01503。</li></ol></div>
 </div></section>
 <section id="interaction"><div class="wrap">
@@ -85,7 +110,7 @@ section:not(#overview){padding-block:clamp(48px,5vw,86px)}#framework{padding-top
 <div id="motion">
 <div id="street"><div class="moving-key"><span class="key" style="--c:#f28a27">R 入口车</span><span class="key" style="--c:#00a98f">F 目标后车</span><span class="key" style="--c:#5890bf">P 前车</span><span class="key path">候选位置</span></div>
 <svg id="liveScene" role="img" aria-label="入口车 R 和主线后车 F、前车 P 的相对运动，以及 R 插入后的前后净距" viewBox="0 0 800 300"></svg>
-<div class="clearances"><div id="rearBox">后方净距 · F 到 R<b id="rear"></b></div><div id="frontBox">前方净距 · R 到 P<b id="front"></b></div></div></div>
+<div class="clearances"><div id="rearBox">后方净距 · F 到 R<b id="rear"></b></div><div id="frontBox">前方净距 · R 到 P<b id="front"></b></div></div><div id="liveClass" aria-live="polite"></div></div>
 <aside id="reason"><b class="green" id="stageTag"></b><h4 id="story"></h4><p id="storybody"></p>
 <div class="between beliefNum"><span class="small">下轮预测让行概率</span><output id="liveProb"></output></div>
 <svg id="belief" role="img" aria-label="46 个候选偏好角度的相对权重" viewBox="0 0 320 78" preserveAspectRatio="none"></svg>
@@ -96,7 +121,7 @@ section:not(#overview){padding-block:clamp(48px,5vw,86px)}#framework{padding-top
 <details><summary>如何读懂动画里的概率、净距和安全边界</summary><div>
 <p>动画固定同一后车，用下方让行曲线做一次简化更新。初始 46 个角度等权。取 第 1 秒至第 2 秒的观测，记各角度的让行概率为 pᵢ。若后车自主让行，权重乘 pᵢ。若它有选择却继续跟驰，权重乘 1 − pᵢ。受迫制动时保留原权重。归一化后，在相同假设下加权求和，得到下一轮让行预测。每次重播都从同一初态开始。</p>
 <p>动画以 4.8 m 车长计算 R 假如插入后与 F、P 的净距。每项数值依次表示当前净距与模型要求的最小距离。虚线框只表示拟汇入位置。即使成本支持接近，也要等两侧净距达标并有安全退路才能横移。</p>
-<p>为便于看清过程，假定其余道路、授权和退路条件已满足。示例只检验局部净距，省略完整的滚动规划和周围车流。动画及下方曲线均为教学算例，不对应实测轨迹或实验收益。</p></div></details></div>
+<p>本例初始为 B 类。主动让行分支在 3.6 s 复核，假设此时后续间隙无需额外配合即可维持，道路、授权和退路条件均满足。3.6 s 仅是演示时点。示例只检验局部净距，省略完整的滚动规划和周围车流。动画及下方曲线均为教学算例，不对应实测轨迹或实验收益。</p></div></details></div>
 <div class="split"><div class="panel"><h3>偏好如何影响让行预测</h3><p>社会价值取向（SVO）用角度 θ 表示。示例中，后车让行会多付出 3 个单位的代价，入口车能少付出 7 个单位。</p>
 <div class="readout"><label for="theta">偏好角 <b id="deg"></b></label><output id="prob"></output></div><input type="range" min="0" max="45" step="1" id="theta" value="30"><div class="between scale"><span>0° · 只计自身代价</span><span>45° · 同等权衡</span></div>
 <svg class="plot" viewBox="0 0 440 180" role="img" aria-label="给定示例下，偏好角越大，预测让行概率越高"></svg>
@@ -114,20 +139,20 @@ section:not(#overview){padding-block:clamp(48px,5vw,86px)}#framework{padding-top
 <section class="mutedBg" id="evidence"><div class="wrap"><div class="heading"><h2>实验验证与证据边界</h2><p>M6 按相同预约、路网种子和安全标准做配对。入口耗时要降低，主线直行量不能降，延误与错过出口率不能升。</p></div>
 <div class="between" style="flex-wrap:wrap"><h3>三种策略一起开启后，入口车更快了吗？</h3><small>B06 压力试验 · 固定 C2 · 三个开发种子</small></div>
 <div class="data"><div class="table"><table><thead><tr><th>工况</th><th>入口耗时 L（秒）</th><th>直行量 Q（辆/h）</th><th>延误 W（秒）</th><th>已确认错过率 E（百分点）</th></tr></thead><tbody><tr><td>入口 480 辆/h</td><td>+1.11</td><td>+12.67</td><td>−0.97</td><td>−1.84</td></tr><tr class="chosen"><td>入口 720 辆/h</td><td>+8.51</td><td>−8.00</td><td>+0.32</td><td>+0.79</td></tr><tr><td>建议覆盖与条件采纳均为 1</td><td>+4.16</td><td>−14.00</td><td>+1.59</td><td>−4.13</td></tr><tr><td>主线货车占比 30%</td><td>−2.00</td><td>−9.33</td><td>−2.02</td><td>−2.08</td></tr></tbody></table></div>
-<p>表中为全部开启（111）减全部关闭（000）的平均差。入口 720 辆/h 时，三个种子的耗时都增加了。考虑未决驶出，E 差仍可能在 −15.96 至 +15.91 个百分点之间，尚不能断定出口受损。</p></div>
+<p>历史试验沿用原控制器，尚未验证新版 M2。表中为全部开启（111）减全部关闭（000）的平均差。入口 720 辆/h 时，三个种子的耗时都增加了。考虑未决驶出，E 差仍可能在 −15.96 至 +15.91 个百分点之间，尚不能断定出口受损。</p></div>
 <div class="split"><div class="panel"><div class="stat">96.3% <small>新增耗时出现在首次规划前</small></div><p>另一组十对试验中，主线 5,400 辆/h、入口 480 辆/h，111 相对 110 多用 2.611 秒。大部分增量发生在入网后至首次规划之间。要分开检查入网等待、接近和横移。</p></div><div class="panel"><div class="stat">514 / 724 <small>原计划已执行次数</small></div><p>已完成前四组 358 次和压力诊断 156 次。压力批次仍有 3,227 个未决驶出车次和 5 次决策超时，自动审核未通过。信息条件 150 次、两层归因 60 次尚未放行。</p></div></div>
-<details><summary>组织层 · 怎样分辨策略本身失效和策略间相互抵消？</summary><div><p>在 480 和 720 辆/h 两档入口需求下分别补齐八种组合，固定主线 5,400 辆/h、C2 和 TREE。对任一指标 Y，S2 关闭时算 Y₁₀₁ − Y₁₀₀ − Y₀₀₁ + Y₀₀₀，开启时算 Y₁₁₁ − Y₁₁₀ − Y₀₁₁ + Y₀₁₀。耗时交互项为负支持额外改善，为正提示抵消。若 S3 单开已经恶化、交互项接近零，先查重复调速。</p><p>高入口需求下，S1 与 S3 同刻进入排序 39 次，同刻同目标或资源标识为 0 次。326 次 S1 横移中有 29 次涉及此前受 S3 调速约束的车辆。S2 评估了 150 次，没有实际切换。现有数据只提示跨时段关联。</p></div></details>
+<details><summary>M2 · 保留交互机会到底有没有帮助？</summary><div><p>拟在相同预约、车对初态与安全标准下比较两组。第一组仅考虑 A 类，第二组保留 A、B 两类。固定 M3、M4、M5 的版本，跟踪每个 B 类请求是否收到响应、是否转成 A、是否真正横移和稳定完成。保留未完成样本。</p><p>另对普通、车序变化、渐变末端和临近实线场景分别复核 50 个状态，记录误放、漏筛和待复核的样本。本页历史实验未检验这次分类修订。</p></div></details><details><summary>组织层 · 怎样分辨策略本身失效和策略间相互抵消？</summary><div><p>在 480 和 720 辆/h 两档入口需求下分别补齐八种组合，固定主线 5,400 辆/h、C2 和 TREE。对任一指标 Y，S2 关闭时算 Y₁₀₁ − Y₁₀₀ − Y₀₀₁ + Y₀₀₀，开启时算 Y₁₁₁ − Y₁₁₀ − Y₀₁₁ + Y₀₁₀。耗时交互项为负支持额外改善，为正提示抵消。若 S3 单开已经恶化、交互项接近零，先查重复调速。</p><p>高入口需求下，S1 与 S3 同刻进入排序 39 次，同刻同目标或资源标识为 0 次。326 次 S1 横移中有 29 次涉及此前受 S3 调速约束的车辆。S2 评估了 150 次，没有实际切换。现有数据只提示跨时段关联。</p></div></details>
 <details><summary>车辆层 · 如何检验主动接近和偏好更新各自的贡献？</summary><div><p>先比较被动找隙与固定群体的主动接近，再把无更新群体 C2、同车更新 C3 和错配历史 C4 分开。C0 为匀速外推，C1 为固定 22.5°。2,115 个有效窗口内 C2、C3 的 Brier 误差分别为 0.149718、0.145267。加入全部早期历史后为 0.150761。预测误差下降本身不能证明识别了真实偏好或改善了汇入。</p><p>两层归因将 M4 和 M5 分别设为固定或更新。A 两层固定，B 仅 M5 更新，C 仅 M4 更新，D 两层都更新。用 B−A、C−A 和 D−B−C+A 检验各层贡献及交互。换用新协调器后须重做同版本基准。</p></div></details>
 <details><summary>验收口径 · 如何处理失败、未决与安全风险？</summary><div><p>按 [600, 2400) s 的预约取样，每车跟踪 600 s。入口自动客车整车进入 L1 并稳定 1 s 才算汇入，失败和未入网按 600 s 记。Q 只数主线来源直行车，W 用截尾旅时减自由流基准，E 同时报确认值和全部未决均错过的上界。</p><p>以路网种子为单位同步重抽四项指标 20,000 次。正式验收要求 L 差单侧上界小于零，Q 下界不小于零，W、E 上界均不大于零，主比较采用 Holm 校正。若出现安全失效、区间退化或未决结果足以改变结论，不判通过。</p></div></details>
 <div class="refs"><a class="btn dark" data-doc="proposal/README.md" target="_blank"><i data-icon="book"></i>完整技术方案</a><a class="btn" data-doc="coordination/README.md" target="_blank">协同机制复核</a><a class="btn" data-doc="03_实验总结.md" target="_blank">实验总结</a><a class="btn" data-doc="current_runs.csv" target="_blank">运行台账</a></div>
-</div></section></main><footer><div class="wrap between"><small>京哈高速十车道研究 · 技术方案 7.6 · 2026 年 12 月 28 日</small><a class="small" href="#overview">回到路段总览</a></div></footer>
+</div></section></main><footer><div class="wrap between"><small>京哈高速十车道研究 · 技术方案 7.6 · M2 共享约束修订 · 2026 年 12 月 28 日</small><a class="small" href="#overview">回到路段总览</a></div></footer>
 <dialog id="info"><div class="between"><h3></h3><button aria-label="关闭" class="close"><i data-icon="x"></i></button></div><p></p><div class="verdict"></div><a class="btn dark" href="#strategy">查看策略协同</a></dialog>
 <script>
 const $=s=>document.querySelector(s), all=s=>[...document.querySelectorAll(s)];
 const icons={book:'M12 6Q7 3 2 5V20Q7 18 12 21Q17 18 22 20V5Q17 3 12 6V21',menu:'M3 5H21M3 12H21M3 19H21',reset:'M3 4V10H9M3 10A9 9 0 1 1 5 18',pin:'M12 22Q4 14 4 9A8 8 0 1 1 20 9Q20 14 12 22ZM15 9A3 3 0 1 1 9 9A3 3 0 1 1 15 9Z',repeat:'M4 11V8Q4 5 7 5H18L15 2M18 5L15 8M20 13V16Q20 19 17 19H6L9 22M6 19L9 16',play:'M6 4L20 12 6 20Z',pause:'M6 4H9V20H6ZM15 4H18V20H15Z',x:'M5 5L19 19M19 5L5 19',map:'M2 5L9 2 15 5 22 2V19L15 22 9 19 2 22ZM9 2V19M15 5V22',shield:'M12 2L21 6V11Q21 18 12 22Q3 18 3 11V6ZM8 12L11 15 16 9',mind:'M4 20V18Q4 14 10 14Q16 14 16 18V20M14 7A4 4 0 1 1 6 7A4 4 0 1 1 14 7M17 5Q20 8 17 11M20 2Q25 8 20 14',layers:'M12 2L2 7 12 12 22 7ZM2 12L12 17 22 12M2 17L12 22 22 17',car:'M4 9L6 4H18L20 9M4 9H20L22 12V18H2V12ZM6 13H8M16 13H18M5 18V21M19 18V21',chart:'M3 3V21H22M8 16V10M13 16V5M18 16V8'};
 const icon=k=>'<svg class="i" aria-hidden="true" viewBox="0 0 24 24"><path d="'+icons[k]+'" '+(['play','pause'].includes(k)?'fill="currentColor" stroke-width="1"':'')+'/></svg>';
 all('[data-icon]').forEach(n=>n.outerHTML=icon(n.dataset.icon));
-all('[data-doc]').forEach(n=>{n.href='https://github.com/qianmo1717-tba/ten-road/blob/f7df3c66732973a0435a3a74f746f985a1e7f2ef/stage7/rev76/stage3/'+n.dataset.doc;n.rel='noopener'});
+all('[data-doc]').forEach(n=>{n.href='https://github.com/qianmo1717-tba/ten-road/blob/main/stage7/rev76/stage3/'+n.dataset.doc;n.rel='noopener'});
 let seed=5629;function rnd(){seed=seed*16807%2147483647;return seed/2147483647}
 let contour='';for(let i=0;i<28;i++)contour+='<path transform="translate('+i*9+' '+i*7+')" d="M-150 410C90 265 247 355 330 180S545 162 627 10S720 -100 860 -140" stroke="#c8e4d9" stroke-width="1" fill="none"/>';$('#contour').innerHTML=contour;
 const line=(d,c,w=1,more='')=>'<path d="'+d+'" fill="none" stroke="'+c+'" stroke-width="'+w+'" '+more+'/>';
@@ -197,7 +222,7 @@ function deck(y,h){return rect(14,y,572,h,'#374e5c',12)+line('M20 '+(y+6)+'H580M
 function dimline(a,b,y,c){return line('M'+a+' '+y+'H'+b+'M'+a+' '+(y-6)+'v12M'+b+' '+(y-6)+'v12',c,2)}
 const figNotes=[
  ['入口和出口共用一段主线','橙色入口车并入最外侧的 L1。紫色驶出车需要提前向外换道。两类车都要跟踪到各自终点。'],
- ['两个间隙，只有一个保留','前后车同时满足净距要求，且横移结束后仍有安全退路，间隙才会交给下一步。'],
+ ['B 类保留机会，不授予横移权限','假设 F 最多可多留 2 m，其他条件满足。虚线框为 R 的拟汇入位置。B 类仍需等待真实间隙形成。'],
  ['先看前车，再判断后车','上图中 P 匀速，F 额外减速。下图中 P 先制动，F 只能跟着减速。两种情况提供的偏好证据不同。'],
  ['从三个请求到一个可行组合','S2 提供车道权限。若 S1 已无替代窗口，S3 仍可换目标，先保护 S1，再由 M5 复核动作。'],
  ['让行和不让行都要有退路','预演两条分支后只执行当前首段。下一轮依据实测状态重算，并把实际运动反馈给 M4。'],
@@ -217,11 +242,16 @@ function moduleFig(i){
     s+=line('M40 280Q98 280 133 246T195 213H256','#ffca79',3,'stroke-dasharray="9 5"')+line('M300 179Q353 179 376 198T439 224Q474 281 555 280','#ddbdff',3,'stroke-dasharray="9 5"');
     s+=carAt(209,77,sky)+carAt(480,77,white)+carAt(118,111,white)+carAt(333,111,navy)+carAt(432,145,white)+group(167,145,vehicle('#4391d5',true))+t(303,151,'货车可变准入','#cbfff2',17)+carAt(327,179,violet)+carAt(120,213,aqua,'F')+carAt(268,213,sky,'P')+carAt(103,268,orange,'R',1,false,-22)+t(208,282,'收费站入口',rust,17)+t(368,282,'服务区出口','#694ba9',17);
   }else if(i===1){
-    s=t(300,32,'同一辆入口车 R，比较两个目标间隙',ink,19)+deck(52,162)+line('M17 136H583','#d1e4e9',2,'stroke-dasharray="14 10"');
-    s+=rect(134,68,205,54,'#236f66',8)+rect(392,68,94,54,'#844934',8)+carAt(108,96,aqua,'F',1.3)+carAt(365,96,sky,'P',1.3)+carAt(513,96,white,'',1.3);
-    s+=dimline(142,330,96,'#8af1d1')+dimline(401,477,96,'#ffcaa4')+tagbox(185,76,104,40,'可继续检查','#d1f7e5',jade,16)+tagbox(403,77,72,38,'过窄','#ffebd5',rust,17);
-    s+=arrowpath('M211 174Q271 174 271 132',271,132,'#94f1ce',-90)+line('M252 174H380Q428 174 438 134','#ffb79a',2,'stroke-dasharray="6 4"')+line('M428 130l16 16M444 130l-16 16','#ff9b76',3)+carAt(185,174,orange,'R',1.4);
-    s+=tagbox(20,241,162,46,'净距足够','#d9f4ec',jade)+t(199,271,'＋')+tagbox(217,241,166,46,'时窗合法','#d9f4ec',jade)+t(400,271,'＋')+tagbox(418,241,162,46,'留有退路','#d9f4ec',jade);
+    s+=t(300,28,'相同车速 16 m/s，后方最低净距 7.76 m',ink,19);
+    const rows=[['A','直接可行',9,'无需新增配合',jade,'#d7f1e7'],['B','交互可行',6,'可再让出 2 m',rust,'#ffebd8'],['C','不可行',4,'再让 2 m 仍不足','#a43940','#fbe7e8']];
+    rows.forEach(([code,title,d,reason,col,bg],k)=>{
+      let y=48+k*86, xF=379-52-d*11;
+      s+=tagbox(10,y,142,70,code+'  '+title,bg,col,18)+rect(161,y,428,70,'#334b59',11)
+        +carAt(xF,y+35,aqua,'F',1.32)+carAt(533,y+35,sky,'P',1.32)+rect(355,y+20,49,31,'#ffffff10',5)
+        +line('M355 '+(y+20)+'h49v31h-49Z','#ffe1a5',1.8,'stroke-dasharray="5 3"')
+        +t(379,y+42,'R','#ffe1a5',17)+dimline(xF+24,355,y+36,'#c1e7db')+t((xF+379)/2,y+25,d+' m','#fff',16)
+        +t(292,y+61,reason,'#d1e8e7',15)
+    });
   }else if(i===2){
     for(let j=0;j<2;j++){let y=16+j*151;
       s+=t(83,y+21,j?'受迫制动':'主动让行',j?rust:jade,20)+t(449,y+21,j?'P 先制动，跳过更新':'P 匀速，保留让行证据',dim,17);
@@ -257,18 +287,44 @@ function moduleFig(i){
 
 const mods=[
 ['map','路网与交通','生成混合车流','场景','哪些车进入这条路？','建立兴城收费站至服务区的先入后出路段。全程追踪同一批主线车和匝道车，包括尚未入网的预约。','几何、需求、车型、路径和授权。','按同一随机种子冻结预约和车辆属性。','M2 收到实际车道、位置、速度和标线。M6 保存相同的对照样本。','geometry','查看路段与车辆'],
-['shield','安全可达性','筛选合法间隙','约束','哪个间隙能进，也能安全退出？','标记入口车 R、目标后车 F 和前车 P。即使当前空隙足够，也要验证横移过程中两条车道的安全。','M1 车辆状态、实线位置、剩余路宽。','检查纵向可达、车身占用、合法期限与拒绝后的安全退路。','M3、M4 和 M5 共享候选车对、可用时窗和安全续策。','gap','查看安全算例'],
-['mind','驾驶响应预测','判断后车意图','预测','后车是主动让行，还是受迫制动？','对比自然跟驰，识别让行、跟驰、横向避让和加速先行。若前车制动迫使后车减速，就跳过偏好更新。','同一车对最近 2 秒的轨迹和已执行动作。','仅用已经结束的独立观测更新偏好权重。','M4、M5 收到各接近动作下的响应分布及不确定性。','interaction','体验让行预测'],
-['layers','组织策略协同','分配通行机会','组织层','谁先用间隙，谁可以等一轮？','统筹出口换道、第三车道准入和入口预留。若出口车只剩最后一次合法机会，入口车还有替代间隙，先让入口侧换目标或错时。','M2 可用时窗、M3 响应预测及下游需求。','对比不干预、调整目标、延后和联合执行，保护既有承诺。','M5 收到已生效权限、目标车对和有效期。收到拒绝后，M4 释放预留。','strategy','推演三种策略'],
-['car','主动汇入控制','接近与再决策','车辆层','如何把路侧建议变成可执行动作？','分别预演后车让行与继续跟驰。每轮只执行第一段，观察实际响应后再选择。收到接受回执时，仍要核实空隙是否形成。','M2 退路、M3 响应概率和 M4 组织建议。','比较首步与后续代价，复核限速、跟驰、制动与横移。','实际运动反馈给 M3，执行或否决结果回传 M4，M6 记录指令与轨迹。','interaction','比较接近和等待'],
-['chart','效果验证','分解两层贡献','验证','汇入变快了，代价由谁承担？','固定预约、工况和种子，分别改变策略开关与驾驶人信息。只有安全与其他车辆的通行权益同时满足，才判断整体收益。','同一批车辆的预约、命令、运动和最终结局。','分解等待与横移耗时，分别对照组织和车辆层。','报告 L、Q、W、E 和风险。失败案例回到相应模块复核。','evidence','核对开发证据']];
+['shield','时空可行域','共享安全约束','多车辆时空可行域构建与安全约束','哪些机会该保留，哪些必须排除？','M2 检查同一车对在指定时窗能否安全完成动作。A 类无需额外配合。B 类可以争取，但要保留拒绝后的退路。C 类只排除当前车对和时窗。','M1 的位置、车速、实际车道、标线与生效权限。','计算可达域，识别间隙，排查多车占用冲突，验证退路。','向 M3 提供后车可选动作，向 M4 提供冲突与期限，向 M5 提供候选轨迹边界。','feasibility','逐步查看 B 类如何转为 A 类'],
+['mind','驾驶响应预测','判断后车意图','预测','后车是主动让行，还是受迫制动？','对比自然跟驰，识别让行、跟驰、横向避让和加速先行。若前车制动迫使后车减速，就跳过偏好更新。','M2 给出的自主选择条件、同一车对最近 2 秒的轨迹和已执行动作。','仅用已经结束的独立观测更新偏好权重。','M4、M5 收到各接近动作下的响应分布及不确定性。','interaction','体验让行预测'],
+['layers','组织策略协同','分配通行机会','组织层','谁先用间隙，谁可以等一轮？','统筹出口换道、第三车道准入和入口预留。若出口车只剩最后一次合法机会，入口车还有替代间隙，先让入口侧换目标或错时。','M2 提供的冲突车对、可用时窗和清空路径，以及 M3 响应预测与下游需求。','对比不干预、调整目标、延后和联合执行，保护既有承诺。','M5 收到已生效权限、目标车对和有效期。收到拒绝后，M4 释放预留。','strategy','推演三种策略'],
+['car','主动汇入控制','接近与再决策','车辆层','如何把路侧建议变成可执行动作？','分别预演后车让行与继续跟驰。每轮只执行第一段，观察实际响应后再选择。收到接受回执时，仍要核实空隙是否形成。','M2 提供的 A、B 类间隙与退路，M3 的响应概率和 M4 的建议。','B 类仅可安全接近、等待或换目标。实测条件转为 A 类后，才可复核横移。','实际运动反馈给 M3，执行或否决结果回传 M4，M6 记录指令与轨迹。','interaction','比较接近和等待'],
+['chart','效果验证','分解两层贡献','验证','汇入变快了，代价由谁承担？','固定预约、工况和种子，分别改变策略开关与驾驶人信息。只有安全与其他车辆的通行权益同时满足，才判断整体收益。','同一批车辆的预约、命令、运动和最终结局。','配对比较仅保留 A 类与同时保留 A、B 类，跟踪 B 转 A 后是否真正汇入。','报告 L、Q、W、E 和风险。失败案例回到相应模块复核。','evidence','核对开发证据']];
 $('.flow').innerHTML=mods.map((m,i)=>'<button class="module" aria-controls="detail"><span>'+icon(m[0])+'M'+(i+1)+'</span><strong>'+m[1]+'</strong><small>'+m[2]+'</small></button>').join('');
-let current=0,timer;
+
+const gapExamples=[
+ ['B','交互可行',6,9,'F 有调速余量，仍须观察它是否自主让行。','S3 可请求多留 1.76 m，同时保留替代车对。','保持匝道内的安全接近或等待，不能横移。'],
+ ['B','交互可行',6,8,'只有回执，尚未观察到运动变化。不能把回执当成让行证据。','继续检查下游冲突和预留有效期。','实测后方净距仍只有 6 m，继续等待。'],
+ ['A','直接可行',8,7,'核对 F 是否有自主选择。即使间隙形成，也要排除前车制动的影响。','确认本例无冲突，不再追加调速请求。','本例其余约束均通过。可将横移与等待比较，起步前仍要复核。'],
+ ['C','不可行',8,4,'本车对当前时窗失效，保留已观测事实。','剩余 4 s 不足以完成需要 6 s 的横移，释放过期预留。','即使净距足够也不得横移。寻找其他合法时窗或安全等待。']
+];
+function inspectGap(i){
+ mark(all('#gapTabs button'),i);
+ const [k,title,d,remain,m3,m4,m5]=gapExamples[i], color=k==='A'?jade:k==='B'?rust:'#a93942';
+ const xR=298,xF=xR-(d+4.8)*14,xP=xR+(10+4.8)*14;
+ let g=deck(43,171)+line('M16 133H584','#d9ecea',2,'stroke-dasharray="12 9"');
+ g+=label(116,27,'实测后距 '+d.toFixed(2)+' m',ink,19)+label(477,27,'合法时窗剩 '+remain+' s',ink,19);
+ g+=carAt(xF,91,aqua,'F',1.86)+carAt(xP,91,sky,'P',1.86)+carAt(xR,174,orange,'R',1.86)
+  +line('M264 73h68v36h-68Z','#ffde9a',2,'stroke-dasharray="6 4"')+label(xR,98,'R','#ffde9a',19)
+  +dimline(xF+34,264,91,d<7.76?'#ffb88a':'#8de3c4')+label((xF+xR)/2,79,d+' m','#fff',18)
+  +dimline(332,xP-34,91,'#8de3c4')+label((xP+xR)/2,79,'10 m','#fff',18)
+  +label(87,181,'匝道','#d4e3e6',18)+label(477,181,['请求已发出','尚未兑现','可复核横移','禁止横移'][i],'#ffe3b0',18);
+ if(k==='A')g+=arrowpath('M298 154V114',298,114,'#91eccb',-90);
+ else g+=line('M284 127L312 127','#ffc494',4);
+ g+=label(300,243,d<7.76?'距要求还差 1.76 m':remain<6?'净距达标，但时窗少 2 s':'净距与时窗均达标',color,20);
+ $('#gapPlot').innerHTML=g;$('#gapPlot').setAttribute('aria-label',title+'，后方净距 '+d+' 米，剩余 '+remain+' 秒。');
+ $('#gapResult').innerHTML='<h4 style="color:'+color+'">'+k+' 类 · '+title+'</h4>'+[m3,m4,m5].map((txt,j)=>'<p><b>'+['M3 响应','M4 组织','M5 执行'][j]+'</b>'+txt+'</p>').join('')
+}
+all('#gapTabs button').forEach((b,i)=>b.onclick=()=>{stop();inspectGap(i)});inspectGap(0);
+
+let current=1,timer;
 function mark(es,i){es.forEach((e,j)=>{e.classList.toggle('active',j===i);e.setAttribute('aria-pressed',i===j)})}
 function show(i){current=i;let m=mods[i];mark(all('.module'),i);$('#detail').innerHTML=moduleFig(i)+'<div class="copy"><b class="green">M'+(i+1)+' · '+m[3]+'</b><h3>'+m[4]+'</h3><p>'+m[5]+'</p><a class="jump" href="#'+m[9]+'">'+icon('book')+m[10]+'</a><dl><dt>输入</dt><dd>'+m[6]+'</dd><dt>判断</dt><dd>'+m[7]+'</dd><dt>输出</dt><dd>'+m[8]+'</dd></dl></div>';$('.jump').onclick=()=>{stop();if(['gap','geometry'].includes(m[9]))$('#'+m[9]).open=true}}
 function stop(){clearInterval(timer);timer=null;$('#tour').innerHTML=icon('play')+'演示逻辑链'}
 all('.module').forEach((e,i)=>e.onclick=()=>{stop();show(i);if(innerWidth<601)$('#detail').scrollIntoView({block:'nearest'})});
-$('#tour').onclick=()=>{if(timer)return stop();show(0);$('#tour').innerHTML=icon('pause')+'停止演示';timer=setInterval(()=>{show(current+1);if(current===5)stop()},8500)};stop();show(0);
+$('#tour').onclick=()=>{if(timer)return stop();show(0);$('#tour').innerHTML=icon('pause')+'停止演示';timer=setInterval(()=>{show(current+1);if(current===5)stop()},8500)};stop();show(1);
 const strategies=[
 ['出口分批换道','让准备驶出的车辆分批向外换道，优先保护即将消失的合法窗口。','从 1,200 m 首次预告开始','S1 从已披露的驶出意图、剩余换道次数和最晚合法起步时刻出发，比较多个外移间隙。3,400 m 起禁止跨越 L3 与 L4。','当驶出车只剩一次合法外移机会，M4 会优先检查入口请求能否换目标或延后。'],
 ['第三车道准入','决定货车能否进入 L3。改变可用车道范围，车流方向保持不变。','每 60 s 复核 · 按已生效状态通行','S2 在混行、清空和客车专用状态之间切换。转为客车专用前，先阻止货车新入，再等待在道货车和在途横移清空。','S1 和 S3 只能使用已经生效的车道权限。未完成清空时，不能按客车专用状态分配间隙。'],
@@ -321,9 +377,10 @@ function liveModel(t,m,c){
   const required=(v,w)=>2+.36*v+1.2*Math.max(0,v-w);
   const needRear=required(f.v,vr),needFront=required(vr,p.v);
   const ready=rear>=needRear&&front>=needFront;
-  const a=approach&&ready?Math.min(1,Math.max(0,(t-3.6)/3)):0;
+  const eligible=ready&&m===0&&t>=3.6;
+  const a=approach&&eligible?Math.min(1,Math.max(0,(t-3.6)/3)):0;
   const shift=a*a*a*(10-15*a+6*a*a);
-  return {belief,cost,f,p,vr,h,rear,front,needRear,needFront,ready,approach,shift,
+  return {belief,cost,f,p,vr,h,rear,front,needRear,needFront,ready,eligible,approach,shift,
     angle:-Math.atan(3.75/3*30*a*a*(1-a)*(1-a)/vr)*180/Math.PI}
 }
 const stopTimes=[0,1.8,2.55,5.05,8],cutTimes=[0,1,2,3,6.6];
@@ -337,7 +394,7 @@ $('#liveScene').innerHTML=roadLayer+'<g id="motionCars"></g>';
 function tell(step,m,s){
   const noChange=m===1, wait=!s.approach;
   const story=[
-    ['M2 · 目标间隙','后方空间还不足',m===1&&moment>=.5?'P 率先制动，先观察后车 F 如何反应。此时不能把主线车速变化当作让行。':'F 与拟汇入位置之间只有 6.0 m，模型要求 7.8 m。先在匝道保持车道，观察主线车。'],
+    ['M2 · B 类交互可行','后方空间还不足',m===1&&moment>=.5?'P 率先制动，先观察后车 F 如何反应。此时不能把主线车速变化当作让行。':'F 与拟汇入位置之间只有 6.0 m，模型要求 7.8 m。先在匝道保持车道，观察主线车。'],
     ['M3 · 观察响应',['F 额外减速，P 保持匀速','P 先制动，F 随后减速','F 和 P 都保持匀速'][m],['注意 F 的制动灯和后方净距。要等完整观测窗结束，再判断这次减速是否可用。','观察前车 P 的制动灯。此时即使 F 让出了空间，也可能只是为了跟上前车。','F 有自主选择的空间，但没有额外拉开间距。此时先维持原预测。'][m]],
     ['M3 · 证据更新',['主动让行，增加高角度权重','受迫制动，保留原判断','继续跟驰，增加低角度权重'][m],['P 没有减速，F 主动扩大间隙。这一秒只更新一次，下一轮让行概率升到 69.1%。','F 在响应前车制动，无法据此判断它是否愿意让行。跳过本次更新，概率仍为 48.6%。','在本例的可选条件下，将跟驰作为一次非让行证据。下一轮让行概率降到 29.2%。'][m]],
     ['M5 · 选择动作',wait?'保持车道，暂缓汇入':s.shift>0?'两侧净距达标，开始横移':'先接近，再核实间隙',wait?(m===0?'虽然 F 主动让行，但等待代价更低。入口车继续等待下一次决策。':noChange?'后方空间在扩大，但前方净距正在缩小。等待更合适，禁止强行并入。':'后方空间仍然不足。保留原车道与退路，在下一周期查找替代间隙。'):'接近代价更低。先调整速度，再检查前后净距与退路。横移过程按 3 秒平滑过渡。'],
@@ -369,8 +426,13 @@ function paintAnim(){
   $('#'+id+'Box').classList.toggle('fail',actual<need)
  }
  let step=cutTimes.filter(v=>moment>=v).length-1;
- let key=[step,mode,wc,s.shift>0,tStable(),moment>=0.5].join('|');
+ let key=[step,mode,wc,s.shift>0,tStable(),moment>=0.5,s.eligible,s.ready,s.shift===1].join('|');
  if(key!==oldScene){
+  const badge=$('#liveClass');
+  badge.setAttribute('data-kind',s.eligible?'A':'B');
+  badge.textContent=s.eligible?(s.shift===1?'M2 · 已按 A 类通过复核，横移完成':s.approach?'M2 · B 转 A，实测净距与退路通过复核':'M2 · 已转 A 类，M5 比较代价后仍选择等待'):
+    step>=2&&mode!==0?'M2 · 本次配合未确认，保持车道并重查时窗':
+    s.ready?'M2 · B 类，净距暂时达标，仍需确认持续可用':'M2 · B 类，可争取配合，当前禁止横移';
   oldScene=key;mark(all('#modes button'),mode);mark(all('.steps button'),step);mark(all('#labcost button'),wc===4.5?0:1);
   const msg=tell(step,mode,s);['#stageTag','#story','#storybody'].forEach((id,i)=>$(id).textContent=msg[i]);
   $('#liveProb').textContent=(s.belief.p*100).toFixed(1)+'%';
